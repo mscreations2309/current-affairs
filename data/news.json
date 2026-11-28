@@ -1,6 +1,44 @@
 {
- "updated": "2026-11-28T10:24:34.779Z",
+ "updated": "2026-11-28T18:55:45.469Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxNzU0NzE1LmVjZQ",
+   "date": "2026-11-29",
+   "title": "Input subsidies must reach farmers affected by drought and cyclones without delay, says Andhra Pradesh CM",
+   "summary": "Proposals seeking ₹2,459 crore from State Disaster Response Fund to compensate for the losses caused to farmers by El Nino-induced drought and cyclones Arnav and Murasu, officials inform Naidu",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/input-subsidies-must-reach-farmers-affected-by-drought-and-cyclones-without-delay-says-andhra-pradesh-cm/article71754715.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Economy"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTc1NDM3MC5lY2U",
+   "date": "2026-11-29",
+   "title": "AI stack to streamline legal governance, litigation management in Andhra Pradesh, says CM Naidu",
+   "summary": "The initiative enables legal scrutiny of proposed G.O.s, administrative decisions, and agreements before they are issued to prevent disputes, besides real-time monitoring of court directions, compliance, says Naidu",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/ai-stack-to-streamline-legal-governance-litigation-management-in-andhra-pradesh-says-cm-naidu/article71754370.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTc1MjI4MS5lY2U",
    "date": "2026-11-28",
@@ -64,6 +102,42 @@
     "Health & Social Issues",
     "History, Art & Culture",
     "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTc1NDY5OS5lY2U",
+   "date": "2026-11-28",
+   "title": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes",
+   "summary": "The Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026, will significantly enlarge the electoral college that elects the President while preserving States’ relative weight; but with no corresponding expansion of the Rajya Sabha, its influence in the presidential vote could decline sharply",
+   "link": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE3NTQ2MjcuZWNl",
+   "date": "2026-11-28",
+   "title": "District courts should be empowered to enforce fundamental rights: Supreme Court judge",
+   "summary": "Justice P.S. Narasimha says Article 32(3) provides for Parliament to extend the jurisdiction to other courts; addresses Rajahmundry Bar Association’s 131st anniversary celebrations",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/district-courts-should-be-empowered-to-enforce-fundamental-rights-supreme-court-judge/article71754627.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "History, Art & Culture"
    ],
    "gs": [
     "GS-2",
@@ -176,6 +250,23 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU1MzA2LmVjZQ",
+   "date": "2026-11-28",
+   "title": "Former civil servants, activists seek 30-day consultation on 132nd Constitution Amendment, Delimitation Bills",
+   "summary": "While acknowledging that the revised proposals addressed some concerns raised during parliamentary debates and public discussions on the earlier Bills introduced in April 2026, the letter said several serious issues remained unresolved",
+   "link": "https://www.thehindu.com/news/national/former-civil-servants-activists-seek-30-day-consultation-on-132nd-constitution-amendment-delimitation-bills/article71755306.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 4,
    "important": false
@@ -343,6 +434,156 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU1MzU1LmVjZQ",
+   "date": "2026-11-28",
+   "title": "BJP slaps “anti-women” label on Rahul Gandhi, Congress over Women’s Reservation Bill",
+   "summary": "BJP MP Ravi Shankar Prasad paints Rahul Gandhi as desperate to become PM and a conscious opponent of women’s reservation; expresses confidence that Bill will be passed, given other parties’ support",
+   "link": "https://www.thehindu.com/news/national/bjp-slaps-anti-women-label-on-rahul-gandhi-congress-over-womens-reservation-bill/article71755355.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTIyOTMuZWNl",
+   "date": "2026-11-28",
+   "title": "Cybercrime takes a darker turn: Deepfakes, revenge and stalking fuel surge in online abuse",
+   "summary": "Investigators report more than double the number of cases over the past year, as perpetrators weaponise intimate images, morphed content and AI-generated material to threaten, shame and control victims",
+   "link": "https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NDMzNS5lY2U",
+   "date": "2026-11-28",
+   "title": "Karnataka Chief Minister to meet his Keralam, Telangana counterparts in Delhi to discuss delimitation, women’s reservation",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-to-meet-his-keralam-telangana-counterparts-in-delhi-to-discuss-delimitation-womens-reservation/article71754335.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTUzMTUuZWNl",
+   "date": "2026-11-28",
+   "title": "At least nine reported killed across Ukraine, while Russia downs near-record number of drones",
+   "summary": "Seven people were killed and seven others wounded in a Russian attack on an enterprise in Nizhyn, in Ukraine's northern Chernihiv region, the State Emergency Service reported",
+   "link": "https://www.thehindu.com/news/international/at-least-nine-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/article71755315.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTUyODcuZWNl",
+   "date": "2026-11-28",
+   "title": "Bangladesh deploys border guards across seven districts amid political unrest, says report",
+   "summary": "As many as 56 platoons have been deployed in Gopalganj, Hasina's home district, according to a report on the state-run BSS news agency",
+   "link": "https://www.thehindu.com/news/international/bangladesh-deploys-border-guards-across-seven-districts-amid-political-unrest-says-report/article71755287.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTQyNDEuZWNl",
+   "date": "2026-11-28",
+   "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+   "summary": "MSF said the two men, who worked as security guards at a clinic, were killed in “a direct hit”, while the Israeli army called them Hamas “terrorists”",
+   "link": "https://www.thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "eFdTbGRxZDNKdlZtaz9vYz01",
+   "date": "2026-11-28",
+   "title": "Ganga Water Treaty: The history & uncertain future of India-Bangladesh water sharing",
+   "summary": "Ganga Water Treaty: The history & uncertain future of India-Bangladesh water sharing The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX004Wml4WllsOXQydVcycHh3VEZtbW1RVmozYnBPazZ6SFRqeVV6MmIwbmFTVnhlY2JYd2IyQlA0R0xHUnRMLTJBUEI3R3NhRjV3eGtYQ3JHRzF6b0Y4RHdFaXUzRElGWl80ODMzNzJFdEV1TmV6OExOUHR0RDhObHdGZWl5TVdkYlJPZVE1ZHBpcUVRYnY5eUh0eFpxRjkzMW5DNjJRbURmYnFLTW03SjFlOW94MUp3bnprZTJZVXNmSWYxZkFkQXNnbmlVQ3dqc285MVhB0gHcAUFVX3lxTE41M2RqNVpBX1EtbmVtYnhBbVdzOUV3cm5aUnJmYUxqUWNlRVBRWFpGbHFTZ2UzX210VHFFRnZXUW9SaGxzZktIS1ZwNXVtOWFoTjU2MmRQM1k5X1MydW92dEhqbUxveDdld1RXT3VEdzZoTWpkc2JEX1JETi1OZkdNQ09GMlE1bnVSM05EWHZMaXdUeDRLQmhSM3oxTU9jeUVTUHBWSmMyV2cwd2p2elFEYVE4RjRIZEhhUzl0WXZ2cnl0UUFKaUFzekd4dW1ocklrU2xWSldqd3JvVmk?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "xNzk1ODU4MDY2ODE5Lmh0bWw",
+   "date": "2026-11-28",
+   "title": "Economy to sustain growth momentum in Dec quarter, but near-term inflation risks persist: finance ministry review",
+   "summary": "The Union finance ministry reported firm Indian business activity, rising industrial output, and resilient domestic demand. Weather changes, oil-market volatility, and global trade uncertainty could fuel inflation, however. Strong reserves and capital inflows provide buffers.",
+   "link": "https://www.livemint.com/economy/india-economy-growth-momentum-december-quarter-near-term-inflation-risks-continue-finance-ministry-review-11795858066819.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -658,6 +899,131 @@
    "section": "Explained",
    "topics": [
     "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU1MzA3LmVjZQ",
+   "date": "2026-11-28",
+   "title": "Orders issued relieving lecturers on deputation in DIET",
+   "summary": "DIET Principals have been asked to report all DIET vacancies arising out of relieving the teachers to the Directorate of General Education",
+   "link": "https://www.thehindu.com/news/national/kerala/orders-issued-relieving-lecturers-on-deputation-in-diet/article71755307.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU1MzQzLmVjZQ",
+   "date": "2026-11-28",
+   "title": "Locals in Uttarakhand oppose relocation of Jageshwar’s ancient sculptures to Delhi; officials says no shifting planned",
+   "summary": "Protest began after an ASI team arrived at Jageshwar to examine sculptures being considered for a possible exhibition at the upcoming Yuge Yugeen Bharat Museum in New Delhi",
+   "link": "https://www.thehindu.com/news/national/uttarakhand/locals-in-uttarakhand-oppose-relocation-of-jageshwars-ancient-sculptures-to-delhi-officials-says-no-shifting-planned/article71755343.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NTIyMy5lY2U",
+   "date": "2026-11-28",
+   "title": "Proposed delimitation exercise poses threat to democracy, social justice: Uttam",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/proposed-delimitation-exercise-poses-threat-to-democracy-social-justice-uttam/article71755223.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NTEzNS5lY2U",
+   "date": "2026-11-28",
+   "title": "Rejig of Congress in Keralam looks distant as Sunny Joseph meets Rahul Gandhi",
+   "summary": "The meeting was hurried as Rahul was preoccupied with consultations ahead of the Delimitation Bill’s tabling. Leaders say issues concerning Keralam will be on the back burner since the party will be focussed on the Bill and afterwards, the UP Assembly polls",
+   "link": "https://www.thehindu.com/news/national/kerala/rejig-of-congress-in-keralam-looks-distant-as-sunny-joseph-meets-rahul-gandhi/article71755135.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU0MTI4LmVjZQ",
+   "date": "2026-11-28",
+   "title": "ASI unveils digital illustration of iconic Stone Chariot in Hampi, aims to create awareness among tourists on preservation",
+   "summary": "It was presented in the temple complex to create awareness among people on the occasion of World Heritage Week",
+   "link": "https://www.thehindu.com/news/national/karnataka/asi-unveils-digital-illustration-of-iconic-stone-chariot-in-hampi-aims-to-create-awareness-among-tourists-on-preservation/article71754128.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTQzMTUuZWNl",
+   "date": "2026-11-28",
+   "title": "Thirupparankundram Karthigai Deepam lit at ‘deepathoon’ in accordance with Supreme Court order",
+   "summary": "To ensure compliance and maintain order, the Supreme Court had placed the security of the hillock under the control of the Central Reserve Police Force (CRPF)",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-karthigai-deepam-lit-on-deepathoon-in-accordance-with-supreme-court-order/article71754315.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "sZGpaZldsOUJXWFZDP29jPTU",
+   "date": "2026-11-28",
+   "title": "Rooftop solar surge: Why India wants discoms to adopt smart grid software",
+   "summary": "Rooftop solar surge: Why India wants discoms to adopt smart grid software The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNWhYVzJKWUJnVjZIWndiZDBoZHlONkJrX0IwTS1nM0tZSjV6U2JQRmRwQXVCVHpEMTZ1enk3eXFRQnRzb2NoQjZJeDdBUDNfZWc0LXpQdnRCUWxSX1VXSUVwckhUUlpzVVdQSk13LWF3bDNpNk12MTN2Y3BLX0t3cXF3U2laNGtJeTFYS2pRNTlZazI3eFMtY3oxcVJxVnR0b0dnMFMwbHhvNnpNMldtRWwxVUFNWHNaWml5ZGlRelNlblZrY3fSAcwBQVVfeXFMUDF0cUNXVDBZMHNiTzQwUVUya2lNMGVDY0FqSWRJam5fU29Bc01sR0dkTjNNc0xmZ0FIWk9SM2VxWXNZX0ZqMTVoLWoxTDlVREZ2VHphblRXVmsxUGtrTzIwakJsb1BzeEJvY3hEZ29jT3oxYzBoNzVBNHVCV0hjMkhvZldpOU8yOGh4TGI5OVpUdS1QMGRvZWs3MEEyTzN4d0xsTW1ZLTlXMmlsWW9OVUFUdV9Na05ia3pyeVlOOTEzMzRldjZfWl9BWXVC?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Environment & Ecology"
    ],
    "gs": [
     "GS-3"
