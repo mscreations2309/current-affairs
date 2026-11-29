@@ -1,6 +1,45 @@
 {
- "updated": "2026-11-29T00:36:41.293Z",
+ "updated": "2026-11-29T08:44:39.659Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxNzU2NzgzLmVjZQ",
+   "date": "2026-11-29",
+   "title": "Iran urges Iraq to reject U.S. interference in cross-border trade",
+   "summary": "The U.S. Treasury has asked Iraq to close ‌all border crossings with Iran ​except for two as part of Washington's policy ⁠of increasing economic pressure ⁠on Tehran, Iraqi Foreign Minister Fuad ‌Hussein said earlier this month",
+   "link": "https://www.thehindu.com/news/international/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade/article71756783.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 7,
+   "important": true
+  },
+  {
+   "id": "xNzk1NzkyNzcxNTM1Lmh0bWw",
+   "date": "2026-11-29",
+   "title": "India’s Q2 GDP, RBI monetary policy, GST collections data: key highlights in the week ahead",
+   "summary": "A look at the key economic developments, data releases, and market events that could shape the week ahead.",
+   "link": "https://www.livemint.com/economy/indias-q2-gdp-rbi-monetary-policy-gst-collections-data-economy-inflation-11795792771535.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
   {
    "id": "J0aWNsZTcxNzU0NzE1LmVjZQ",
    "date": "2026-11-29",
@@ -19,6 +58,83 @@
    ],
    "score": 5,
    "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE3NTY4NTAuZWNl",
+   "date": "2026-11-29",
+   "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
+   "summary": "Costa Rica has joined several Latin American countries in a rightward ​political shift and deepening ties with Washington, which gives military aid to Israel and sanctioned Ms. Albanese in 2025 over her criticisms of U.S. and Israeli policies ⁠in Gaza",
+   "link": "https://www.thehindu.com/news/international/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-barred-her-entry/article71756850.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTc1Njg4My5lY2U",
+   "date": "2026-11-29",
+   "title": "The Hindu Huddle LIVE: Uttam Kumar Reddy alleges delimitation Bill threatens social justice, questions use of 2011 Census",
+   "summary": "Congress leader N. Uttam Kumar Reddy has raised concerns over the proposed delimitation Bill, alleging that using 2011 Census data instead of updated figures would deny adequate representation to SCs, STs, OBCs and minorities",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NDMwNy5lY2U",
+   "date": "2026-11-29",
+   "title": "A dry spell for the folk",
+   "summary": "Drought, inflation and dwindling audiences have pushed Maharashtra’s tent Tamasha troupes into a financial crisis. Chinmay R. Gaikwad reports on how thousands of artistes and workers are struggling to sustain their livelihoods and keep the State’s traditional folk theatre alive, as they seek government support",
+   "link": "https://www.thehindu.com/news/national/maharashtra/a-dry-spell-for-the-folk/article71754307.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU0NTg2LmVjZQ",
+   "date": "2026-11-29",
+   "title": "Surging prices, stagnant wages hit household budget",
+   "summary": "Over the last year, food inflation has surged, driven by steep price hikes of onion, sugar, rice, oil; rents, school fees, health costs pinch as wages stay low amid a scarcity of jobs for the educated, driving social unrest: an exclusive series from The Hindu analysing the price-rise scenario",
+   "link": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
   },
   {
    "id": "ydGljbGU3MTc1NjczMi5lY2U",
@@ -94,6 +210,101 @@
    "gs": [
     "GS-2",
     "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc0MzcxNy5lY2U",
+   "date": "2026-11-29",
+   "title": "Order issued for implementation of Chief Minister’s Elderly Health Insurance Scheme in Tamil Nadu",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/order-issued-for-implementation-of-chief-ministers-elderly-health-insurance-scheme/article71743717.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU3MTgyLmVjZQ",
+   "date": "2026-11-29",
+   "title": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+   "summary": "A send-off ceremony took place on November 29, a day after the Makkah Defence Alliance's top decision-making body met in Islamabad, according to a statement issued by the Inter-Services Public Relations (ISPR), the media wing of the military",
+   "link": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU2OTgwLmVjZQ",
+   "date": "2026-11-29",
+   "title": "Pakistan measles cases rise as WHO warns of vaccination gaps",
+   "summary": "It stated that measles deaths worldwide have fallen to their lowest recorded level, but the highly contagious disease is regaining ground in several countries, including Pakistan, India and Bangladesh",
+   "link": "https://www.thehindu.com/news/international/pakistan-measles-cases-rise-as-who-warns-of-vaccination-gaps/article71756980.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU2OTkwLmVjZQ",
+   "date": "2026-11-29",
+   "title": "Taiwan votes to end 'nuclear-free homeland' policy; reopen door to nuclear power use",
+   "summary": "The island stopped operating its last operating nuclear power plant in 2025, although it is being refurbished and could restart in two years",
+   "link": "https://www.thehindu.com/news/international/taiwan-votes-to-end-nuclear-free-homeland-policy-reopen-door-to-nuclear-power-use/article71756990.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTU3OTg3MC5lY2U",
+   "date": "2026-11-29",
+   "title": "India operationalises resident mission in Costa Rica",
+   "summary": "The ties between India and Costa Rica have been on an upswing, with both sides looking at boosting engagements in the areas of trade, investment, pharmaceuticals and information technology",
+   "link": "https://www.thehindu.com/news/international/india-operationalises-resident-mission-in-costa-rica/article71579870.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -184,6 +395,262 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTY3NDQuZWNl",
+   "date": "2026-11-29",
+   "title": "Delimitation Bill Live: Stalin rejects Rahul’s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi",
+   "summary": "DMK’s Kanimozhi to meet Kharge to convey that the party is committed to support the delimitation Bill, ruling out the need for an INDIA bloc delegation to meet Stalin",
+   "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTY5NTguZWNl",
+   "date": "2026-11-29",
+   "title": "Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP",
+   "summary": "Congress Parliamentary Party chief Sonia Gandhi will be part of the group travelling to Chennai and Mumbai, along with Trinamool Congress chief Mamata Banerjee and Samajwadi Party chief Akhilesh Yadav",
+   "link": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU3MTI3LmVjZQ",
+   "date": "2026-11-29",
+   "title": "Delimitation Bill: Stalin firm on party’s stand as Congress leaders approach DMK",
+   "summary": "It was stated that top leaders of INDIA bloc will be making a last minute effort to persuade DMK to vote agaisnt the Delimitation Bill",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/delimitation-bill-stalin-rejects-rahuls-overture-as-india-bloc-delegation-heads-to-chennai/article71757127.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NzExMC5lY2U",
+   "date": "2026-11-29",
+   "title": "CAG signs 249 audit reports in 2025-26; recoveries at ₹4,251 crore",
+   "summary": "The Comptroller and Auditor General of India says its audit interventions led to recoveries of ₹4,251.34 crore, and that data-led audit, including remote and hybrid audit, is now part of its standard approach",
+   "link": "https://www.thehindu.com/news/national/cag-signs-249-audit-reports-in-2025-26-recoveries-at-4251-crore/article71757110.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NDc5OS5lY2U",
+   "date": "2026-11-29",
+   "title": "NIMHANS to host first international conference on suicide prevention",
+   "summary": "The four-day conference, themed ‘Suicide Prevention: A Multisectoral Approach for Sustainable Solutions’, will explore collaborative approaches through research, policy, healthcare and community engagement.",
+   "link": "https://www.thehindu.com/news/national/karnataka/nimhans-to-host-first-international-conference-on-suicide-prevention/article71754799.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NzA1Ny5lY2U",
+   "date": "2026-11-29",
+   "title": "For the first time, two women cadets top their streams at NDA",
+   "summary": "Cadet Gargi Paliwal and Cadet Divya Godara secured the first positions in the computer science and arts streams, respectively, says Pune-based premier defence institution",
+   "link": "https://www.thehindu.com/news/national/for-the-first-time-two-women-cadets-top-their-streams-at-nda/article71757057.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTAyNzkuZWNl",
+   "date": "2026-11-29",
+   "title": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
+   "summary": "The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away",
+   "link": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU2ODI4LmVjZQ",
+   "date": "2026-11-29",
+   "title": "News In Frames: The struggle behind the scenes",
+   "summary": "Tamasha artistes sustain one of Maharashtra’s most vibrant folk theatre forms amidst several hardships, including having to travel and live with bare-minimum facilities and a lack of privacy, while droughts dry up the income of their main patrons",
+   "link": "https://www.thehindu.com/photos/news-in-frames-the-struggle-behind-the-scenes/article71756828.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU3MTg2LmVjZQ",
+   "date": "2026-11-29",
+   "title": "Myanmar nationalists protest UN court's genocide ruling",
+   "summary": "The International Court of Justice found that Myanmar perpetrated genocide against its mostly Muslim Rohingya minority during a 2017 crackdown in Rakhine state",
+   "link": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NzE3OC5lY2U",
+   "date": "2026-11-29",
+   "title": "Philippines challenges Chinese vessel over 'illegal' survey off northern province",
+   "summary": "Tan Suo ‌Er Hao, a deep-sea research vessel ​operated by the Chinese Academy of Sciences that serves as a mothership for manned ⁠and unmanned submersibles, entered the Philippines’ EEZ on November 26 after",
+   "link": "https://www.thehindu.com/news/international/philippines-challenges-chinese-vessel-over-illegal-survey-off-northern-province/article71757178.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NjkxNy5lY2U",
+   "date": "2026-11-29",
+   "title": "China says ‘reunification' cannot be stopped, after Taiwan election",
+   "summary": "China views democratically governed Taiwan as its own territory and has never renounced the use of force to bring the island under its control. Taiwan’s government ‌rejects Beijing’s territorial claims",
+   "link": "https://www.thehindu.com/news/international/china-says-reunification-cannot-be-stopped-after-taiwan-election/article71756917.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "RGMxTUhKeVZqZFpNZz9vYz01",
+   "date": "2026-11-29",
+   "title": "Hasina eyes return to Bangladesh: Can Dhaka deny her a passport?",
+   "summary": "Hasina eyes return to Bangladesh: Can Dhaka deny her a passport? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDV0eFFPOU5pN0JCUGFZT0tJNzlhVTVLWUtlemIzdGduTHVKUDdLampubk5xb0E5X2xwZm1lMDdUOTdmQThQcDNVSmxqVTN0bXFNdlJqNHQ3LU9GVzNqYy1GaEdna3NSY2J6V2xmTl9ZaUJYTTNHOGpGN0tfN0xvV2VBRUVIWU9RYnc0UkhRUUxCWjdDMTMxTW84LTkyQXVpX0k4RV91d1piX1dtMHBVT3JQTlRqMVNTUEVXdzlnaVhFc0NldnRTZHpuWDdrQdIB1AFBVV95cUxPbWoxOGxzcnpXUE1zUmVycnIyR1BiUWprTndhcU9zaWRVSVhGLU1hbXFHZUl6YnFhWU5PbXpZSW5nUXpzQlc0TUpaVnZRSnhCZW1reFNHcnZqcUU0TGd5VEdfZzJ4NzZHX2R5MzFDbEd3eC1FZU5XQ3JtR0ttby1HTVV4TWdfNWprRUhocWcyUzZob2k4WHhFRnUwb2J1LTdyZEJTTU03Z0VaQ01wZU0wX3ktNDNGYVE3Q1hYZzlUelQ4T2RjSTM4NXJmTDc1MHJyVjdZMg?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5NTkyOTM2NzAyOC5odG1s",
+   "date": "2026-11-29",
+   "title": "Mint Explainer | Why the new US tariffs are much more than structural excess capacity",
+   "summary": "The Trump administration proposed a fresh set of tariffs on India and 13 other economies, accusing them of hurting American industry. Should India sign the trade deal?",
+   "link": "https://www.livemint.com/economy/us-tariffs-on-india-25-percent-trump-trade-policy-11795929367028.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5NTc4MDg3ODc2Mi5odG1s",
+   "date": "2026-11-29",
+   "title": "Centre may have to trim capex to meet FY27 fiscal deficit target: NIPFP",
+   "summary": "The NIPFP report says that the Centre's assumption of a contraction in major subsidies in FY27 could prove difficult to achieve",
+   "link": "https://www.livemint.com/economy/centre-may-have-to-trim-capex-to-meet-fy27-fiscal-deficit-target-nipfp-11795780878762.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
    ],
    "score": 2,
    "important": false
@@ -2404,6 +2871,23 @@
    "section": "Explained",
    "topics": [
     "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNjk3ODYyLmVjZQ",
+   "date": "2026-11-27",
+   "title": "Bluenami – Republican rout in midterm election",
+   "summary": "Democrats now control Congress, and Trump must deal with them on prices, immigration and the Iran war; the presidential veto limits what they can change and neither party has a clear leader for 2028",
+   "link": "https://www.thehindu.com/news/international/us-elections/bluenami-republican-rout-in-midterm-election/article71697862.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
    ],
    "gs": [
     "GS-2"
