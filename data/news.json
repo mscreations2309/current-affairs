@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:55:45.469Z",
+ "updated": "2026-11-29T00:36:41.293Z",
  "items": [
   {
    "id": "J0aWNsZTcxNzU0NzE1LmVjZQ",
@@ -21,6 +21,84 @@
    "important": true
   },
   {
+   "id": "ydGljbGU3MTc1NjczMi5lY2U",
+   "date": "2026-11-29",
+   "title": "Iran used Starlink in attacks on U.S. forces: report",
+   "summary": "Starlink is not licensed to operate in Iran but Elon Musk has previously said the service is active there.",
+   "link": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NTc2My5lY2U",
+   "date": "2026-11-29",
+   "title": "Hackers got into U.S. Air Force cloud computing system, but critical parts not impacted: report",
+   "summary": "A recent series of hackings and outages raised new concerns about the fragility of the country's digital networks and the prospect of continued disruptions",
+   "link": "https://www.thehindu.com/news/international/hackers-got-into-us-air-force-cloud-computing-system-but-critical-parts-not-impacted-report/article71755763.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTU1NTYuZWNl",
+   "date": "2026-11-29",
+   "title": "Delcy Rodriguez, Jorge Rodriguez and Diosdado Cabello | Venezuela’s capitulation to the U.S.",
+   "summary": "Since Nicolas Maduro’s abduction in January 2026, the Trump administration has taken de facto control of Venezuela’s oil trade and reshaped Caracas’s foreign policy, with little resistance from the country’s acting President and her allies",
+   "link": "https://www.thehindu.com/news/international/delcy-rodriguez-jorge-rodriguez-and-diosdado-cabello-venezuelas-capitulation-to-the-us/article71755556.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTU3MTUuZWNl",
+   "date": "2026-11-29",
+   "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+   "summary": "Initial information indicated the blast happened due to negligence at the depot storing explosives belonging to mining companies, Kunar Culture and Information Director said",
+   "link": "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTc1NDM3MC5lY2U",
    "date": "2026-11-29",
    "title": "AI stack to streamline legal governance, litigation management in Andhra Pradesh, says CM Naidu",
@@ -35,6 +113,77 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTUxNzguZWNl",
+   "date": "2026-11-29",
+   "title": "Will follow INDIA bloc on delimitation Bills: National Conference MP",
+   "summary": "MP Chowdry Mohammad Ramzan said the intention to increase the current strength of 540 seats has sparked apprehensions that “around 600 seats will go to North India and 200 to other regions”",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/will-follow-india-bloc-on-delimitation-bills-national-conference-mp/article71755178.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU0MzM0LmVjZQ",
+   "date": "2026-11-29",
+   "title": "WRD begins to desilt Jafrabad Supply Channel in Tirupattur to discharge excess rainwater into Palar river",
+   "summary": "Thick vegetation on the water channel has blocked free flow of rainwater to irrigation tanks downstream, during monsoon",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/wrd-begins-to-desilt-jafrabad-supply-channel-in-tirupattur-to-discharge-excess-rainwater-into-palar-river/article71754334.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU1NjAxLmVjZQ",
+   "date": "2026-11-29",
+   "title": "El Niño and north Tamil Nadu’s agrarian crisis",
+   "summary": "With a strong El Niño adding to the concerns over the monsoon’s performance, farmers are confronting an increasingly uncertain season.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/el-nino-and-north-tamil-nadus-agrarian-crisis/article71755601.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NTc2Mi5lY2U",
+   "date": "2026-11-29",
+   "title": "Eisenkot, Netanyahu to hold coalition talks on Nov. 29 after rotating PM offer",
+   "summary": "Yashar has so far agreed coalition deals with the left-leaning Democrats and the right-wing Israel Beiteinu party. Together, they have a combined total of 36 lawmakers — far short of the 61 needed for a majority in Israel's 120-seat parliament",
+   "link": "https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
@@ -1027,6 +1176,23 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTU1NjYuZWNl",
+   "date": "2026-11-28",
+   "title": "Hakeem Jeffries | History maker",
+   "summary": "The New York Congressman, set to become the first Black Speaker of the U.S. House, faces the challenge of holding a diverse party together while navigating the Trump presidency",
+   "link": "https://www.thehindu.com/news/international/hakeem-jeffries-history-maker/article71755566.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
