@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:44:39.659Z",
+ "updated": "2026-11-29T17:48:55.551Z",
  "items": [
   {
    "id": "J0aWNsZTcxNzU2NzgzLmVjZQ",
@@ -41,6 +41,25 @@
    "important": true
   },
   {
+   "id": "cnRpY2xlNzE3NTgwODEuZWNl",
+   "date": "2026-11-29",
+   "title": "Thirupparankundram case shows Article 144 allows State little wriggle room",
+   "summary": "Article 144 of the Constitution gives no breathing space or discretion to civil and judicial authorities; it binds all authorities, civil and judicial, in the territory of India to act in aid of the Supreme Court",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-case-shows-article-144-allows-state-little-wriggle-room/article71758081.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
    "id": "J0aWNsZTcxNzU0NzE1LmVjZQ",
    "date": "2026-11-29",
    "title": "Input subsidies must reach farmers affected by drought and cyclones without delay, says Andhra Pradesh CM",
@@ -74,6 +93,24 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "V4YjBZMGNqaGFORVU_b2M9NQ",
+   "date": "2026-11-29",
+   "title": "3 Bills on delimitation, women’s reservation: How they differ from April package",
+   "summary": "3 Bills on delimitation, women’s reservation: How they differ from April package The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNm9IbjBTcGdzV3BFcGVHTGNjMzZPT0lEN2xDN2dxb2NCTTJXTXRHM1dLUVIwR1AxcDMxWlk4Z0h1QlNNZ04yQWx5Mkh5QXNvQUU5SnJZR2tqT2pmaEhDVTBNaTVScjhHSUlRTUdfT2QyUXZlWWYxbzhJdFRSbWxVN3dwTW5MM0dMZHFLZHo1VGNiRTVIU3RHRTY1V3hLR2Jjbi1TanlodGRKMVRDSTJzYVZWMktnN2I3dXNXN9IBwwFBVV95cUxQS3o0dW9kdVF3UjNkeTRiTldqaWpzS24yamRHQTE0bU9GVFVIU01tNDFVVmtwa1JZd205NDRvWERCYlB4ZDBIUzdlQUgzYWhpNmtrRDgzTE9zVjB2bU5KUHZNRWNpZlhvWDRjQ0RBN2VoMzRHQnFfc0YtYTJLRzhQdmpuOEhILTJNSEJacG02b19CQV8tRThkN3QzeGpoSE5lMnJqeWs3T2dVMjF1OGRFaGZCNmxXX0tHQVUxb0Y0cjhaNEU?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 5,
    "important": true
@@ -132,6 +169,59 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTc5NzEuZWNl",
+   "date": "2026-11-29",
+   "title": "Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills",
+   "summary": "Opposition leaders meet on the morning of November 30 to assess numbers, finalise strategy and mount a 'credible fight' against the Constitution (132nd Amendment) Bill, 2026",
+   "link": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU4MDExLmVjZQ",
+   "date": "2026-11-29",
+   "title": "Ambiguity over K. Sudhakaran’s Lok Sabha attendance for Delimitation Bill vote leaves Congress in Keralam on tenterhooks",
+   "summary": "Though TV channels broadcast images of the Kannur MP leaving a hospital in Dubai on wheelchair, the KPCC is yet to confirm or deny reports that he was heading to New Delhi to take part in the voting. Sudhakaran’s son reportedly said that the hospital authorities had barred the family from meeting the MP.",
+   "link": "https://www.thehindu.com/news/national/kerala/ambiguity-over-k-sudhakarans-lok-sabha-attendance-for-delimitation-bill-vote-leaves-congress-in-keralam-on-tenterhooks/article71758011.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "tZVVp3VEZKTFJqVno_b2M9NQ",
+   "date": "2026-11-29",
+   "title": "What to monitor in July–September GDP data: Consumption to exports to agriculture",
+   "summary": "What to monitor in July–September GDP data: Consumption to exports to agriculture The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSTFNSVJQdXdKRnFuY2Z3ZXNpT0VLYzdOR0tEX1c5d3A3MWVEbzFycDJ4ZzZWZlQ0TmN0QXpQY1YzZi1LTl82ZExLa3JRVExyemtveUstUWo0MUtPRURoWGxUOHpJTVJ1Zk9nTzhFR3UtT0E3SHBqN0xWV1RDc3ZGblc0bmZteHF2UGxWMzNrVDhjZVpuNERPdllEdDNadXNpa3FEUldkLU1lV0l2UHdCdUhyQWhnTUF0WDdYa0pIek0wVzlCRUY2a3Y3Z1JVV3NKTDQyZXJyME9QUVR4UXZpbE9faDNud0phRnBMUktGNXPSAfABQVVfeXFMTkkxTUlSUHV3SkZxbmNmd2VzaU9FS2M3TkdLRF9XOXdwNzFlRG8xcnAyeGc2VmZUNE5jdEF6UGNWM2YtS05fNmRMS2tyUVRMcnprb3lLLVFqNDFLT0VEaFhsVDh6SU1SdWZPZ084RUd1LU9BN0hwajdMVldUQ3N2Rm5XNG5mbXhxdlBsVjMza1Q4Y2VabjRET3ZZRHQzWnVzaWtxRFJXZC1NZVdJdlB3QnVIckFoZ01BdFg3WGtKSHpNMFc5QkVGNmt2N2dSVVdzSkw0MmVycjBPUFFUeFF2aWxPX2gzbndKYUZwTFJLRjVz?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 4,
    "important": false
@@ -305,6 +395,133 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1ODQ5OS5lY2U",
+   "date": "2026-11-29",
+   "title": "Apprehensive about BJP's intentions, people opposing delimitation, says Prashant Kishor",
+   "summary": "Prashant Kishor claimed that a large section of society did not trust the BJP-led Government and even constitutional institutions like the Election Commission of India",
+   "link": "https://www.thehindu.com/news/national/apprehensive-about-bjps-intentions-people-opposing-delimitation-says-prashant-kishor/article71758499.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU4Mjk1LmVjZQ",
+   "date": "2026-11-29",
+   "title": "Shobha Karandlaje seeks to allay fears on delimitation, women’s reservation",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/karnataka/shobha-karandlaje-seeks-to-allay-fears-on-delimitation-womens-reservation/article71758295.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU3OTYyLmVjZQ",
+   "date": "2026-11-29",
+   "title": "Christians in State urged to make use of govt. welfare schemes",
+   "summary": "Karnataka Christian Community Development Corporation says they are aimed at promoting their economic, educational, social development",
+   "link": "https://www.thehindu.com/news/national/karnataka/christians-in-state-urged-to-make-use-of-govt-welfare-schemes/article71757962.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTgyNTguZWNl",
+   "date": "2026-11-29",
+   "title": "Telangana’s advantage is investment stability, safety, skilled workforce and moderate climate: Uttam Kumar Reddy",
+   "summary": "Irrigation Minister says Telangana has ensured policy stability across administrations which has helped Hyderabad and its surrounding areas emerge as an attractive destination not only in India but also globally, unlike some States where governments changed policies after coming to power thereby unsettling investors and entrepreneurs",
+   "link": "https://www.thehindu.com/news/national/telangana/telanganas-advantage-is-investment-stability-safety-skilled-workforce-and-moderate-climate-uttam-kumar-reddy/article71758258.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTgzMTguZWNl",
+   "date": "2026-11-29",
+   "title": "Attacks kill at least 4 in Ukraine, Russia as Moscow says it downed over 1,000 drones",
+   "summary": "In Zaporizhzhia, rescuers pulled a 14-year-old girl alive from the rubble after guided aerial bombs struck the city centre, regional Gov. Ivan Fedorov said",
+   "link": "https://www.thehindu.com/news/international/attacks-kill-at-least-4-in-ukraine-russia-as-moscow-says-it-downed-over-1000-drones/article71758318.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "Y0ZFhWUlltMW9SMFU_b2M9NQ",
+   "date": "2026-11-29",
+   "title": "Delimitation: All you need to know ahead of Parliament special session",
+   "summary": "Delimitation: All you need to know ahead of Parliament special session The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcXhDd1JTRGl3NzNZT0hIdXJDVnV1SGFGZGVhc1NvRlphRmV0Z0ZIN2c2SHpUaUFnRVdrWV9HR2cwOFU2eU5EeTNMTVlROGd0cHZpSEgxdFZPUWF6Sjh3aExfSjUyeXJMTE5fSk9BRXpwdnpuR3pHUWV6YlYzc1VVLXAyTVZtX0dRRGtOMm9JOTJtRDhRUHg2QUw2eUZmX2hoX3lKM1Z0ckJBU2lsV2l4X2VNQzk2d2dZUVEzM3R0YlExeHZ6cXoxWkdn0gHQAUFVX3lxTE5UUjIwRGphSm1wNWlqdDZDMERjejdqekVFTXNYSllXTVp1dWhWTDE2T2RKUXk0ZGN6dnNwcmZ1NnBVVGlxM0FsRjI2amRyUzk5Q3pVczZoRjNKdmJObVN0UUphWXFaM1I2RW5WZDZqazI4d3dQUGZVZlAyYmlnTVNjTFNLMXdTSlNDMDlDVTdscjMyemVISm1JY2hZVDNjdVE3SFdZWnJBcEYxLVQzcEFwcDY0R1JFOFd0bUEzS08zbFFjck9oazV4dXVRYm1oR0U?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "RWRpWW1oM1NFeDNVUT9vYz01",
+   "date": "2026-11-29",
+   "title": "Q2 GDP data tomorrow: Why an 8% headline growth number doesn’t tell the full story of India’s economy",
+   "summary": "Q2 GDP data tomorrow: Why an 8% headline growth number doesn’t tell the full story of India’s economy The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlVSOHZsVzhpSG1zUGRzY1pUM1YwbTdBci0tcEtVLXNlQXFVM3FiMDBPY3lyX3AwMkdWWTJzeXVPN2tTdTdQQUFaYlRnTmY1RUxSanRhcU5RLXNNdlN6eWd0eE8xdTRPMmUxa0lZeVhFVzE5Q19nc1l4UjdJM2ZBR2F1VGIweENJZzRBbEE3a096ckVEVkR2ZG1pb0l3aXdRdUNveWE3NVlsXzc3RVBIM3F4ZFhselHSAb4BQVVfeXFMT3gzYUdIelBUQUNWU095WmRhMFZ5dWlURklpUkhwTDAzUnluaEZZTG1faWtWX0xLTmhmLWVPbVNORzJ1Njk5U21KUklaTV92MlhHOUpIcGEwQU4xc2h4SkdGTUhpajR0dl9ZS2lGWFN4NTI4VU5LQnFLelJMZHliaU1UbTJVR0ZmbVBIY2piVkMzTlkyWXQ1ZHl6QUNSbUIwRmZCTHNqQ19XcFJab3c4OWJRemRXMEdiYmh3SEx3UQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -651,6 +868,386 @@
    "gs": [
     "GS-3",
     "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTgyODYuZWNl",
+   "date": "2026-11-29",
+   "title": "I was caught between Supreme Court and temple in deepam row, Madurai Collector tells Supreme Court",
+   "summary": "Nishant Krishna says revenue and police officials under his direct control had already been deployed, waiting for a word from the temple management about who would be the members of the team to light the lamp at the deepathoon on the Thirupparankundram hillock",
+   "link": "https://www.thehindu.com/news/national/i-was-caught-between-supreme-court-and-temple-in-deepam-row-madurai-collector-tells-supreme-court/article71758286.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTgyMTUuZWNl",
+   "date": "2026-11-29",
+   "title": "Centre’s clarification has prompted several parties to extend support to Delimitation Bill: Palaniswami",
+   "summary": "The DMK had extended support to the Bill after its demands were accepted by the Centre, says the AIADMK leader",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/centres-clarification-has-prompted-several-parties-to-extend-support-to-delimitation-bill-palaniswami/article71758215.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1Nzc3Mi5lY2U",
+   "date": "2026-11-29",
+   "title": "Accused in old terror cases will be hunted down; victims to receive justice: J&K L-G",
+   "summary": "J&K Lieutenant Governor Manoj Sinha handed over appointment letters to kin of over 61 terror victims, including relatives of two Special Police Officers",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/accused-in-old-terror-cases-will-be-hunted-down-victims-to-receive-justice-jk-l-g/article71757772.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTgyMjMuZWNl",
+   "date": "2026-11-29",
+   "title": "Academics, activists urge DMK, NCP (SP) to oppose Delimitation Bills",
+   "summary": "The letter cautions the two parties, citing the examples of Assam and Jammu & Kashmir, that gerrymandering done in these two States could be replicated across the country",
+   "link": "https://www.thehindu.com/news/national/academics-activists-urge-dmk-ncp-sp-to-oppose-delimitation-bills/article71758223.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1ODM2Ny5lY2U",
+   "date": "2026-11-29",
+   "title": "Telangana to set up incubation and innovation hubs in all 33 districts: Sridhar Babu",
+   "summary": "Minister says government is focusing on safeguarding conventional jobs while creating high-value employment opportunities through AI adoption and the reskilling and upskilling of youth",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-to-set-up-incubation-and-innovation-hubs-in-all-33-districts-sridhar-babu/article71758367.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU3ODY5LmVjZQ",
+   "date": "2026-11-29",
+   "title": "Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail",
+   "summary": "Congress leaders Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi, and others arrived at DMK leader M.K. Stalin’s residence in Chennai on November 29 to seek support against the Delimitation Bill",
+   "link": "https://www.thehindu.com/news/national/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-talks-with-mk-stalin-fail/article71757869.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU3NzY5LmVjZQ",
+   "date": "2026-11-29",
+   "title": "2,000 professors, 1,000 university lecturers will be recruited soon, says Rayaraddi",
+   "summary": "The Higher Education Minister and Gadag district in-charge says that 440 government degree colleges will get permanent principals",
+   "link": "https://www.thehindu.com/news/national/karnataka/2000-professors-1000-university-lecturers-will-be-recruited-soon-says-rayaraddi/article71757769.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NzYwNS5lY2U",
+   "date": "2026-11-29",
+   "title": "Six devotees injured after drone falls on them at temple event in Ranipet",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/six-devotees-injured-after-drone-falls-on-them-at-temple-event-in-ranipet/article71757605.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTc1MzYuZWNl",
+   "date": "2026-11-29",
+   "title": "Mandya ARAI centre: JD(S) targets Congress MLA over uncertainty",
+   "summary": "In a post on social media platform X by the JD(S), the party questions why the State government did not obtain Cabinet approval for the 100 acres earmarked for the project despite announcing the land allocation in the Budget",
+   "link": "https://www.thehindu.com/news/national/karnataka/mandya-arai-centre-jds-targets-congress-mla-over-uncertainty/article71757536.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1ODAyMC5lY2U",
+   "date": "2026-11-29",
+   "title": "Shoranur set to host district school arts festival",
+   "summary": "Nearly 10,000 students are to compete in 224 events at 15 venues across the town until December 4",
+   "link": "https://www.thehindu.com/news/national/kerala/shoranur-set-to-host-district-school-arts-festival/article71758020.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NDQ0MS5lY2U",
+   "date": "2026-11-29",
+   "title": "Keralam rolls out a uniform cancer screening protocol",
+   "summary": "The new screening protocol, formulated under the Kerala Health System Improvement Programme, is designed to transform cancer detection in Keralam into a systematic, accountable, and people-centred public health programme, fully aligned with the Kerala Cancer Control Strategy",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-rolls-out-a-uniform-cancer-screening-protocol/article71754441.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTc4MTIuZWNl",
+   "date": "2026-11-29",
+   "title": "Devotees allowed to light deepam at Deepamandam atop Thirupparankundram hillock",
+   "summary": "They can light deepam every day from 10 a.m. to 4.30 p.m. till December 15; Till then, the hillock will be under CRPF security. The Madurai City Police are guarding the Subramania Swamy Temple and the outer periphery of the hillock",
+   "link": "https://www.thehindu.com/news/cities/Madurai/devotees-allowed-to-light-deepam-at-deepamandam-atop-thirupparankundram-hillock/article71757812.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU4MTA3LmVjZQ",
+   "date": "2026-11-29",
+   "title": "More girls receive HPV vaccine in Kozhikode district",
+   "summary": "The total number of vaccinated persons in the district has reached 16,088 now, say Health department officials",
+   "link": "https://www.thehindu.com/news/national/kerala/more-girls-receive-hpv-vaccine-in-kozhikode-district/article71758107.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU3NzY2LmVjZQ",
+   "date": "2026-11-29",
+   "title": "SC judge urges judicial officers to uphold conscience and deliver impartial justice",
+   "summary": "Supreme Court judge Justice Prashant Kumar Mishra calls upon young judges to display courage and integrity like Mahabharata’s Vikarna; Justice S.V.N. Bhatti stresses humility, commitment, and judicial responsibility",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/sc-judge-urges-judicial-officers-to-uphold-conscience-and-deliver-impartial-justice/article71757766.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU4NDY0LmVjZQ",
+   "date": "2026-11-29",
+   "title": "Bangladeshis would have suffered ‘kicks from Pakistani military boots’ without independence: Hasina",
+   "summary": "Sheikh Hasina’s comments coincided with fresh violence in Bangladesh that led to two deaths",
+   "link": "https://www.thehindu.com/news/international/bangladeshis-would-have-suffered-kicks-from-pakistani-military-boots-without-independence-hasina/article71758464.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1ODQ1NS5lY2U",
+   "date": "2026-11-29",
+   "title": "Iran's supreme leader orders Intelligence Ministry overhaul",
+   "summary": "Esmail Khatib, Iran’s last Intelligence Minister, ‌was ⁠killed in an Israeli strike on March ⁠18 this year and no successor has been named.",
+   "link": "https://www.thehindu.com/news/international/irans-supreme-leader-orders-intelligence-ministry-overhaul/article71758455.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTgzOTguZWNl",
+   "date": "2026-11-29",
+   "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+   "summary": "Mr. Eisenkot and his potential partners won a total of 48 ​seats in the election, well short of a majority in the 120-seat parliament.",
+   "link": "https://www.thehindu.com/news/international/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu/article71758398.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1ODMxNi5lY2U",
+   "date": "2026-11-29",
+   "title": "Drone attacks kill 14 civilians in Sudan's West Kordofan",
+   "summary": "The Kordofan Observatory blamed both attacks on drones operated by the Sudanese army",
+   "link": "https://www.thehindu.com/news/international/drone-attacks-kill-14-civilians-in-sudans-west-kordofan/article71758316.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU3MjIzLmVjZQ",
+   "date": "2026-11-29",
+   "title": "Awami League activist killed in fresh violence in Bangladesh",
+   "summary": "Crude bomb explosions, arson attacks and highway blockades were reported from several parts of the country despite heightened security arrangements after Hasina announced plans to return home on December 16",
+   "link": "https://www.thehindu.com/news/international/awami-league-activist-killed-in-fresh-violence-in-bangladesh/article71757223.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cHFVblpOVG1GT2NGOD9vYz01",
+   "date": "2026-11-29",
+   "title": "Why Pakistan has issued a Rs 200 coin to honour a 19th-century Hindu saint",
+   "summary": "Why Pakistan has issued a Rs 200 coin to honour a 19th-century Hindu saint The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcEtaV1ZaYnFpRW54a3lfS2V5eWpwVDJhVkhiQVBrODVDSUFYSFY4aEM3b0NjeG9pYXBBTnpRdklrRkhXQkRCbGlRY1VDMDVFVVNsaUg4M2FDb1J2TFlKaHBQNnpKR0R4UElrTkJWQlkzcmdNOGkxckdyN0xjNzRId284b0N1OGZlMVAyZzNZYmlfbXZoQ1Zzb0RJVUNuMlhfeFVyZkN0SzBualQ0bXB5RUZIR3JJSEYwVkwxUE1lVEtzV3UzQ3pMdWlwc1d3TkY4ay0zUVpR0gHcAUFVX3lxTFA3eHljUTdDTy1SSm1oQTJRTm93OWZ4MUxFdGZUZnhNaFVTRndnQ20wTVkwSHR6Y2c0Z2tNZ2IydDRXS0VneEdQekhTWS1pZkgzNFhCYklxUUpDbEpHUUpEekRpbFJ5RGE3SGQ0ME5ybGxacEVvejZLZF81WXN3eUhVbmVwUDlWQ0NIQlBIM2M2RXJtTXplVG1jQlRkb0dYZVhsdnBxdjVMalJpSUNUVDk3UENZblUtdzhKYWpYNVpDVUh3cV9aa2l6TWM1cHAxX1doRkpqUnZNTmFOcF8?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5NTk0MjA5ODE0OC5odG1s",
+   "date": "2026-11-29",
+   "title": "The food-fuel nexus: How war, El Niño and state price gaps complicate RBI’s rate call",
+   "summary": "When the designated government panel meets in early-December to decide on increasing interest rates, its policy choices will also be complicated by regional patterns in prices.",
+   "link": "https://www.livemint.com/economy/rbi-mpc-inflation-regional-price-gaps-interest-rates-11795942098148.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 2,
    "important": false
