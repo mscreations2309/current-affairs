@@ -1,6 +1,256 @@
 {
- "updated": "2026-11-29T17:48:55.551Z",
+ "updated": "2026-11-30T00:11:01.026Z",
  "items": [
+  {
+   "id": "xNzk1OTQzOTcxODUyLmh0bWw",
+   "date": "2026-11-30",
+   "title": "RBI seen raising rates by 25 bps, but inflation risks keep bigger hike on table",
+   "summary": "The RBI’s Monetary Policy Committee may raise the benchmark repo rate by 25 basis points to 5.75%, according to six of the 10 economists surveyed by Mint.",
+   "link": "https://www.livemint.com/economy/rbi-seen-raising-rates-by-25-bps-but-inflation-risks-keep-bigger-hike-on-table-11795943971852.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE3NTc4OTQuZWNl",
+   "date": "2026-11-30",
+   "title": "INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill",
+   "summary": "The support of the DMK’s 22 Lok Sabha MPs and eight Rajya Sabha members, is crucial for the passage of the Bill",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/india-blocs-outreach-fails-stalin-says-dmk-has-no-option-but-to-support-delimitation-bill/article71757894.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU4NDgxLmVjZQ",
+   "date": "2026-11-30",
+   "title": "DMK has betrayed T.N.’s interests on delimitation: Aadhav Arjuna",
+   "summary": "He says the number of Lok Sabha seats should remain at the existing 543 for the next 25 years, and the 33% reservation for women should be implemented within the existing strength of the House",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/dmk-has-betrayed-tns-interests-on-delimitation-aadhav-arjuna/article71758481.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTg3MjEuZWNl",
+   "date": "2026-11-30",
+   "title": "Israel approves ‘pilot’ deployment of international stabilisation force in Gaza",
+   "summary": "Israel, ‌it said, ​would continue to work with ⁠the U.S. and President Donald ‌Trump’s Board of Peace on all matters related to Gaza",
+   "link": "https://www.thehindu.com/news/international/israel-approves-pilot-deployment-of-international-stabilisation-force-in-gaza/article71758721.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTc2OTAuZWNl",
+   "date": "2026-11-30",
+   "title": "Bengal Biennale holds its second edition across Kolkata and Shantiniketan",
+   "summary": "The art festival will bring together national and international artists across generations and showcase their art in galleries, heritage venues, and alternative spaces",
+   "link": "https://www.thehindu.com/news/national/west-bengal/bengal-biennale-holds-its-second-edition-across-kolkata-and-shantiniketan/article71757690.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1ODUzNS5lY2U",
+   "date": "2026-11-30",
+   "title": "NPF seeks two more Lok Sabha berths, one additional RS seat for Nagaland under delimitation",
+   "summary": "Nagaland currently has one seat each in the two houses of Parliament",
+   "link": "https://www.thehindu.com/news/national/nagaland/npf-seeks-two-more-lok-sabha-berths-one-additional-rs-seat-for-nagaland-under-delimitation/article71758535.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU4NzA5LmVjZQ",
+   "date": "2026-11-30",
+   "title": "Will support 50% reservation for women if there is sub-quota for vulnerable sections: Tejashwi",
+   "summary": "\"Those who are criticising us on the issue of women's reservation must first remember that the bill was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam",
+   "link": "https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1OTM0Mi5lY2U",
+   "date": "2026-11-30",
+   "title": "China’s Shenzhou-23 spacecraft with Pakistani astronaut returns safely: state media",
+   "summary": "The three astronauts exited the capsule and were in good physical condition, the report said, describing the mission as a \"complete success”",
+   "link": "https://www.thehindu.com/sci-tech/science/chinas-shenzhou-23-spacecraft-with-pakistani-astronaut-returns-safely-state-media/article71759342.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU4ODcxLmVjZQ",
+   "date": "2026-11-30",
+   "title": "Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party",
+   "summary": "In the communication, she directed Mr. Banerjee to be present in the House from 11 a.m. on November 30 and December 1 and remain there until voting on the delimitation bill concludes. It also specifically asked him to vote in favour of the motions for consideration and passage of the bill",
+   "link": "https://www.thehindu.com/news/national/west-bengal/delimitation-bill-kakoli-ghosh-issues-whip-to-abhishek-banerjee-in-name-of-tmc-parliamentary-party/article71758871.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU4NDM5LmVjZQ",
+   "date": "2026-11-30",
+   "title": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
+   "summary": "Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”",
+   "link": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTgwNzEuZWNl",
+   "date": "2026-11-30",
+   "title": "Find courage to withstand pressure: Rohit Pawar urges Supriya Sule to oppose delimitation Bill",
+   "summary": "In the letter addressed to Supriya Sule, the Karjat-Jamkhed MLA said there is widespread resentment among party workers against the Bill",
+   "link": "https://www.thehindu.com/news/national/maharashtra/do-not-support-delimitation-bill-rohit-tells-sule-says-bjp-sympathisers-in-ncp-sp-pushing-move/article71758071.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1ODEyNi5lY2U",
+   "date": "2026-11-30",
+   "title": "A few TNCC leaders say State leadership’s attitude towards the DMK soured the relationship between the parties",
+   "summary": "They also feel unwarranted political manoeuvres by some leaders before the last Assembly election has contributed to the DMK’s decision to back the Delimitation Bill now",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/a-few-tncc-leaders-say-state-leaderships-attitude-towards-the-dmk-soured-the-relationship-between-the-parties/article71758126.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU4ODcwLmVjZQ",
+   "date": "2026-11-30",
+   "title": "Saudi coalition, Houthis trade strikes after evacuation warnings",
+   "summary": "The Houthis said they had targeted the port in Jeddah as well as gas and military targets across the kingdom; Saudi-led coalition said they responded by striking the Houthi-held port of Ras Isa in Yemen",
+   "link": "https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1ODczNi5lY2U",
+   "date": "2026-11-30",
+   "title": "Former Bangladesh Minister arrested amid fresh unrest during Awami League lockdown",
+   "summary": "Two people associated with the party were killed and several others injured in clashes with workers of the ruling BNP, according to local media reports",
+   "link": "https://www.thehindu.com/news/international/former-bangladesh-minister-arrested-amid-fresh-unrest-during-awami-league-lockdown/article71758736.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "J0aWNsZTcxNzU2NzgzLmVjZQ",
    "date": "2026-11-29",
@@ -55,6 +305,27 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE3NTc3NDYuZWNl",
+   "date": "2026-11-29",
+   "title": "Mineral melee: on Mines and Minerals (Development and Regulation) Amendment Act 2026",
+   "summary": "Taxes must not be raised at the cost of development of mining regions",
+   "link": "https://www.thehindu.com/opinion/editorial/mineral-melee-on-mines-and-minerals-development-and-regulation-amendment-act-2026/article71757746.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
    ],
    "score": 6,
    "important": true
@@ -522,6 +793,23 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1ODU0NC5lY2U",
+   "date": "2026-11-29",
+   "title": "Delimitation Bills: Keralam Congress MP Sudhakaran discharged from Dubai hospital, to reach Delhi",
+   "summary": "The Kannur MP is expected to reach Delhi on Monday morning and attend the Parliament session, during which the delimitation Bills are scheduled to be introduced, according to Congress leaders",
+   "link": "https://www.thehindu.com/news/national/kerala/delimitation-bills-keralam-congress-mp-sudhakaran-discharged-from-dubai-hospital-to-reach-delhi/article71758544.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -1248,6 +1536,40 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTgyNTUuZWNl",
+   "date": "2026-11-29",
+   "title": "Support for the Delimitation Bill is ‘betrayal’: Uddhav Thackeray",
+   "summary": "Thackeray urges DMK chief to reconsider, says he is betraying Tamil Nadu; says Sharad Pawar should consider interests of State and country, not just party; Shiv Sena (UBT) whip to MPs includes six who joined Eknath Shinde",
+   "link": "https://www.thehindu.com/news/cities/mumbai/support-for-the-delimitation-bill-is-betrayal-uddhav-thackeray/article71758255.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU3NzU2LmVjZQ",
+   "date": "2026-11-29",
+   "title": "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
+   "summary": "The Supreme Court’s directions to FSSAI must be implemented immediately",
+   "link": "https://www.thehindu.com/opinion/editorial/saying-it-as-it-is-on-the-supreme-courts-directions-to-the-fssai/article71757756.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
