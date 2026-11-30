@@ -1,6 +1,41 @@
 {
- "updated": "2026-11-30T00:11:01.026Z",
+ "updated": "2026-11-30T08:20:49.727Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxNzU5NTQ4LmVjZQ",
+   "date": "2026-11-30",
+   "title": "Special Parliamentary session on Delimitation LIVE: Lok Sabha debates Delimitation-related Bills",
+   "summary": "Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says the Constitution Amendment Bill will not interfere with the free functioning of Parliament",
+   "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxNzU5OTU2LmVjZQ",
+   "date": "2026-11-30",
+   "title": "Delimitation Bill 2026: Who’s backing the Bill and who isn’t?",
+   "summary": "Centre introduces three Constitution Amendment bills to expand Lok Sabha seats and reserve 33% for women, while freezing delimitation figures until 2051; Know who backs the legislation and who doesn’t.",
+   "link": "https://www.thehindu.com/news/national/delimitation-bill-2026-who-backs-nda-and-who-does-not-lok-sabha-parliament-bill-update/article71759956.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
   {
    "id": "xNzk1OTQzOTcxODUyLmh0bWw",
    "date": "2026-11-30",
@@ -68,6 +103,80 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1OTYyMi5lY2U",
+   "date": "2026-11-30",
+   "title": "Naidu urges political parties to support women’s reservation, delimitation Bills",
+   "summary": "Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-political-parties-to-support-womens-reservation-delimitation-bills/article71759622.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NjAwNjIuZWNl",
+   "date": "2026-11-30",
+   "title": "Supreme Court refers Kolkata Municipal Corporation delimitation case back to HC for hearing by Division Bench",
+   "summary": "The top court said the parties involved must not “embarrass” the High Court Bench, which would hear the case, by seeking unnecessary adjournments",
+   "link": "https://www.thehindu.com/news/cities/kolkata/supreme-court-refers-kolkata-municipal-corporation-delimitation-case-back-to-hc-for-hearing-by-division-bench/article71760062.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1ODUyNS5lY2U",
+   "date": "2026-11-30",
+   "title": "29 activists held over attempt to protest against Delimitation Bill in Dadar; Marathi Abhyas Kendra chief injured",
+   "summary": "Delimitation exercise may weaken the political influence of Maharashtra and southern States while increasing the numerical dominance of northern States in Parliament, it says",
+   "link": "https://www.thehindu.com/news/cities/mumbai/29-activists-held-over-attempt-to-protest-against-delimitation-bill-in-dadar-marathi-abhyas-kendra-chief-injured/article71758525.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTk1OTcuZWNl",
+   "date": "2026-11-30",
+   "title": "White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill",
+   "summary": "Nvidia's board fired and then later reinstated Jensen Huang after an unusual intervention by Mr. Trump, whose economic policy is staked on growth in the artificial intelligence sector",
+   "link": "https://www.thehindu.com/news/international/white-house-downplays-security-risk-of-jensen-huangs-affair-as-nvidia-ceo-heads-to-capitol-hill/article71759597.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 4,
    "important": false
@@ -142,6 +251,82 @@
    "gs": [
     "GS-2",
     "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzQ5Njc0LmVjZQ",
+   "date": "2026-11-30",
+   "title": "Why Delimitation Bill failed to pass in Parliament in April 2026",
+   "summary": "Why the Delimitation Bill failed in Parliament in April 2026 and how the political arithmetic changed since then; here’s what to know",
+   "link": "https://www.thehindu.com/news/national/why-delimitation-bill-could-not-be-passed-in-parliament-in-april-2026-numbers-stakes-context/article71749674.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2MDEyNC5lY2U",
+   "date": "2026-11-30",
+   "title": "Lakhimpur Kheri violence: Supreme Court asks U.P. Government to file fresh status report on progress of trial",
+   "summary": "The Bench asked the State to detail the status of both pending trials — the main case arising from the October 2021 violence and the counter case filed by the accused against the protesting farmers",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/lakhimpur-kheri-violence-supreme-court-asks-up-government-to-file-fresh-status-report-on-progress-of-trial/article71760124.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTk2NjUuZWNl",
+   "date": "2026-11-30",
+   "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+   "summary": "The conflict in West Asia upended oil shipments by slowing tanker traffic through the Strait of Hormuz; Western sanctions against Russia and recent strikes on its refineries have constrained diesel exports and worsened a global supply gap",
+   "link": "https://www.thehindu.com/news/national/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article71759665.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU5NjI1LmVjZQ",
+   "date": "2026-11-30",
+   "title": "How did the leftist government fall in Spain? | Explained",
+   "summary": "While the Sanchez government made waves with its progressive policies, including a strong anti-imperialist stand amid U.S. President Donald Trump’s disruptive second term, the economy took a hit which translated into massive protests in October over a housing crisis",
+   "link": "https://www.thehindu.com/news/international/how-did-the-leftist-government-fall-in-spain-explained/article71759625.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -247,6 +432,189 @@
    "gs": [
     "GS-2",
     "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NjAxOTEuZWNl",
+   "date": "2026-11-30",
+   "title": "Keralam Assembly: War of words between UDF, LDF over state of health sector; K. Muraleedharan’s remarks draw flak",
+   "summary": "Opposition stages walkout after adjournment motion is rejected",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-assembly-war-of-words-between-udf-ldf-over-state-of-health-sector-k-muraleedharans-remarks-draw-flak/article71760191.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU5NzcwLmVjZQ",
+   "date": "2026-11-30",
+   "title": "DMK’s stand on delimitation against Tamil Nadu’s political tradition: Ramesh Chennithala",
+   "summary": "Chennithala says all INDIA bloc MPs from Keralam will vote against the Bill, which he describes as ‘a threat to the country’s federal structure and democracy’",
+   "link": "https://www.thehindu.com/news/national/kerala/dmks-stand-on-delimitation-against-tamil-nadus-political-tradition-ramesh-chennithala/article71759770.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1Nzg0Ny5lY2U",
+   "date": "2026-11-30",
+   "title": "Why newly carved Anantnag Lok Sabha, Padder–Nagseni Assembly in J&K are eye-openers ahead of delimitation",
+   "summary": "There was a brazen attempt to pack up Muslims in one constituency and allow the dominance of Hindu voters in the others in the region, with around a 50-50 Hindu-Muslim ratio like the Chenab Valley",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/why-newly-carved-anantnag-lok-sabha-paddernagseni-assembly-in-jk-are-eye-openers-ahead-of-delimitation/article71757847.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTk5ODQuZWNl",
+   "date": "2026-11-30",
+   "title": "Physical education teacher electrocuted while plucking arecanuts in Keralam’s Malappuram",
+   "summary": "Mujeeb was known for his contributions to sports at his school, which had won several accolades in competitions under his guidance",
+   "link": "https://www.thehindu.com/news/national/kerala/physical-education-teacher-electrocuted-while-plucking-arecanuts-in-keralams-malappuram/article71759984.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1NzY5OC5lY2U",
+   "date": "2026-11-30",
+   "title": "Kumta Chalo on November 30 in protest against Hubballi-Ankola rail project",
+   "summary": "Akk Foundation Trust is organising it citing the potential impact of the proposed project on Western Ghats, wildlife, the livelihood of farmers",
+   "link": "https://www.thehindu.com/news/national/karnataka/kumta-chalo-today-in-protest-against-hubballi-ankola-rail-project/article71757698.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU5OTM3LmVjZQ",
+   "date": "2026-11-30",
+   "title": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
+   "summary": "Airstrikes and artillery fire killed 49 people and wounded more than 90 in rebel-held territory on Saturday, according to local residents and an aid worker, a week after the ICJ’s genocide ruling",
+   "link": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzU5NTk5LmVjZQ",
+   "date": "2026-11-30",
+   "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un on state visit",
+   "summary": "Experts said the opening of the New Yalu River Bridge was a key symbol of strengthening ties between North Korea and China and reflected their intent to expand trade",
+   "link": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTk5MDYuZWNl",
+   "date": "2026-11-30",
+   "title": "Israel probes alleged attacks on foreign journalists in West Bank",
+   "summary": "The Foreign Press Association said German journalists were beaten and had a camera stolen in the Jordan Valley, as police opened two investigations",
+   "link": "https://www.thehindu.com/news/international/israel-probes-alleged-attacks-on-foreign-journalists-in-west-bank/article71759906.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTY5NDI2MjcyLmVjZQ",
+   "date": "2026-11-30",
+   "title": "The breast cancer crisis in India and the need for AI integration in early detection",
+   "summary": "A holistic approach—strengthening grassroots healthcare, raising awareness, and integrating AI screening—can be transformative in reducing India’s breast cancer burden, enhancing the overall quality of cancer care and saving countless lives",
+   "link": "https://www.thehindu.com/sci-tech/health/the-breast-cancer-crisis-in-india-and-the-need-for-ai-integration-in-early-detection/article69426272.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5NjAxMzI2MDI5OS5odG1s",
+   "date": "2026-11-30",
+   "title": "The global job crisis leaving millions of young people behind",
+   "summary": "Around the world, an estimated 257 million young people have ‘NEET’ status—not in education, employment or training. India is a prominent contributor. And it’s not projected to get any better.",
+   "link": "https://www.livemint.com/economy/india-youth-unemployment-neet-crisis-ilo-report-2025-11796013260299.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 2,
    "important": false
@@ -382,6 +750,24 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxNzU3ODgxLmVjZQ",
+   "date": "2026-11-29",
+   "title": "Late to silicon age, India faces long climb to chip independenc",
+   "summary": "India imports most of the chips it uses, which are inputs for almost every manufactured product; semiconductors are seen as a matter of national and economic security and the Semicon India programme has approved 12 manufacturing units so far, with investments of over ₹1.64 lakh crore",
+   "link": "https://www.thehindu.com/sci-tech/science/late-to-silicon-age-india-faces-long-climb-to-chip-independenc/article71757881.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 5,
    "important": true
@@ -809,6 +1195,25 @@
     "Polity & Governance"
    ],
    "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTcxODguZWNl",
+   "date": "2026-11-29",
+   "title": "DREADD: Chinese scientists have started testing daring brain therapy",
+   "summary": "DREADD is a combination of gene therapy with a repurposed antipsychotic, which most researchers had long considered to be too risky to try in humans. But China’s regulators and scientists, it seems, have decided the risk might be worth testing",
+   "link": "https://www.thehindu.com/sci-tech/science/dreadd-chinese-scientists-have-started-testing-daring-brain-therapy/article71757188.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
     "GS-2"
    ],
    "score": 3,
@@ -1567,6 +1972,42 @@
    "section": "Editorial",
    "topics": [
     "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1Njc3Mi5lY2U",
+   "date": "2026-11-29",
+   "title": "Who foots the bill for money lost to phishers",
+   "summary": "The bank must resolve the complaint and determine liability within 90 days. The burden of establishing customer liability, however, rests with the bank",
+   "link": "https://www.thehindu.com/business/Economy/who-foots-the-bill-for-money-lost-to-phishers/article71756772.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc0MjQ0Ni5lY2U",
+   "date": "2026-11-29",
+   "title": "As India frames new Aircraft (Public Health) Rules, what passengers should know",
+   "summary": "The primary and substantial change is the shift from quarantinable diseases to an ‘all hazard’ approach",
+   "link": "https://www.thehindu.com/sci-tech/health/as-india-frames-new-aircraft-public-health-rules-what-passengers-should-know/article71742446.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues"
    ],
    "gs": [
     "GS-2"
