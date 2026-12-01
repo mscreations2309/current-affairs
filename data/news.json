@@ -1,6 +1,27 @@
 {
- "updated": "2026-11-30T22:30:20.768Z",
+ "updated": "2026-12-01T11:46:12.773Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxNzY0NjQzLmVjZQ",
+   "date": "2026-12-01",
+   "title": "Scientists urge end to impasse over IPCC climate reports",
+   "summary": "Dozens of countries in Europe, Africa and the Pacific want the next set of IPCC reports available at the 2028 climate summit. But a smaller number of countries, including Saudi Arabia, India and Russia, are pushing for the IPCC’s ‘seventh assessment report’ to be delayed until 2029",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/scientists-urge-end-to-impasse-over-ipcc-climate-reports/article71764643.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "International Relations",
+    "Reports & Indices",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims",
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
   {
    "id": "J0aWNsZTcxNzYyNTU2LmVjZQ",
    "date": "2026-12-01",
@@ -11,6 +32,24 @@
    "section": "International",
    "topics": [
     "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "eWJHNDJibVIxYkhFND9vYz01",
+   "date": "2026-12-01",
+   "title": "Delimitation and women’s reservation bills: How the RJD and JD(U)’s stands have evolved",
+   "summary": "Delimitation and women’s reservation bills: How the RJD and JD(U)’s stands have evolved The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdmJGLVNOX2JDM2RsbU5fdUFjLUNMRmdjNDhMclB2RUVvY19Zal8xMkdGZzRodHp6c1RMZjNhVjU2bU9hZ0ZCQmFaS2xMUUxKYjE2bGVFVjFhaFJmRDY2RVBNZC1WdDZBSkR1SHIzVEc2WEFGbVd1ZUcxSkRHWGRkZTNDa19UZUxuRFppaWtKWHZPcEtwRDYwUW14SnZtcnlHQmpyanY0czh6WWN1N2s4SExMMmhYLXJnN0ZId1k1d0ZheXFxdERYWXdCRHp3WGZI0gHXAUFVX3lxTFBqcHVYd1M4NlItUU8tX0U4T3JTTzBNSlQ1QUNta21UU3c2UVVVaUc4NHpGTlgyWVRhMzhwZVB2T01Lb0VfZzFfUjE0bUhURUNXUnJJMXRFemtmTUNDZHZBUUtwai16S2g4WmxqaUVObHJTb3g4X0JGcTBzQTNHR0FzWklRUVFTOE1XOWs2NDZsWjBFNVhGYk5KMGpGdE9FSDcxM3lLUDNDdTR3akpBVV9WMlZaQVctTHVVeUxxa2xXVXAzbnNqeFR2NEdWR08ybG42bmR1bHE4?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
    ],
    "gs": [
     "GS-2"
@@ -65,6 +104,81 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzYzNTg0LmVjZQ",
+   "date": "2026-12-01",
+   "title": "Special Parliament session on delimitation LIVE: MPs being threatened, Congress MP not being allowed to travel to Delhi, Rahul Gandhi says",
+   "summary": "Tension among Opposition parties plays out in Lok Sabha, as House debates Bill",
+   "link": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NjQ0MTkuZWNl",
+   "date": "2026-12-01",
+   "title": "Tamil Nadu CM Vijay launches health insurance scheme for the elderly",
+   "summary": "The scheme envisages free health insurance coverage for all those aged 70 and above in Tamil Nadu, without any income limit.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-launches-health-insurance-scheme-for-the-elderly/article71764419.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTcxNTY2Mi5lY2U",
+   "date": "2026-12-01",
+   "title": "A highway endangers ornamental tarantula already on the verge of extinction in Rameswaram",
+   "summary": "Rameshwaram Ornamental Tarantula (Poecilotheria hanumavilasumica) is listed at ‘Critically Endangered’ on the IUCN Red List of Threatened Species.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/a-highway-road-endangers-ornamental-tarantula-already-on-the-verge-of-extinction-in-rameswaram/article71715662.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2MzU1NS5lY2U",
+   "date": "2026-12-01",
+   "title": "China says reports of satellite activity during Pahalgam terror attack are ‘ill-motivated’",
+   "summary": "The report — findings of which were published in a news website — identified several unusual orbital manoeuvres by Chinese satellites between April 15 and 30 last year",
+   "link": "https://www.thehindu.com/news/international/china-says-reports-of-satellite-activity-during-pahalgam-terror-attack-are-ill-motivated/article71763555.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
    ],
    "score": 4,
    "important": false
@@ -158,6 +272,220 @@
    ],
    "gs": [
     "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzY0NDk1LmVjZQ",
+   "date": "2026-12-01",
+   "title": "Andhra allots over 1,000 acres for defence and ammunition cluster in Nellore’s Udayagiri",
+   "summary": "Sunshine Energetics, Aditya Precitech and Munish Defence Solutions will invest a combined ₹1,235.65 crore to make explosives, missiles and drones",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-allots-over-1000-acres-for-defence-and-ammunition-cluster-in-nellores-udayagiri/article71764495.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2Mzk5Ny5lY2U",
+   "date": "2026-12-01",
+   "title": "Congress MP Prashant Padole ‘fit to fly’ after sustaining injuries in Nagpur car crash",
+   "summary": "Dr. Padole met with an accident while he was on his way to Dr. Babasaheb Ambedkar International Airport to catch a flight to attend the Parliament session in Delhi, where the Delimitation Bill has been tabled for voting",
+   "link": "https://www.thehindu.com/news/national/maharashtra/congress-mp-prashant-padole-two-others-injured-in-car-crash-in-nagpur/article71763997.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NjQ3NTkuZWNl",
+   "date": "2026-12-01",
+   "title": "Farmers block road in Kalaburagi, KPRS seeks release of 15 tmcft water by Maharashtra to Bhima river",
+   "summary": "Farmers expressed concern over the severe shortage of drinking water and the drying up of borewells, lakes and other water sources amid drought conditions, which had affected people, livestock and agricultural activities in north Karnataka",
+   "link": "https://www.thehindu.com/news/national/karnataka/farmers-block-road-in-kalaburagi-kprs-seeks-release-of-15-tmcft-water-by-maharashtra-to-bhima-river/article71764759.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Economy"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2MTM0MC5lY2U",
+   "date": "2026-12-01",
+   "title": "Private partnership in Karnataka’s government schools: Between misconception and legitimate concerns",
+   "summary": "The government must unequivocally communicate that the ultimate objective is not to alter the character or existence of government schools, but to strengthen their capabilities and ensure that every child has access to quality education",
+   "link": "https://www.thehindu.com/news/national/karnataka/private-partnership-in-karnatakas-government-schools-between-misconception-and-legitimate-concerns/article71761340.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2MjA2My5lY2U",
+   "date": "2026-12-01",
+   "title": "Elephant anti-depredation dog squad initiative of Karnataka’s Forest Department gets CSR support",
+   "summary": "The Elephant Anti-Depredation Dog Squad (EaDDS) programme deploys trained conservation detection dogs to track elephant movement well before visual sightings are possible",
+   "link": "https://www.thehindu.com/news/national/karnataka/elephant-anti-depredation-dog-squad-initiative-of-karnatakas-forest-department-gets-csr-support/article71762063.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NjM2MzQuZWNl",
+   "date": "2026-12-01",
+   "title": "North Korea's Kim Jong-un arrives in Beijing for his first state visit to China",
+   "summary": "Mr. Kim will meet with Chinese President Xi Jinping for an exchange of views on bilateral ties and unspecified issues of mutual concern, China’s Foreign Ministry said",
+   "link": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2NDA3Mi5lY2U",
+   "date": "2026-12-01",
+   "title": "U.S. military kills 6 in strike on alleged drug boat in Caribbean Sea",
+   "summary": "The latest attack brings the number of people who have been killed in such boat strikes to at least 246 since the Trump administration began targeting those it calls ‘narcoterrorists’ in September 2025",
+   "link": "https://www.thehindu.com/news/international/us-military-kills-6-in-strike-on-alleged-drug-boat-in-caribbean-sea/article71764072.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNTAxMjY5LmVjZQ",
+   "date": "2026-12-01",
+   "title": "Trump's Board of Peace proposes $2.45 billion blueprint to begin Gaza reconstruction",
+   "summary": "At a meeting of the group’s board in New York on the sidelines of the UN General Assembly, the governors unveiled a 66-project blueprint to get things started while acknowledging enormous hurdles that must still be overcome",
+   "link": "https://www.thehindu.com/news/international/trumps-board-of-peace-proposes-245-billion-blueprint-to-begin-gaza-reconstruction/article71501269.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2MzU2NC5lY2U",
+   "date": "2026-12-01",
+   "title": "Eisenkot says Israel unity talks with Netanyahu break down",
+   "summary": "Netanyahu announced that he would attend a rally with allies outside parliament on December 1, 2026 as he raised the spectre of Mr. Eisenkot relying on the Arab minority to govern.",
+   "link": "https://www.thehindu.com/news/international/eisenkot-says-israel-unity-talks-with-netanyahu-break-down/article71763564.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "VeDVlV1ZuWW5CTVJBP29jPTU",
+   "date": "2026-12-01",
+   "title": "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
+   "summary": "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdHZBVVQ0UHpJZ0FOd2ZkXzBFSjk4LUJsLXQtMkFfSldKV3hwaVU2T2JncFZEZ1VOZ1ZWbHo2WUVnc1dFeDNncWkyZkMxTDUyazA5QUE2VVI2aFpSbEpPejhDdFFVOWtLc1JacFVmMkhsLTJ0LU9jNDNyVkt0aVkwRkk2Z1gweEFJcjdabEVSeUw0bjRMRllHNEczYmFnaVVjWWhZYmNrYjNzVFZKSVZSX1draFVpSDRKT1dDYmJoZXppMGZkd2EwNzdBaDF5ZkxLa0VUQ0xCRVh6UdIB4AFBVV95cUxQdmtweGthek5oeVBacmswMDdIRVM1TnVWU2phd2l2NjVYU0IwcUg4dWJpS2NOTXV1dkNIbXp4NFVPams3S3RjSkVGOGUxN0gzYy1TVGNqcTBxblQ3bWp2WGVmQ0tFN0g3WmJhS0NXc3lhN25SdG51RHllbnFWdW0zS28zUG1HUHVrTjFsTU56WDllMlNackJBMHV1LUhncTR0NFE2ZkN0Rk96LW9PYTV0OVZQN3F5X281YnZfbjM1WnZhamlWUVJCdHd0TzdkTzYzR2Z6SURlLUx5eWVnYnBMRA?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "hUMjR5VUdneFRrd3g_b2M9NQ",
+   "date": "2026-12-01",
+   "title": "Why has the highway ministry proposed steep penalties for some vehicles at barrier-free toll plazas?",
+   "summary": "Why has the highway ministry proposed steep penalties for some vehicles at barrier-free toll plazas? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRzN3SUdKNmlDX19nTTExd29aY3dYc3duanVkNFh0bDVNWmsxQmFRcnRaXzJGazEwdUEzckdUcmhYUUg3Sk5vZ1BOZGlnQUtHVzBzaVhuVGFOaWwta2RzREhJS1hXemVFVFZDU1RKMGpHZW41eUQ4ZEdnRkgtRHJadTRQSkJ6cnBHM0ZFNUpCUDloUC1lMF9reUJ5YXdNejRTbWRFSG04MlBtRk8yaUHSAbQBQVVfeXFMUFJYY2pRVjZneXloa21zR1g4SU1FYmloSWd0SFFSWUFCWVMzb1BsbjdfZi1YWWlWVmdYNVFGM2Fxb3BicWJHLVpFZ0hqNDBSejhOdUUyNnFYbGM4b2pnN0VhV28tN0dZa1dSTFdsbUYyTngwODgtT1A2elZlSjd3bENMUnJMTXhiR29EQzJrWDFvUUlFVXdxclRGVnhUamZHTGpadExYcW1JUVdHT24yUGgxTkwx?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "xNzk2MTAyNjg5OTQ3Lmh0bWw",
+   "date": "2026-12-01",
+   "title": "GST collections rise 27% to ₹2.17 trillion in November, driven by import, domestic revenue",
+   "summary": "November marked the fifth month in the current fiscal year in which GST collections crossed the ₹2 trillion-mark.",
+   "link": "https://www.livemint.com/economy/india-gst-collections-november-2026-rise-27-percent-11796102689947.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
     "GS-3"
    ],
    "score": 3,
@@ -265,6 +593,256 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzY0NzQ3LmVjZQ",
+   "date": "2026-12-01",
+   "title": "It is about country, not a Congress-BJP fight: Supriya Sule defends support for women quota bills",
+   "summary": "Supriya Sule stated that when they met the government side, they had put forward three demands. The first was that States should get 50% representation, with the assurance given in writing that no injustice would be done to any State",
+   "link": "https://www.thehindu.com/news/national/maharashtra/it-is-about-country-not-a-congress-bjp-fight-supriya-sule-defends-support-for-women-quota-bills/article71764747.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2NDcyNC5lY2U",
+   "date": "2026-12-01",
+   "title": "NCP(SP) leaders, including Natasha Awhad and Clyde Crasto, resign over party’s backing of Delimitation Bill",
+   "summary": "NCP(SP) resignations rise as leaders protest party’s Delimitation Bill backing, citing integrity and ideological concerns",
+   "link": "https://www.thehindu.com/news/national/maharashtra/ncpsp-leaders-including-natasha-awhad-and-clyde-crasto-resign-over-partys-backing-of-delimitation-bill/article71764724.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2NDgzOC5lY2U",
+   "date": "2026-12-01",
+   "title": "Family alleges medical negligence in Keralam’s Kannur MCH in elderly woman’s death",
+   "summary": "Family says despite her deteriorating health condition, the hospital authorities failed to shift her to the Intensive Care Unit in time. Democratic Youth Federation of India lays siege to office of the medical college superintendent",
+   "link": "https://www.thehindu.com/news/national/kerala/family-alleges-medical-negligence-in-keralams-kannur-mch-in-elderly-womans-death/article71764838.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2NDU1Ny5lY2U",
+   "date": "2026-12-01",
+   "title": "Delimitation Bill: Sharad Pawar 'imprisoned' in hospital, cut off from outside developments, claims Raut",
+   "summary": "Sharad Pawar has not backed his party on the delimitation issue. For the last four days, no one has been allowed to meet him. Television in his room has been disconnected so that he does not learn about developments outside",
+   "link": "https://www.thehindu.com/news/national/maharashtra/delimitation-bill-sharad-pawar-imprisoned-in-hospital-cut-off-from-outside-developments-claims-raut/article71764557.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2NDQ0Ny5lY2U",
+   "date": "2026-12-01",
+   "title": "Shah accuses Congress of 'opposing' women's reservation; thanks Pawar, Stalin for support",
+   "summary": "Congress is probably opposing the implementation of women's reservation in the 2029 polls as Gandhi thinks that his party will come to power in the next general election, says Amit Shah",
+   "link": "https://www.thehindu.com/news/national/shah-accuses-congress-of-opposing-womens-reservation-thanks-pawar-stalin-for-support/article71764447.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NjM4MzMuZWNl",
+   "date": "2026-12-01",
+   "title": "What are the four delimitation models examined by the Justice Kurian Joseph Committee?",
+   "summary": "The High-Level Committee on Union-State Relations, headed by Justice Kurian Joseph and constituted by the then DMK Government, examined four different models of delimitation in its Part I report",
+   "link": "https://www.thehindu.com/news/national/what-are-the-four-delimitation-models-examined-by-the-justice-kurian-joseph-committee/article71763833.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzY0MTg0LmVjZQ",
+   "date": "2026-12-01",
+   "title": "Music school in Shivamogga completes 50 years; founder plans institute for music research",
+   "summary": "Founder says not many institutions study the history and theory of music, and that he wants to devote his time to the project",
+   "link": "https://www.thehindu.com/news/national/karnataka/music-school-in-shivamogga-completes-50-years-founder-plans-institute-for-music-research/article71764184.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NjQ4MTMuZWNl",
+   "date": "2026-12-01",
+   "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+   "summary": "The findings in a new report also cite “indiscriminate and targeted attacks” by the militant group Hezbollah in northern Israel that could amount to war crimes",
+   "link": "https://www.thehindu.com/news/international/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/article71764813.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2NDMyOC5lY2U",
+   "date": "2026-12-01",
+   "title": "Israel's Eisenkot speaks with Trump as coalition talks gain steam",
+   "summary": "In ⁠a statement, Mr. Eisenkot’s office ⁠said the two men “discussed confronting the Iranian threat, disarming Hamas, expanding ​the Abraham Accords, ‌and other strategic issues”",
+   "link": "https://www.thehindu.com/news/international/israels-eisenkot-speaks-with-trump-as-coalition-talks-gain-steam/article71764328.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzYzNTc1LmVjZQ",
+   "date": "2026-12-01",
+   "title": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
+   "summary": "The House Intelligence Committee will no longer be part of the group of lawmakers questioning Mr. Huang at the closed-door session, drawing criticism from Democrats that Republicans were trying to spare the tech tycoon, a close ally of U.S. President Donald Trump",
+   "link": "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2MjEzMS5lY2U",
+   "date": "2026-12-01",
+   "title": "Nearly two-thirds of mental health AI chatbots have safety gaps: NIMHANS study",
+   "summary": "The findings come amid growing use of AI chatbots by young adults and first-time help-seekers for psychological support, owing to their anonymity, affordability and round-the-clock accessibility",
+   "link": "https://www.thehindu.com/news/national/karnataka/nearly-two-thirds-of-mental-health-ai-chatbots-have-safety-gaps-nimhans-study/article71762131.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "IVG1sdGJURjRSR1JCP29jPTU",
+   "date": "2026-12-01",
+   "title": "From capex to exports: Why India is delivering world-beating growth",
+   "summary": "From capex to exports: Why India is delivering world-beating growth The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGppY1BRb1hjZDQ4QzBWdkxFa1c3RGFiWFg5X1hQSEtZZGZoRDVYZGdrbVA2UzRPT1JYQ2FBbmlDeTd3Z0d6ZU9KNHFId3dVX2tFWXN5MEVwX1pibUNsRm51RVpmelJuN3RpcXE4Wl9ZcXp0VGtNWGRfaHZSRkpnTXM1Ni11OE04eHBYZmhNckpDRDVJbFJiTkZCcFhWTk4temNFV1ozVFoyOHoxYmhV0gG2AUFVX3lxTE1NOGVFOXoxbnVPVmNqWUpYamxCTC1XUS1fRWZhTjhlbzgzY29qeHlxS0hlWmF2eTNWSDZnZWIyWjRkaUdGTl9NTU1LQ1RpWC1vSlhMZkR6NkR6d1ZDaW9GcmtmU2Jvc1NwR3MyTm1YeXR6UmF0eWRFN0ZQYnQ3dERpUUF2bHZpdHZGdVhBMFdLRVVNYUJDTFhhWTV1SjdqR2p2bVNqTTQwOGpUeHBHTmltbTF4RGRB?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ZoaU4xOUthekF0U1E_b2M9NQ",
+   "date": "2026-12-01",
+   "title": "How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament",
+   "summary": "How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHA1THdVSGt2LUxqY3hDcVlpSUd4TjVPV3k3MlRsY3BSWWlYR3lCaDhxSkdBY3hTNnM3SWFQOURxa1RzeC1NU0tqZmw2MUxUb2s3UVh6UzRmWHp5QnlUbUZRZy1Nbkp3Vm9mREZWZVdOVm9VM2ZQc0VvMUFwaTJoc294dEU2dWx3bWRBbktvQVBPRkJmaVJVZ0lmZ1hodi1ldmZQa3FGTmwyX3VxeUdpSFVIVHfSAbsBQVVfeXFMUGVIcEtUREduRkl0TjUya0tRN3JFaXFicVI5NEJyVXlUbzlxUXVUS3pINFVnLUJ2Sy1yU2FRYnduMDVxaC1wS0FUc0d5NFJRMHNPZ2Y5SHMweEVoTFNtRnFhcmFwSGtNbVdkNzhOdWZzcWk5T1hTRU55a1cxUlVNU0QtR0tMVWU2N0M2aWd4THRVbW1iU3FFUlFDbGtlS0pIbFloYktIdDFPM2dTbEh0UHd0LVhiN19KazAtSQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5NjEwMjE2ODk4OC5odG1s",
+   "date": "2026-12-01",
+   "title": "India's gross GST collections rise 27.2% to ₹2.16 lakh crore in November driven by festival demand",
+   "summary": "According to provisional data released on Tuesday, the increase is significant compared with November 2025, when the Centre collected ₹1.70 lakh crore in gross GST.",
+   "link": "https://www.livemint.com/economy/indias-gross-gst-collections-rise-27-2-to-over-rs-2-lakh-crore-in-november-driven-by-festival-demand-11796102168988.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
    ],
    "score": 2,
    "important": false
@@ -534,6 +1112,24 @@
    "section": "Economy",
    "topics": [
     "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2MjMyNC5lY2U",
+   "date": "2026-11-30",
+   "title": "Can India turn Frontier AI into a national cybersecurity advantage?",
+   "summary": "The access secured by CERT-In to Anthropic’s advanced AI model offers an important opportunity to strengthen India’s cyber-defence architecture; however, the real test will be whether India can convert a foreign technology into an enduring, sovereign cyber-defence capability",
+   "link": "https://www.thehindu.com/sci-tech/technology/can-india-turn-frontier-ai-into-a-national-cybersecurity-advantage/article71762324.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "Internal Security & Defence"
    ],
    "gs": [
     "GS-3"
@@ -884,6 +1480,62 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzYxNjM3LmVjZQ",
+   "date": "2026-11-30",
+   "title": "AI ROI targets likely to elude over half of Indian CIOs in 2027: Forrester",
+   "summary": "The report identifies 10 trends expected to shape India’s technology landscape, with enterprise modernisation, autonomous AI agents and financial services emerging as major areas of transformation.",
+   "link": "https://www.thehindu.com/business/Industry/ai-roi-targets-likely-to-elude-over-half-of-indian-cios-in-2027-forrester/article71761637.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzYxMTM1LmVjZQ",
+   "date": "2026-11-30",
+   "title": "Can air pollution affect our mental health? | In Focus Podcast",
+   "summary": "In this episode, we explore how air pollution may affect mental health, examining emerging research linking PM2.5 exposure to anxiety, depression and other neuropsychiatric disorders.",
+   "link": "https://www.thehindu.com/podcast/can-air-pollution-affect-our-mental-health-in-focus-podcast/article71761135.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Environment & Ecology",
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "FZFVGMVN6aE1OVGhUP29jPTU",
+   "date": "2026-11-30",
+   "title": "How a ChatGPT-like AI model is shaping battery research",
+   "summary": "How a ChatGPT-like AI model is shaping battery research The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeFZhd0JpT2IzOEswM2JyNlFmQjZzVHV1cVphMjQ4dS1YV2QyUlNTeXhMUmxEZnpabk5XeFlVTHNWRlJrQmhhYmFGYVFaa1pYTGFHMFFwMG55RUl6THIxS01wZmxqVFVaOFBQbDVJdDg1cjFRNDRzMlJfa0FxcnlXaXFKTk02OWcxTG5ENlh5MVlhcjZXeTZVY3pCbFBjakM1QzlZdGpJcHFPQzNaSzUyQkRNbHZHM2NsVVd1VVN0Z1ZNZnlTb0HSAcwBQVVfeXFMTkRoSmFrVW9YRXZqUFp0aFpUV1dZOWJHekJTZWRBakJkcVlNZGVXUUl2RzdwaWpreXZVRV9obUN3aTVOdmc3bXk4YTVNOU1TR0lMaEhhbFZnMy14M19zTHF6elE3akdRcFNsLU1TeHQ0VGptaTFEdHBrY1JZSUZZVWhRRnVIbVZkdnVPcVpGOHFDYVFlb2lmVmlySlNCTGtlMDZzeEJxa3JhM2hBNGRIU1p1aFk1M2hKMGFoNWFaRjZ1NDBEdUF1SzhMNThT?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -1946,6 +2598,25 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NTczMzcuZWNl",
+   "date": "2026-11-29",
+   "title": "AIDS Day: from a cancer drug to CRISPR, science still hunts a true HIV cure",
+   "summary": "Antiretroviral therapy remains our greatest, and to date only, success against HIV. It is not a cure in the true sense of the word but it is by no means a trivial achievement either. Even so, when scientists search for a cure, they are effectively looking for a more lasting way to control one of the world’s most impactful infectious diseases",
+   "link": "https://www.thehindu.com/sci-tech/science/aids-day-from-a-cancer-drug-to-crispr-science-still-hunts-a-true-hiv-cure/article71757337.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Health & Social Issues",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 3,
    "important": false
