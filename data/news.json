@@ -1,6 +1,694 @@
 {
- "updated": "2026-12-02T10:48:55.341Z",
+ "updated": "2026-12-03T13:21:10.453Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTc3MzAyMC5lY2U",
+   "date": "2026-12-03",
+   "title": "Fort Kochi: Where cultures, faiths and histories converge",
+   "summary": "Fort Kochi and Mattancherry are among India’s most remarkable heritage destinations, where centuries of global trade, migration and cultural exchange have shaped a unique way of life. From Portuguese, Dutch and British influences to ancient churches, synagogues, mosques and temples, the historic quarter reflects a rich tradition of coexistence and cultural diversity. Its heritage buildings, art sp",
+   "link": "https://www.thehindu.com/videos/fort-kochi-where-cultures-faiths-and-histories-converge/article71773020.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 7,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE3NzI0MjIuZWNl",
+   "date": "2026-12-03",
+   "title": "Congress ‘anti-women’: Amit Shah assures Rajya Sabha there won’t be any reduction of seats for SC, ST",
+   "summary": "Interjecting in the debate on the Constitution Amendment Bill along with bills to implement women quota through delimitation, he asserted that the BJP does not engage in horse-trading and that Members of Parliament have voted in favour of women from their hearts",
+   "link": "https://www.thehindu.com/news/national/special-session-of-parliament-rajya-sabha-amit-shah-delimitation-bills/article71772422.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 7,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTc3MjUwMi5lY2U",
+   "date": "2026-12-03",
+   "title": "With Rajya Sabha nod, Parliament passes Constitution Amendment Bill to implement women’s quota",
+   "summary": "As many as 177 members of the upper house voted in favour of the motion, with 65 MPs opposing it. There were no abstentions",
+   "link": "https://www.thehindu.com/news/national/delimitation-bill-women-quota-rajya-sabha-voting-parliament-special-session/article71772502.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE3NzE4NDYuZWNl",
+   "date": "2026-12-03",
+   "title": "Nepal death toll jumps to 5,366 in August flood: disaster authority",
+   "summary": "The flood was triggered when a high-altitude glacier on the Nepal-China border collapsed, unleashing a torrent of water, ice, rock and debris",
+   "link": "https://www.thehindu.com/news/international/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority/article71771846.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Geography & Disasters",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE3NzIzNjIuZWNl",
+   "date": "2026-12-03",
+   "title": "Telangana has made strides across sectors under Congress rule: Revanth",
+   "summary": "Marking the third anniversary of the Congress’ electoral victory in Telangana, Chief Minister highlights government’s achievements in employment generation, investment, education and women’s empowerment",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-has-made-strides-across-sectors-under-congress-rule-revanth/article71772362.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE3NzI0MTYuZWNl",
+   "date": "2026-12-03",
+   "title": "Drought’s bitter harvest of debt in Telangana | The Hindu Ground report",
+   "summary": "A failed monsoon has pushed farmers across Telangana into a deepening crisis. With crops withering, debts mounting and groundwater levels falling, farmers are battling an uncertain future. A ground report from the drought-hit districts of the State, tracing the human cost of drought, debt and farmer suicides.",
+   "link": "https://www.thehindu.com/videos/droughts-bitter-harvest-of-debt-in-telangana-the-hindu-ground-report/article71772416.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE3NzI1NTUuZWNl",
+   "date": "2026-12-03",
+   "title": "India’s Russian oil imports rose again in October, coinciding with Trump pausing 100% tariff plan",
+   "summary": "The oil import data also showed the fiscal impact of the war in West Asia, with India’s oil import bill rising 20% even though it actually imported less oil",
+   "link": "https://www.thehindu.com/business/Economy/indias-russian-oil-imports-rose-again-in-october-coinciding-with-trump-pausing-100-tariff-plan/article71772555.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTc3MjUyOC5lY2U",
+   "date": "2026-12-03",
+   "title": "Nine held for inter-State child trafficking, three infants rescued in Hyderabad",
+   "summary": "Hyderabad police said the network exploited the poverty and socio-economic conditions of families in tribal communities for monetary gain",
+   "link": "https://www.thehindu.com/news/national/telangana/nine-held-for-interstate-child-trafficking-three-infants-rescued-in-hyderabad/article71772528.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzI3OTQuZWNl",
+   "date": "2026-12-03",
+   "title": "How the Delimitation Bill could transform Indian politics | Talking Politics",
+   "summary": "In this episode of Talking Politics, Nistula Hebbar speaks with author and journalist Sugata Srinivasaraju about the Delimitation Bill and its far-reaching consequences for Indian politics. The discussion explores how the legislation could reshape parliamentary representation, expand legislatures, implement women’s reservation and redefine the balance of power between national and regional parties",
+   "link": "https://www.thehindu.com/videos/shows/how-the-delimitation-bill-could-transform-indian-politics-talking-politics/article71772794.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3Njg5NzEuZWNl",
+   "date": "2026-12-03",
+   "title": "Delimitation Bill in Rajya Sabha: How the numbers are stacked up in Upper House of Parliament",
+   "summary": "With parties, including the NCP and Bharat Rashtra Samithi, promising support to the legislation, the Delimitation Bill is expected to easily sail through",
+   "link": "https://www.thehindu.com/news/national/delimitation-bill-rajya-sabha-numbers-in-upper-house-of-parliament-voting/article71768971.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NjkxMDAuZWNl",
+   "date": "2026-12-03",
+   "title": "India becomes ‘high’ human development nation for first time, after two decades in medium category: UNDP",
+   "summary": "India ranks 127 out of 193 countries, with an 11% rise in its Human Development Index between 2015 and 2025, beating global averages; life expectancy, years in school, and income all improved, but 30% of HDI lost due to inequalities, says UNDP report",
+   "link": "https://www.thehindu.com/news/national/india-becomes-high-human-development-nation-for-first-time-after-two-decades-in-medium-category-undp/article71769100.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Reports & Indices",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "Prelims",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cG9saXRpY3MtMTA5OTAwMzIv",
+   "date": "2026-12-03",
+   "title": "Women’s reservation in Parliament: From Rajiv Gandhi govt to now, how debate evolved",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-politics/women-reservation-parliament-history-debate-evolution-politics-10990032/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "tY3JlYXRlZC0xMDk4ODc4MS8",
+   "date": "2026-12-03",
+   "title": "What next for delimitation Bills: The road before women’s seats are actually created",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-politics/what-next-for-delimitation-bills-before-womens-seats-are-created-10988781/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzI5MTAuZWNl",
+   "date": "2026-12-03",
+   "title": "Jamaat proposes six-point framework to prevent gerrymandering",
+   "summary": "Sadatullah Hussaini suggests the appointment of the Chairperson and members of the Delimitation Commission by the President on the unanimous recommendation of a three-member selection committee comprising the Prime Minister, the Leader of the Opposition in the Lok Sabha, and the Chief Justice of India or a nominee of the Chief Justice",
+   "link": "https://www.thehindu.com/news/national/jamaat-proposes-six-point-framework-to-prevent-gerrymandering/article71772910.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzcyNTg2LmVjZQ",
+   "date": "2026-12-03",
+   "title": "Why did the DMK change its stand on Delimitation Bill? | Explained",
+   "summary": "On April 16, 2026, Mr. Stalin, who was on the verge of completing his five-year term as Chief Minister, burnt a copy of the Delimitation Bills in the western district of Namakkal as part of the Statewide protest hours before the Bills were tabled in Parliament, calling them a “conspiracy and black law”",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/why-did-the-dmk-change-its-stand-on-delimitation-bill-explained/article71772586.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzcyMDU1LmVjZQ",
+   "date": "2026-12-03",
+   "title": "Delimitation row: Delhi Police register two FIRs over defacement of Kanimozhi, A. Raja’s homes; two arrested",
+   "summary": "Members of the Indian Youth Congress spray-painted the word ‘gaddar’ at the residences of the DMK MPs after the party backed the Centre’s Delimitation Bill in the Lok Sabha",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-police-files-two-firs-over-gaddar-graffiti-at-residences-of-dmk-mps-kanimozhi-raja/article71772055.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzIxODAuZWNl",
+   "date": "2026-12-03",
+   "title": "Delimitation Bills: RJD chief Lalu Prasad fumes over party MPs’ cross-voting, seeks details from LS Speaker",
+   "summary": "The party sources also said that Mr. Prasad has written a letter to Lok Sabha Speaker Om Birla seeking details of voting on delimitation in Lok Sabha on December 1, 2026",
+   "link": "https://www.thehindu.com/news/national/bihar/rashtriya-janata-dal-cross-voting-in-lok-sabha-lalu-prasad-tejashwi-yadav/article71772180.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzIyNjQuZWNl",
+   "date": "2026-12-03",
+   "title": "India, U.S. hold ‘positive, forward-looking’ discussions on trade pact",
+   "summary": "A delegation from the Office of the United States Trade Representative (USTR), headed by Brendan Lynch, was in India from November 30 to December 2, to take forward the discussions on the India-U.S. Bilateral Trade Agreement",
+   "link": "https://www.thehindu.com/news/national/india-us-hold-positive-forward-looking-discussions-on-trade-pact/article71772264.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3MjIxMC5lY2U",
+   "date": "2026-12-03",
+   "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+   "summary": "The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Geography & Disasters",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzcyMDUyLmVjZQ",
+   "date": "2026-12-03",
+   "title": "Norway ruling party to axe Nobel Peace Prize committee chief",
+   "summary": "The Norwegian Nobel Prize Committee has faced politically charged criticism in recent times, notably from U.S. President Donald Trump, who openly lobbied to get the prize and attacked the committee's credibility after failing to win it",
+   "link": "https://www.thehindu.com/news/international/norway-ruling-party-to-axe-nobel-peace-prize-committee-chief/article71772052.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzcwNzI3LmVjZQ",
+   "date": "2026-12-03",
+   "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
+   "summary": "Two Democratic senators had called on the chamber to take the rare step, ‌called unanimous consent, to approve the legislation",
+   "link": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2OTM4MS5lY2U",
+   "date": "2026-12-03",
+   "title": "No ‘severe’ AQI day in November: Environment Minister thanks people of Delhi for cooperation",
+   "summary": "Manjinder Sirsa said that since October 1, over 4.06 lakh vehicle pollution challans have been issued and 3,246 old vehicles impounded",
+   "link": "https://www.thehindu.com/news/cities/Delhi/no-severe-aqi-day-in-november-environment-minister-thanks-people-of-delhi-for-cooperation/article71769381.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzY5NTIwLmVjZQ",
+   "date": "2026-12-03",
+   "title": "Time and change: on the delimitation Bill",
+   "summary": "The delimitation Bill has its merits, but danger of gerrymandering is real",
+   "link": "https://www.thehindu.com/opinion/editorial/time-and-change-on-the-delimitation-bill/article71769520.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "sLWltcGFjdC0xMDk4OTM2Ny8",
+   "date": "2026-12-03",
+   "title": "How delimitation changed electoral representation in Assam, Jammu and Kashmir",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-politics/assam-jammu-kashmir-delimitation-gerrymandering-electoral-impact-10989367/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ZGVmbGF0b3ItMTA5ODg5NjYv",
+   "date": "2026-12-03",
+   "title": "Headed for ‘failure’? Markets brace for 50 bps RBI rate hike after jump in Q2 GDP deflator",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/headed-for-failure-markets-brace-for-50-bps-rbi-rate-hike-after-jump-in-q2-gdp-deflator-10988966/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "MTc5NjI3NjYyMzU5MS5odG1s",
+   "date": "2026-12-03",
+   "title": "India’s service sector growth accelerates to five-month high in November, PMI Survey shows",
+   "summary": "Stronger new orders and a recovery in export demand lifted services activity, while hiring stalled after 10 months of job creation and input cost inflation remained subdued.",
+   "link": "https://www.livemint.com/economy/indias-service-sector-growth-accelerates-to-five-month-high-in-november-pmi-survey-shows-11796276623591.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzI3NjMuZWNl",
+   "date": "2026-12-03",
+   "title": "India enters high human development category, but can it make sustainable? | Explained",
+   "summary": "The report also draws attention to persistent inequalities and the environmental challenges that could shape the country’s development in the years ahead",
+   "link": "https://www.thehindu.com/news/national/india-enters-high-human-development-category-but-can-it-make-sustainable-explained/article71772763.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Reports & Indices"
+   ],
+   "gs": [
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3MjY0MC5lY2U",
+   "date": "2026-12-03",
+   "title": "Naidu calls Andhra local body poll results an endorsement of coalition rule",
+   "summary": "The proposed delimitation exercise will not disadvantage southern States, says the Chief Minister N. Chandrababu Naidu",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-calls-andhra-local-body-poll-results-an-endorsement-of-coalition-rule/article71772640.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3MjA1OS5lY2U",
+   "date": "2026-12-03",
+   "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+   "summary": "The Senate Banking Committee is due to open its hearing at 10:00 a.m. (1500 GMT)",
+   "link": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzcwOTc5LmVjZQ",
+   "date": "2026-12-03",
+   "title": "Paraguay charges former first lady with laundering $350,000 in cash used to furnish summer home",
+   "summary": "The couple ran “a coordinated scheme” to pay in cash outside the banking system and hide the payments in their financial records, prosecutors allege in the arrest order",
+   "link": "https://www.thehindu.com/news/international/paraguay-charges-former-first-lady-with-laundering-350000-in-cash-used-to-furnish-summer-home/article71770979.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzA5ODEuZWNl",
+   "date": "2026-12-03",
+   "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+   "summary": "The decision from the 10th U.S. Circuit Court of Appeals is likely to be appealed to the U.S. Supreme Court",
+   "link": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzcyOTQ3LmVjZQ",
+   "date": "2026-12-03",
+   "title": "Navigating pregnancy and motherhood with a locomotor disability",
+   "summary": "From an obstetric point of view, the capacity of a woman to ambulate should not be conflated with her ability to become pregnant, carry and raise a child. While motherhood for a woman with a locomotor disability may necessitate additional clinical interventions and pragmatic adaptations, the disability in and of itself is not a barrier",
+   "link": "https://www.thehindu.com/sci-tech/health/navigating-pregnancy-and-motherhood-with-a-locomotor-disability/article71772947.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzY5ODM4LmVjZQ",
+   "date": "2026-12-03",
+   "title": "Despite increased funding, Keralam fails to stem infant deaths in Attappady",
+   "summary": "Eight of 167 tribal babies born in the region during the first seven months of the 2026-27 financial year died before turning one, putting the infant mortality rate at nearly 48 per 1,000 live births",
+   "link": "https://www.thehindu.com/news/national/kerala/despite-pumping-in-funds-keralam-fails-to-stem-infant-deaths-in-attappady/article71769838.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "hci1kZWxoaS0xMDk5MDE2MC8",
+   "date": "2026-12-03",
+   "title": "Yuge Yugeen Bharat Museum: How antiquities are selected and transported",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-culture/yuge-yugeen-bharat-museum-antiquities-transfer-jageshwar-delhi-10990160/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "bWl0YXRpb24tMTA5ODk4Mzkv",
+   "date": "2026-12-03",
+   "title": "TMC’s rival whips: What happens to delimitation vote if rebel MPs are disqualified?",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-politics/tmc-rebel-mp-disqualification-votes-ncpi-validity-delimitation-10989839/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "dG9ncmFwaHktMTA5ODk0NDYv",
+   "date": "2026-12-03",
+   "title": "AI threat to internet security: Why the US is calling for urgent encryption upgrades",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-ai/ai-encryption-threat-nsa-post-quantum-cryptography-10989446/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "jb25ncmVzcy0xMDk4OTE3Ny8",
+   "date": "2026-12-03",
+   "title": "Rajendra Prasad birth anniversary: Why Nehru preferred Rajaji as India’s first President",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-history/rajendra-prasad-first-president-nehru-patel-rajaji-congress-10989177/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "jdGlvbmluZy0xMDk4ODgxMi8",
+   "date": "2026-12-03",
+   "title": "Explained: What a larger Lok Sabha will cost the taxpayer",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-politics/a-bigger-lok-sabha-what-will-need-to-change-in-parliaments-functioning-10988812/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "cnRpY2xlNzE3Njg0MzIuZWNl",
    "date": "2026-12-02",
@@ -268,6 +956,43 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzY0MDM4LmVjZQ",
+   "date": "2026-12-02",
+   "title": "As rising seas redraw coasts, shoreline species are being squeezed off the map",
+   "summary": "Scientists and conservationists in India are particularly concerned about what the findings of new research portend for the more-than-thousand endemic species of the Andaman and Nicobar Islands, already threatened by the transshipment project",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/as-rising-seas-redraw-coasts-shoreline-species-are-squeezed-off-the-map/article71764038.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "Environment & Ecology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzY5MzQ2LmVjZQ",
+   "date": "2026-12-02",
+   "title": "An uneven expansion: on GDP numbers",
+   "summary": "The Reserve Bank of India will have to sustain growth while reining in prices",
+   "link": "https://www.thehindu.com/opinion/editorial/an-uneven-expansion-on-gdp-numbers/article71769346.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 4,
    "important": false
@@ -1059,6 +1784,95 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3MDU1NC5lY2U",
+   "date": "2026-12-02",
+   "title": "Russian attack on bus station in Kharkiv kills 6 people, Ukrainian officials say",
+   "summary": "Russia has increasingly struck railways, bridges and energy facilities as the country heads into another winter in the nearly 5-year-old war",
+   "link": "https://www.thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzcwNTI0LmVjZQ",
+   "date": "2026-12-02",
+   "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
+   "summary": "The Hamas-run Gaza government media office said more than 20,000 ‌tents had been flooded or damaged by the rain and strong winds",
+   "link": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "luZGlhLXVrLTEwOTg4NjU5Lw",
+   "date": "2026-12-02",
+   "title": "The origin and evolution of whips: British Parliamentary tradition to India’s anti-defection law",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-politics/what-is-a-parliamentary-whip-history-role-anti-defection-law-india-uk-10988659/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "dG9ncmFwaHktMTA5ODgyMjMv",
+   "date": "2026-12-02",
+   "title": "Has Anthropic’s AI cracked encryption? Why your messages and transactions are safe for now",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-ai/anthropic-ai-encryption-breakthrough-post-quantum-cryptography-10988223/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "taXRhdGlvbi0xMDk4Nzc5OC8",
+   "date": "2026-12-02",
+   "title": "Lok Sabha to have 850 members now: What history, data say on MPs’ role, limitations",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-politics/mp-responsibilities-lok-sabha-role-duties-powers-delimitation-10987798/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
@@ -3859,6 +4673,40 @@
    ],
    "gs": [
     "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "VydmF0aW9uLTEwOTgzNzU0Lw",
+   "date": "2026-11-29",
+   "title": "Delimitation: All you need to know as Parliament special session begins",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-politics/delimitation-bill-2026-lok-sabha-seats-womens-reservation-10983754/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "nZHAtZGF0YS0xMDk4MzUyMS8",
+   "date": "2026-11-29",
+   "title": "Q2 GDP data: Why an 8% headline growth number doesn’t tell the full story of India’s economy",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-economics/what-to-monitor-in-july-september-gdp-data-10983521/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
     "GS-3"
    ],
    "score": 3,
