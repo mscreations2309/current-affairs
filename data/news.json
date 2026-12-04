@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:35:03.853Z",
+ "updated": "2026-12-04T17:55:47.301Z",
  "items": [
   {
    "id": "cnRpY2xlNzE3NzU3NDEuZWNl",
@@ -33,6 +33,26 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "MTc5NjM5NDY0NjA2NC5odG1s",
+   "date": "2026-12-04",
+   "title": "US economy unexpectedly sheds jobs in November, but unemployment rate falls to 4%: What the latest jobs data reveal",
+   "summary": "US employers cut 6,000 jobs in November, falling short of expectations, while unemployment declined to 4%. Moderate wage growth and a shrinking labour force complicate assessments of labour-market strength, as AI investment and consumer spending help businesses avoid deeper cuts.",
+   "link": "https://www.livemint.com/economy/us-economy-unexpectedly-sheds-jobs-in-november-but-unemployment-rate-falls-to-4-what-the-latest-jobs-data-reveal-11796394646064.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
    ],
    "score": 5,
    "important": true
@@ -199,6 +219,65 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc3Mzc1LmVjZQ",
+   "date": "2026-12-04",
+   "title": "NABARD CGM launches financial inclusion drive in Andhra Pradesh",
+   "summary": "Campaign focuses on bank accounts, insurance cover, pension benefits and credit facilities for farmers",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/nabard-launches-financial-inclusion-drive-in-andhra-pradesh/article71777375.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzgyNjYuZWNl",
+   "date": "2026-12-04",
+   "title": "Canadians see India’s economic potential, but trust deficit lingers",
+   "summary": "Canadians are more enthusiastic about economic cooperation than working together in artificial intelligence, joint military exercises and training, according to the poll",
+   "link": "https://www.thehindu.com/news/international/canadians-see-indias-economic-potential-but-trust-deficit-lingers/article71778266.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc2NTY2LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Emergency at Russia's main nuclear research centre leaves five dead",
+   "summary": "The emergency occurred at an industrial site unrelated to the nuclear cycle, and “there was no threat to people and the environment,” says the research centre",
+   "link": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Science & Technology",
+    "International Relations",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 4,
    "important": false
@@ -397,6 +476,117 @@
    ],
    "gs": [
     "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3Nzc5NDQuZWNl",
+   "date": "2026-12-04",
+   "title": "Disclose the names of all seven police officers involved in POCSO Act case against Veeramani, Madras High Court directs SIT",
+   "summary": "Justice N. Ramesh wants to know whether they too were the beneficiaries of ₹23 crore and 11 kilograms of gold given by the prime accused to hush up the crime. The Chief Investigating Officer of the SIT has been directed to file a status report by December 12",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/disclose-the-names-of-all-seven-police-officers-involved-in-pocso-act-case-against-veeramani-madras-high-court-directs-sit/article71777944.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc3NDA3LmVjZQ",
+   "date": "2026-12-04",
+   "title": "UN climate body sets out reforms after collapse of COP31 talks",
+   "summary": "As ⁠part of the new approach, UN Climate Change would aim to provide “greater strategic continuity” across the summits to ensure they ‌build on work agreed at previous events",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/un-climate-body-sets-out-reforms-after-collapse-of-cop31-talks/article71777407.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Environment & Ecology",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3NjMwMS5lY2U",
+   "date": "2026-12-04",
+   "title": "Advancements in materials and manufacturing sector key to upcoming ISRO missions, India’s growth: experts",
+   "summary": "Experts underline the importance of cost reduction in future missions",
+   "link": "https://www.thehindu.com/sci-tech/science/advancements-in-materials-and-manufacturing-sector-key-to-upcoming-isro-missions-indias-growth-experts/article71776301.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Economy",
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "Kb01GZ3pkRUZ4VFZFP29jPTU",
+   "date": "2026-12-04",
+   "title": "How RBI’s single route could boost foreign investment in corporate bonds",
+   "summary": "How RBI’s single route could boost foreign investment in corporate bonds The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDB1eklwSHBRaFZvUE1sRElRZkt2VUxGb3o0SWZmeHdGVVpiczlMU2JVSklUNXR6X2NycUo0S1RhYWpCZEZWb3kyWUhNNE9NZmhZTVBBTHdFaVl3VkNvcVkza3cwckMtSm5aSWZxcTVRZ3lORWp5TEhFYU82VHlrdzNTUW1vSUlaUWpXUEZ6UFBqNWdJRktwaFV5aXJ0ME9JZVlKUHhrUmlwWUtvT3laQzdVUFZYVGZZb0JkSi16SnVzZ2E1MkR4dFR2Y9IB0gFBVV95cUxNdEhrNTNVTG1lT1c3LUFBOU82Yk03Y2xSdkhSZ081TTY5TUZtaHBrZklXczJ6VkY2MVhqREJTejBQRmVra1NybFJwNVY4Sl9wcVpXSHBNUVZVcWlKdXlqWHVrMmpDNEN2QnBlY0V6TG8ydFh2Yk1fTzJSNGlka1ZKanRGOWZuaXR1cVEyOXJrT2ZIMWZMTnFuT0NUZUdVeDlPNnhXbzZPTFkzRUdULUw4cUdfc2cwaDJVTThJOWJSSFNDQ1pMXzcteGJoMFgzdEFxTVE?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "V1ZYRlJlbE52UWpKMz9vYz01",
+   "date": "2026-12-04",
+   "title": "How Nepal declared missing flood victims dead, and what it means for families of 213 Indians",
+   "summary": "How Nepal declared missing flood victims dead, and what it means for families of 213 Indians The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2xBUEFxcGo1T2RzQWVGcHBfLTdkRXJnQ1RYeGl5dnNPZzlCTUtudTdxYlJrNGs0M0ZRMVd2SS00Yk41eEJld0Q2WWhZZVhlQ29PVnJUc003V3V3bDc5dXduSXdxSnhvYkN2bzhOWjdlMDI2VHBGaXF0eE94cXRUNm4tSlhVXzlaa1RUT3FrYTRQaTdsSjNzMVFaNTU2OHRpaGxj0gGqAUFVX3lxTE1tTXhaZkh1UDA1N0JhcG5VbERTeTJEZVVjWjVqMGhOZkFzb2cxUkFZZUhnbUlPQ1FndGk4TFA5UU9ZRUlhUE1tRVFMUkIzTlg2elhvdDJCTHNZcDVfVXBPalZFZWhrc3ZtTnZDY3lEaW94Z3B4OEFRUHIxSk9QUS1sa09qVl9LZ3JEZEZIZnNiQWN3YVBsMWxYcTUyUzlFUW1WVXFRelNvQjJ3?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "SkpTMFJhZGkxalIzYz9vYz01",
+   "date": "2026-12-04",
+   "title": "From 122 to 177: How BJP’s delimitation package sailed through Rajya Sabha",
+   "summary": "From 122 to 177: How BJP’s delimitation package sailed through Rajya Sabha The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNXzc4WXRFUVBJWlVuY3dSR3hsS2tkeWFvejlZNGpPZTNsNWJ4QVQwTnBsRnNtcExsTGxBTWhDZjJxdVVPLXNlMWJRdGRjcDVfOUVhYnlqeUFxamJCM2drZklJdlJ1d1FVMWZXNUh2UFFqUzJqY19HcFgtVnRSMWVMdDY4MUgzVXIwaUFDTF9mUDlQZHJjNklBRS05RF9ZS3dXcmtlUUo0VzM3VU9UR0pCQUtjM05wd3M3ZnFnRDZVOWRXVzcya2xfXzBabkFiZjRTODVkc0dqek1iSUtEWnYtY0d30gHiAUFVX3lxTE1fNzhZdEVRUElaVW5jd1JHeGxLa2R5YW96OVk0ak9lM2w1YnhBVDBOcGxGc21wTGxMbEFNaENmMnF1VU8tc2UxYlF0ZGNwNV85RWFieWp5QXFqYkIzZ2tmSUl2UnV3UVUxZlc1SHZQUWpTMmpjX0dwWC1WdFIxZUx0NjgxSDNVcjBpQUNMX2ZQOVBkcmM2SUFFLTlEX1lLd1dya2VRSjRXMzdVT1RHSkJBS2MzTnB3czdmcWdENlU5ZFdXNzJrbF9fMFpuQWJmNFM4NWRzR2p6TWJJS0Radi1jR3c?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
     "GS-2"
    ],
    "score": 3,
@@ -722,6 +912,228 @@
    "important": false
   },
   {
+   "id": "J0aWNsZTcxNzc2NTA0LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Cheetah count hits 66, majority of them are India-born: Environment Ministry",
+   "summary": "19 animals are from the African founder stock; 47 are India-born; the government has outlined plans to set up a wider metapopulation across five States",
+   "link": "https://www.thehindu.com/news/national/botswana-born-cheetah-gives-birth-to-four-cubs-at-kuno-indias-cheetah-population-rises-to-66/article71776504.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzgwMzIuZWNl",
+   "date": "2026-12-04",
+   "title": "Irinjalakuda clinches Thrissur Revenue District School Kalolsavam title by a whisker",
+   "summary": "With 939 points, Irinjalakuda edges past Kunnamkulam by a single point in a thrilling finish; Thrissur East takes third place in the four-day festival",
+   "link": "https://www.thehindu.com/news/national/kerala/irinjalakuda-clinches-thrissur-revenue-district-school-kalolsavam-title-by-a-whisker/article71778032.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzQzMjQuZWNl",
+   "date": "2026-12-04",
+   "title": "Farmers reiterate rights under Protection of Plant Varieties Act",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/cities/chennai/farmers-reiterate-rights-under-protection-of-plant-varieties-act/article71774324.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3NzEyMS5lY2U",
+   "date": "2026-12-04",
+   "title": "KMF proposes cattle feed price hike; may offset benefits of higher milk procurement rates for Karnataka farmers if approved",
+   "summary": "The proposed revision comes amid a rise in the cost of raw materials used to manufacture cattle feed, with the KMF citing drought conditions and supply-side pressures as reasons for the increase",
+   "link": "https://www.thehindu.com/news/national/karnataka/kmf-proposes-cattle-feed-price-hike-may-offset-benefits-of-higher-milk-procurement-rates-for-karnataka-farmers-if-approved/article71777121.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzgxMTQuZWNl",
+   "date": "2026-12-04",
+   "title": "Why did INDIA bloc partners vote for delimitation bill, asks Owaisi",
+   "summary": "“AIMIM took an independent stand which is not a vote for BJP, expressed dissent sgainst current politics”",
+   "link": "https://www.thehindu.com/news/national/telangana/why-did-india-bloc-partners-vote-for-delimitation-bill-asks-owaisi/article71778114.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc4MjE2LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Rehabilitation is not charity, says Kerala High Court",
+   "summary": "High Court directs Thrissur district administration to rehabilitate members of the Mannan tribal community, who resided in Arekkappu–Virankudi Colony situated on forestland, within nine months",
+   "link": "https://www.thehindu.com/news/national/kerala/rehabilitation-is-not-charity-says-kerala-high-court/article71778216.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3NzUxOS5lY2U",
+   "date": "2026-12-04",
+   "title": "Farmers’ groups protest for swift drought relief near Suvarna Soudha in Belagavi",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/karnataka/farmers-groups-protest-for-swift-drought-relief/article71777519.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc3NDE3LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Dispute over group dance result at Kannur district school arts fest",
+   "summary": "Students and teachers from Kadambur Higher Secondary School reportedly entered the stage and questioned the judges’ decision",
+   "link": "https://www.thehindu.com/news/national/kerala/dispute-over-group-dance-result-at-kannur-district-school-arts-fest/article71777417.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3ODU5NS5lY2U",
+   "date": "2026-12-04",
+   "title": "Syria says will not tolerate any violation of Israel truce: state media",
+   "summary": "A source at the Syrian foreign ministry affirmed \"Damascus's commitment to maintaining security and stability along the disengagement line and to preventing any breaches that might threaten the current truce\", state news agency reported",
+   "link": "https://www.thehindu.com/news/international/syria-says-will-not-tolerate-any-violation-of-israel-truce-state-media/article71778595.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc4NTg1LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Iran's Revolutionary Guards say three oil tankers hit naval mines in Strait of Hormuz",
+   "summary": "Two of the tankers were hit in waters north ​of Oman's ‌Khasab port and a third in waters off Musandam in the eastern part of the ‌strait, the Guards said",
+   "link": "https://www.thehindu.com/news/international/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/article71778585.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc2ODI3LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Indonesian riots linked to Papua independence kill 64, displace thousands",
+   "summary": "Violence exploded in Papua and elsewhere in the country on December 1 and Wednesday following an attack on a university residence for Papuan students in Kendari on Sulawesi Island that killed one student and injured several",
+   "link": "https://www.thehindu.com/news/international/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands/article71776827.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Health & Social Issues",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc2NTAyLmVjZQ",
+   "date": "2026-12-04",
+   "title": "Kremlin says Europe's participation in Ukraine talks now ‘problematic’",
+   "summary": "Russian Foreign Minister Sergei Lavrov said in a statement that he had \"all grounds to believe the transcript is authentic\", without providing evidence",
+   "link": "https://www.thehindu.com/news/international/russia-summons-envoys-over-macron-burnham-fake-transcript/article71776502.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTc3MzAyMC5lY2U",
    "date": "2026-12-03",
    "title": "Fort Kochi: Where cultures, faiths and histories converge",
@@ -956,6 +1368,24 @@
    "title": "What next for delimitation Bills: The road before women’s seats are actually created",
    "summary": "",
    "link": "https://indianexpress.com/article/explained/explained-politics/what-next-for-delimitation-bills-before-womens-seats-are-created-10988781/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ZVDNwUE5HNDVVRFIzP29jPTU",
+   "date": "2026-12-03",
+   "title": "After Rajya Sabha passage: What next for delimitation package, women’s quota",
+   "summary": "After Rajya Sabha passage: What next for delimitation package, women’s quota The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWTA1SHllcDJieUJlYnhDQXJLWTlmWkYwYVZ5U3dlZXItbTFtMlV2RGZXVE11bUNwZ3dhbV9pczZWdWxyZWh5d005RmVTRnFLcVplV3FTY2pBRjZCVDdlSkttbU1HT1JIQU4tZV9aamM3LXN6NWxjTHM5S0d2blFyWFBOVzlOU19iekJGSjBVRHF6Q1AxVkxDMGJnaDgxd29TNWNWVDZ4dlNOWnVnalRVakRJdHM5MDdrTGZRQnp6RWpTaEdtcV9reXdrdTR3Q1NBbmlJ0gHaAUFVX3lxTE16VkxiUGVYZ2dLd0JoRHR6NzA4dklGZnlVWXhvbjBuYkxnVGt2WERVYjExYmJBelFlYXZwVWZFQlh6MlJtZmZMYUhyclkyZE1tNHNfbVNwVFpDQm45VEVYU196NnBvV1pLSmRuMG5DS1ZOXzNONU0yazJFZVB3M21mTHJwb0pzRWMzZ0tCNFdjRmV5YlZtNk1mVXlFM1QxUGFrRlE3TEllRDlPcHd0UDJnOXBnWEN6U2V0dGJKSWpxX0w2QUdHZkJ2bEw3XzMwZUxYT3pPNG45UDR3?oc=5",
    "source": "Indian Express",
    "section": "Explained",
    "topics": [
