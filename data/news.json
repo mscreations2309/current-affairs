@@ -1,6 +1,726 @@
 {
- "updated": "2026-12-03T13:21:10.453Z",
+ "updated": "2026-12-04T08:35:03.853Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE3NzU3NDEuZWNl",
+   "date": "2026-12-04",
+   "title": "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
+   "summary": "The Monetary Policy Committee announces its decision today after a three-day review, with GDP growth at 7.9% and retail inflation above the RBI's 6% tolerance limit",
+   "link": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 7,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTc3NjE1MS5lY2U",
+   "date": "2026-12-04",
+   "title": "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience",
+   "summary": "Notwithstanding rising inflation and a weak kharif outlook, private consumption held up well in Q2, Mr. Malhotra said, adding that the private sector capex cycle also remained on a recovery path",
+   "link": "https://www.thehindu.com/business/Economy/rbi-raises-fy27-gdp-growth-forecast-to-75-from-71-on-economic-resilience/article71776151.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE3NzU4ODAuZWNl",
+   "date": "2026-12-04",
+   "title": "Telangana | NSUI, Youth Congress activists write slogans against BRS for supporting Delimitation, Women’s Reservation Bills",
+   "summary": "BRS leaders sought to know from Rahul Gandhi whether it was part of his ‘mohabbat ki dukaan’",
+   "link": "https://www.thehindu.com/news/national/telangana/youth-congress-nsui-activists-barge-into-brs-hq-write-slogans-against-party-for-supporting-bills/article71775880.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzYxOTAuZWNl",
+   "date": "2026-12-04",
+   "title": "How Trinamool Congress MPs voted on the Delimitation Bill | Explained",
+   "summary": "While the Trinamool Congress faced setback in Lok Sabha, it was able to prevent the MPs from cross voting in Rajya Sabha",
+   "link": "https://www.thehindu.com/news/national/west-bengal/how-trinamool-congress-mps-voted-on-the-delimitation-bill-explained/article71776190.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzY5MzQzLmVjZQ",
+   "date": "2026-12-04",
+   "title": "Delimitation Bill Parliament Session: Key developments on Day 3",
+   "summary": "The Lower House of the Parliament, Lok Sabha, passed the three bills on December 1, 2026 with a two-thirds majority.",
+   "link": "https://www.thehindu.com/news/national/delimitation-bill-rajya-sabha-parliament-session-key-developments-2026-day-3-december-2-2026/article71769343.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzczOTg4LmVjZQ",
+   "date": "2026-12-04",
+   "title": "One Nation, One Election panel can submit report in a month if asked, says chairperson P. P. Chaudhary",
+   "summary": "Joint Committee on simultaneous elections Bill has held 25 sittings and consulted former Chief Justices, economists, legal experts and political leaders",
+   "link": "https://www.thehindu.com/news/national/one-nation-one-election-panel-can-submit-report-in-a-month-if-asked-says-chairperson-p-p-chaudhary/article71773988.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc2MzI5LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Four security personnel killed in separatist-led ambush in Bangladesh hills",
+   "summary": "The incident occurred on December 3 near Hatichhara along the border area of Bandarban and Rangamati hill districts, close to the Bangladesh-India-Myanmar tri-junction. Army Corporal Firoz was killed in the gunfight",
+   "link": "https://www.thehindu.com/news/international/four-security-personnel-killed-in-separatist-led-ambush-in-bangladesh-hills/article71776329.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3NDgwMS5lY2U",
+   "date": "2026-12-04",
+   "title": "Should lower interest rates: Trump after Fed Chair Warsh spoke to him about strong U.S. economy",
+   "summary": "The number of Americans filing new claims for unemployment benefits fell last week to the lowest level in 57-1/2 years, the Labor ‌Department said, underscoring the labour market’s ​continued resilience.",
+   "link": "https://www.thehindu.com/news/international/should-lower-interest-rates-trump-after-fed-chairwarsh-spoke-to-him-about-strong-us-economy/article71774801.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzQ2MDAuZWNl",
+   "date": "2026-12-04",
+   "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
+   "summary": "The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia",
+   "link": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc1OTM0LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Why is the U.S. Government reviving research into psychedelic drugs? | Explained",
+   "summary": "A consequence of the Trump administration’s approval, this would mark a revival of clinical-grade research into psychedelics, which has a tumultuous history in the United States",
+   "link": "https://www.thehindu.com/sci-tech/health/why-is-the-us-government-reviving-research-into-psychedelic-drugs-explained/article71775934.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "xNzk2MzYzMDI2ODY1Lmh0bWw",
+   "date": "2026-12-04",
+   "title": "RBI Governor Sanjay Malhotra announces next MPC meeting date; Dec 2026 policy review minutes to be published on Dec 18",
+   "summary": "The RBI raised its repo rate by 50 basis points to 6%, with five committee members backing the move, and retained its calibrated tightening stance.",
+   "link": "https://www.livemint.com/economy/rbi-governor-sanjay-malhotra-announces-next-mpc-meeting-date-dec-2026-policy-review-minutes-to-be-published-on-dec-18-11796363026865.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3MDgyMy5lY2U",
+   "date": "2026-12-04",
+   "title": "Living on the borderline of development in Arunachal",
+   "summary": "Three years ago the government launched its flagship borderland scheme, the Vibrant Villages Programme, to secure India’s borders and build more prosperous communities there. The Arunachal Pradesh villages, where this programme began, find themselves still awaiting the promised tourism-related jobs they had hoped for, so their choices are not restricted to leaving their villages for work and worki",
+   "link": "https://www.thehindu.com/news/national/arunachal-pradesh/living-on-the-borderline-of-development/article71770823.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3NjEwMy5lY2U",
+   "date": "2026-12-04",
+   "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
+   "summary": "It was in many ways a remarkable grilling of a man whose advanced chips are at the centre of artificial intelligence technology that could transform the economy",
+   "link": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Science & Technology",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzQ2NDAuZWNl",
+   "date": "2026-12-04",
+   "title": "Trump signs energy and infrastructure permitting Bill into law",
+   "summary": "The legislation would ⁠overhaul federal permitting by setting a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines ‌on government decisions",
+   "link": "https://www.thehindu.com/news/international/trump-signs-energy-and-infrastructure-permitting-bill-into-law/article71774640.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc1ODc4LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%",
+   "summary": "With the rate hike, home, vehicle and corporate loans are set to become costlier, while EMIs for existing borrowers are also likely to increase",
+   "link": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3MzM3Ny5lY2U",
+   "date": "2026-12-04",
+   "title": "Unequal progress: On India and the UNDP 2026 Human Development Report",
+   "summary": "India must address its inequalities while bettering human development",
+   "link": "https://www.thehindu.com/opinion/editorial/unequal-progress-on-india-and-the-undp-2026-human-development-report/article71773377.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Reports & Indices"
+   ],
+   "gs": [
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "lc3RpbW9ueS0xMDk5MTA0Ni8",
+   "date": "2026-12-04",
+   "title": "New affair, AI chips smuggled to China, and more: What Jensen Huang revealed in bruising testimony",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-global/jensen-huang-affairs-chips-china-testimony-10991046/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ZvcmVjYXN0LTEwOTkxMTY5Lw",
+   "date": "2026-12-04",
+   "title": "What RBI’s jumbo interest rate hike means for its fight against inflation",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-economics/rbi-repo-rate-hike-mpc-inflation-forecast-10991169/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "LWZhcm1lcnMtMTA5OTA3OTAv",
+   "date": "2026-12-04",
+   "title": "6 years after farmers’ protests, why MSP is still not a legal right",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/why-msp-remains-a-price-announced-by-the-government-not-a-legal-right-for-farmers-10990790/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J1aXRtZW50LTEwOTkwNjE4Lw",
+   "date": "2026-12-04",
+   "title": "‘Reservation for the unreserved’: Why High Court struck down a controversial UPPSC order",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-law/allahabad-high-court-uppsc-reserved-candidates-general-merit-list-recruitment-10990618/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "zLXZvdGluZy0xMDk5MDU0My8",
+   "date": "2026-12-04",
+   "title": "From 122 to 177: How BJP delimitation package sailed through Rajya Sabha",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-politics/bjp-nda-rajya-sabha-numbers-growth-2024-2026-delimitation-bills-voting-10990543/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "xNzk2MzY2MjYyMzI4Lmh0bWw",
+   "date": "2026-12-04",
+   "title": "RBI MPC Meeting: Big announcement! Banks allowed to raise funds through issue of general-purpose bonds - What Guv said",
+   "summary": "RBI Governor Sanjay Malhotra announced a proposal for banks to issue general-purpose bonds domestically, with conditions still to be specified.",
+   "link": "https://www.livemint.com/economy/rbi-mpc-meeting-big-announcement-banks-allowed-to-raise-funds-through-issue-of-general-purpose-bonds-what-guv-said-11796366262328.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc2MDc3LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues",
+   "summary": "In conversation with The Hindu, he also asserted that party supremo will take action against all three MPs who voted in support of the Delimitation Bill and all have been served show-cause notices. He added that RJD is more committed towards secularism than Congress party.",
+   "link": "https://www.thehindu.com/news/national/bihar/lone-rjd-mp-who-opposed-delimitation-bill-says-party-will-expel-three-rebel-colleagues/article71776077.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc0MTgxLmVjZQ",
+   "date": "2026-12-04",
+   "title": "Telangana eyes ₹6.3 lakh crore investments, 11 lakh jobs with new, updated policies",
+   "summary": "Firm on taking the fight to peers such as Gujarat, Maharashtra, TN, the State ready with an elaborate strategy to attract firms across traditional to new age sectors, from aerospace, textiles, leather to semiconductors, AVGC, data centres",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-eyes-63-lakh-crore-investments-11-lakh-jobs-with-new-updated-policies/article71774181.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzYxODUuZWNl",
+   "date": "2026-12-04",
+   "title": "Explained: What is the Kurian Joseph Committee report that Rahul Gandhi used to target DMK?",
+   "summary": "On delimitation, the committee, set up by the previous DMK govt. and later disbanded by the TVK govt. in Tamil Nadu, had recommended a freeze on inter-State seat allocation for a century as “the most prudent solution.”",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/explained-what-is-the-kurian-joseph-committee-report-that-rahul-gandhi-used-to-target-dmk/article71776185.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3NDYyNi5lY2U",
+   "date": "2026-12-04",
+   "title": "When human eggs become big business",
+   "summary": "The desire to have a child has fuelled a lucrative market in human eggs, with a raid in Hyderabad exposing an alleged oocyte racket that drew women from different States with promises of work or money. Naveen Kumar traces the network of fertility clinics, recruiters and intermediaries, examining how vulnerable women were exploited and medical safeguards allegedly flouted for profit",
+   "link": "https://www.thehindu.com/news/national/telangana/when-human-eggs-become-big-business/article71774626.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzYxODYuZWNl",
+   "date": "2026-12-04",
+   "title": "Supreme Court defers pleas related to KG basin gas dispute hearing till Dec 11",
+   "summary": "A Bench of Chief Justice Surya Kant and Justice Vipul M. Pancholi was told by the counsel appearing for the Centre that five mediation sessions have so far taken place and discussions are at an advanced stage with some progress being made",
+   "link": "https://www.thehindu.com/news/cities/Delhi/supreme-court-defers-pleas-related-to-kg-basin-gas-dispute-hearing-till-dec-11/article71776186.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3MzM5MS5lY2U",
+   "date": "2026-12-04",
+   "title": "Delimitation Bills: Rahul Gandhi alleges ₹1,000-crore deal to secure the numbers",
+   "summary": "Media celebrating criminality as management, says Rahul Gandhi in retort to a question",
+   "link": "https://www.thehindu.com/news/national/rahul-gandhi-press-meet-on-delimitation-bills-passing-in-delhi-on-december-3-2026/article71773391.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzYwNjIuZWNl",
+   "date": "2026-12-04",
+   "title": "Supreme Court clears decks for Dharavi redevelopment, dismisses plea by UAE-based Seclink",
+   "summary": "The High Court had cleared the decks for redevelopment of the slums in Dharavi and upheld the tender awarded to the Adani Group for the project, ruling there was no \"arbitrariness, unreasonableness or perversity\" in the decision",
+   "link": "https://www.thehindu.com/news/national/maharashtra/supreme-court-clears-decks-for-dharavi-redevelopment-dismisses-plea-by-uae-based-seclink/article71776062.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3NjA2MS5lY2U",
+   "date": "2026-12-04",
+   "title": "No security threat to Sabarimala ahead of Dec. 6 Babri Masjid demolition anniversary, says Keralam ADGP",
+   "summary": "P. Vijayan said police intelligence wing was closely monitoring possibility of any sabotage attempts or conspiracies, although no specific reports suggesting trouble at Sabarimala had been received",
+   "link": "https://www.thehindu.com/news/national/kerala/no-security-threat-to-sabarimala-ahead-of-dec-6-babri-masjid-demolition-anniversary-says-keralam-adgp/article71776061.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzY4ODczLmVjZQ",
+   "date": "2026-12-04",
+   "title": "Indian Youth Congress protest against DMK’s Kanimozhi outside her Delhi residence",
+   "summary": "IYC workers also staged a protest near Parliament, carrying posters branding Kanimozhi and NCP (SP) MP Supriya Sule as “traitors” for supporting the bills",
+   "link": "https://www.thehindu.com/news/national/indian-youth-congress-protest-against-dmks-kanimozhi-outside-her-delhi-residence/article71768873.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3NTk1Ni5lY2U",
+   "date": "2026-12-04",
+   "title": "Delhi Police book 13 student activists over delimitation protest, release them after midnight",
+   "summary": "Three women among those booked after Press Club of India demonstration; protesters taken to Jaffarpur Kalan police station, over 40 km away, and allegedly made to sign BNSS notices",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-police-book-13-student-activists-over-delimitation-protest-release-them-after-midnight/article71775956.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzc1ODg1LmVjZQ",
+   "date": "2026-12-04",
+   "title": "Lok Adalat in Kota issues notices to BOB, SBI in connection with cyber fraud of ₹11.47 lakh",
+   "summary": "The plea stated that despite unusually large sums being transferred in rapid succession, the banks failed to block the transactions or take effective steps to freeze the funds even after receiving timely complaints.",
+   "link": "https://www.thehindu.com/news/national/rajasthan/lok-adalat-in-kota-issues-notices-to-bob-sbi-in-connection-with-cyber-fraud-of-1147-lakh/article71775885.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzQ3ODMuZWNl",
+   "date": "2026-12-04",
+   "title": "Bangladesh urges India to begin talks on Ganga Water Treaty",
+   "summary": "Dhaka had sent three letters seeking talks without receiving a reply, Bangladesh's Water Resources Minister recently said",
+   "link": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzU2OTUuZWNl",
+   "date": "2026-12-04",
+   "title": "Clock ticking, U.S. senators see path to deal to avoid government shutdown",
+   "summary": "Funding for U.S. federal agencies expires on December 11, including Federal Aviation Administration operations; Democrats seek vote to end offensive ​Iran operations",
+   "link": "https://www.thehindu.com/news/international/clock-ticking-us-senators-see-path-to-deal-to-avoid-government-shutdown/article71775695.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3NTgyNy5lY2U",
+   "date": "2026-12-04",
+   "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
+   "summary": "The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of atomic clocks and ISRO’s inability to place NVS-02 in its intended orbit",
+   "link": "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzczOTUyLmVjZQ",
+   "date": "2026-12-04",
+   "title": "No AIIMS for Keralam for now, Centre tells High Court",
+   "summary": "The proposal to set up AIIMS in the State has not been included in any Budget announcement, court told. CPI(M) Thrissur unit accuses Union Minister of State Suresh Gopi of misleading people over AIIMS, says Centre’s affidavit proves the Minister’s ‘deception’",
+   "link": "https://www.thehindu.com/news/national/kerala/no-aiims-for-kerala-for-now-centre-tells-kerala-high-court/article71773952.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2ODYxMi5lY2U",
+   "date": "2026-12-04",
+   "title": "CCMB Hyderabad scientists identify new protein target to fight tuberculosis",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/ccmb-scientists-identify-new-protein-target-to-fight-tb/article71768612.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "zLWltcGFjdC0xMDk5MTA0NS8",
+   "date": "2026-12-04",
+   "title": "RBI raises interest rate to 6%: What it means for your EMIs, savings",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-economics/rbi-repo-rate-hike-mpc-loans-emi-fd-rates-impact-10991045/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTYyNzYxMzMyNTAuaHRtbA",
+   "date": "2026-12-04",
+   "title": "Data recap: India’s Q2 GDP growth, delimitation debate, aviation blues",
+   "summary": "In this weekly Plain Facts compilation, we present to you data-based insights, with easy-to-read charts, to help you delve deeper into the stories reported by Mint in the week gone by.",
+   "link": "https://www.livemint.com/economy/data-recap-india-q2-gdp-growth-delimitation-debate-aviation-blues-11796276133250.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTc3MzAyMC5lY2U",
    "date": "2026-12-03",
@@ -479,6 +1199,44 @@
    "important": false
   },
   {
+   "id": "J0aWNsZTcxNzc0MzcxLmVjZQ",
+   "date": "2026-12-03",
+   "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
+   "summary": "The Saudi Defence Ministry said that a joint investigation committee has been formed to probe the cause of the incident",
+   "link": "https://www.thehindu.com/news/international/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/article71774371.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3NDMwMi5lY2U",
+   "date": "2026-12-03",
+   "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+   "summary": "Eisenkot moved closer this week to forming a government, having secured deals with allied parties for a minority coalition that he has sought to bring ‌to a confidence vote in Parliament within days",
+   "link": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "cnRpY2xlNzE3NzI3NjMuZWNl",
    "date": "2026-12-03",
    "title": "India enters high human development category, but can it make sustainable? | Explained",
@@ -678,6 +1436,40 @@
    "title": "Explained: What a larger Lok Sabha will cost the taxpayer",
    "summary": "",
    "link": "https://indianexpress.com/article/explained/explained-politics/a-bigger-lok-sabha-what-will-need-to-change-in-parliaments-functioning-10988812/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NzMzMjEuZWNl",
+   "date": "2026-12-03",
+   "title": "Climate conferences must be outcome-oriented: UN climate chief Simon Steill",
+   "summary": "In the wake of COP31’s failure to agree on a cover text, Mr. Stiell says COPs must build on previous outcomes; changing political leadership must work with the permanent secretariat’s expertise to provide “strategic continuity, he says",
+   "link": "https://www.thehindu.com/news/international/climate-conferences-must-be-outcome-oriented-un-climate-chief-simon-steill/article71773321.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "aW9uLXZvdGUtMTA5OTAzNjIv",
+   "date": "2026-12-03",
+   "title": "Pink, cream, red and green: Why MPs waved paper slips after delimitation vote",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-politics/why-are-mps-showing-paper-slips-after-the-delimitation-vote-10990362/",
    "source": "Indian Express",
    "section": "Explained",
    "topics": [
