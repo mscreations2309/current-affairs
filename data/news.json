@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-06T00:01:22.865Z",
+ "updated": "2026-12-06T07:28:31.194Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTc4MzAzMy5lY2U",
+   "date": "2026-12-06",
+   "title": "CIA chief says Russia won’t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+   "summary": "The American spy chief said he personally delivered a warning of military action from Mr. Trump to Cuba's leaders, noted that U.S. intelligence knows exactly what Iran is doing with its nuclear programme and revealed that he doesn't trust the word of the leaders of the nation's top adversaries",
+   "link": "https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 7,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxNzc2Njk2LmVjZQ",
+   "date": "2026-12-06",
+   "title": "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
+   "summary": "Over 30 years ago, the Indian Constitution was amended to ensure women were represented in village governance. Maharashtra soon reserved 50% of seats at the panchayat level for women. Yet men, money, and muscle still block their paths to Parliament, with many men forcing themselves into proxy positions in the gram panchayats. Radheshyam Jadhav reports on the women who did not let that happen and w",
+   "link": "https://www.thehindu.com/news/national/maharashtra/the-dirt-track-to-parliament-grassroots-women-leaders-of-maharashtra/article71776696.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 6,
+   "important": true
+  },
   {
    "id": "cnRpY2xlNzE3ODA2NjUuZWNl",
    "date": "2026-12-06",
@@ -22,6 +62,43 @@
    "important": true
   },
   {
+   "id": "ydGljbGU3MTc4Mjk5NS5lY2U",
+   "date": "2026-12-06",
+   "title": "News In Frames: A bitter season for walnut growers",
+   "summary": "For generations, Kashmir’s walnut industry has sustained families across the Valley, but this livelihood is now under strain due to climate change, competition from imports, and weak infrastructure; farmers have called for urgent government intervention to sustain the trade",
+   "link": "https://www.thehindu.com/photos/news-in-frames-a-bitter-season-for-walnut-growers/article71782995.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "E3OTY1MjYxOTE5NzUuaHRtbA",
+   "date": "2026-12-06",
+   "title": "Poverty reduction: Centre seeks impact assessment of key government schemes",
+   "summary": "Ministries asked to quantify schemes' impact on household living standards, including access to financial services, health insurance, tap water and cooking gas",
+   "link": "https://www.livemint.com/economy/poverty-reduction-centre-seeks-impact-assessment-of-key-government-schemes-11796526191975.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTc4MjAxMC5lY2U",
    "date": "2026-12-06",
    "title": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
@@ -37,6 +114,112 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODMyMzMuZWNl",
+   "date": "2026-12-06",
+   "title": "Devendra Fadnavis visits Sharad Pawar at Mumbai hospital",
+   "summary": "The meeting comes in the backdrop of the NCP (SP) breaking ranks with the Opposition to support the delimitation bill in Parliament",
+   "link": "https://www.thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzgzMTEwLmVjZQ",
+   "date": "2026-12-06",
+   "title": "RJD MLAs to meet at Tejashwi's house before special Assembly session on 132nd amendment ratification",
+   "summary": "The meeting, scheduled for the evening, comes less than 24 hours before the Assembly holds the session to ratify the Constitutional Amendment paving the way for fresh delimitation of constituencies",
+   "link": "https://www.thehindu.com/news/national/bihar/rjd-mlas-meeting-at-tejashwis-house-special-assembly-session-on-132nd-amendment-ratification/article71783110.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc4MDY4OC5lY2U",
+   "date": "2026-12-06",
+   "title": "Experts call for inclusion of haematology as separate code in Ayushman Bharat scheme",
+   "summary": "Advanced haematology therapies offer comprehensive treatment for blood disorders, including blood cancers, at one go, while reducing the financial burden and emotional distress associated with lifelong treatment",
+   "link": "https://www.thehindu.com/news/national/experts-call-for-inclusion-of-haematology-as-separate-code-in-ayushman-bharat-scheme/article71780688.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODMyNTIuZWNl",
+   "date": "2026-12-06",
+   "title": "Israel says it killed Hamas military chief in Gaza",
+   "summary": "Nafez Sabih, the head of Hamas's Al-Qassam Brigades in Gaza, was killed in the attack",
+   "link": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc4MzAxOC5lY2U",
+   "date": "2026-12-06",
+   "title": "U.S. launches audit of H-1B visa, PERM programmes to weed out fraud",
+   "summary": "Companies must show that qualified U.S. workers are not available for the position and that hiring a foreign worker would not negatively affect the wages or working conditions of American employees in similar roles",
+   "link": "https://www.thehindu.com/news/international/us-launches-audit-of-h-1b-visa-perm-programmes-to-weed-out-fraud/article71783018.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzgwOTQ1LmVjZQ",
+   "date": "2026-12-06",
+   "title": "Six more Nutritional Rehabilitation Centres to be set up in T.N.",
+   "summary": "The National Health Mission, Tamil Nadu, will engage staff nurses, nutrition counsellors, and cook-cum-caretakers with remuneration as per NHM standards",
+   "link": "https://www.thehindu.com/news/cities/chennai/six-more-nutritional-rehabilitation-centres-to-be-set-up-in-tn/article71780945.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -110,6 +293,204 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxMjEzOTY1LmVjZQ",
+   "date": "2026-12-06",
+   "title": "Watch: Saraswati without a veena: Early South Indian temple art offers a different vision of the Goddess",
+   "summary": "Saraswathi, the goddess of knowledge, learning, wisdom and the arts, has inspired devotion across India for centuries. When we think of Goddess Saraswathi, one image comes instantly to mind: a goddess seated on lotus in serenity……. holding a veena. But what if that familiar image we see in popular culture wasn’t always the way she was imagined?",
+   "link": "https://www.thehindu.com/videos/watch-saraswati-without-a-veena-early-south-indian-temple-art-offers-a-different-vision-of-the-goddess/article71213965.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc4MzExMy5lY2U",
+   "date": "2026-12-06",
+   "title": "Drought hits areca growers in Karnataka, water costs soar",
+   "summary": "While some farmers are providing water to their plantations with private tankers, many are going for deepening the existing borewells or drilling new ones as the existing ones have gone dry",
+   "link": "https://www.thehindu.com/news/national/karnataka/drought-hits-areca-growers-in-karnataka-water-costs-soar/article71783113.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzgzMTY4LmVjZQ",
+   "date": "2026-12-06",
+   "title": "DMK expels former Minister Mano Thangaraj, who spoke against party’s support for Delimitation Bill",
+   "summary": "Mano Thangaraj was removed as district secretary a few days ago after he opposed the party’s stand on delimitation",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/dmk-expels-former-minister-mano-thangaraj-who-spoke-against-partys-support-for-delimitation-bill/article71783168.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODMxMDQuZWNl",
+   "date": "2026-12-06",
+   "title": "Delhi records ‘very poor’ air quality with 330 AQI",
+   "summary": "Of the 54 monitoring stations, 45 recorded ‘very poor’ air quality, while three were in the ‘severe’ category",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-records-very-poor-air-quality-with-330-aqi/article71783104.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODEyNDIuZWNl",
+   "date": "2026-12-06",
+   "title": "Price rise disrupts family budgets in Andhra Pradesh",
+   "summary": "Vegetable and grocery costs now take an increasingly large bite out of household budgets; rising residential rents consume another huge chunk, leaving little money for education and healthcare needs",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/price-rise-disrupts-family-budgets-in-andhra-pradesh/article71781242.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODE2NTcuZWNl",
+   "date": "2026-12-06",
+   "title": "For want of a groyne: Livelihood struggle of Kanniyakumari fishermen",
+   "summary": "Hundreds of fishermen in Kanniyakumari district returned from Iran after the war broke out in West Asia. In a few months, the relief from their return was replaced by anxiety about what next. According to them, the lack of infrastructure to aid fishing in their home villages is what is pushing them to neighbouring States and abroad",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/for-want-of-a-groyne/article71781657.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc3OTkzNi5lY2U",
+   "date": "2026-12-06",
+   "title": "Digitised land records for 10 Kochi Corporation divisions by fiscal-end",
+   "summary": "The State-wide exercise under the Ente Bhoomi project faced delays owing to the challenges of digitising century-old land records, with Ernakulam also having to contend with records from the erstwhile Travancore and Kochi princely states",
+   "link": "https://www.thehindu.com/news/national/kerala/digitised-land-records-for-10-kochi-corporation-divisions-by-fiscal-end/article71779936.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc4MzA1NS5lY2U",
+   "date": "2026-12-06",
+   "title": "China fires water cannon at Philippine vessel in South China Sea",
+   "summary": "Manila said the Chinese research ship was operating illegally inside its maritime zone ​for nine days",
+   "link": "https://www.thehindu.com/news/international/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/article71783055.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODMwMDIuZWNl",
+   "date": "2026-12-06",
+   "title": "Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief",
+   "summary": "More than 50 family members of victims and survivors returned to Fort Hood to witness the U.S. military's first execution since 1961",
+   "link": "https://www.thehindu.com/news/international/fort-hood-families-survivors-meet-nidal-hasans-execution-with-anguish-and-relief/article71783002.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3NjE0OTMuZWNl",
+   "date": "2026-12-06",
+   "title": "T.N. to implement nutrition support programme for patients undergoing treatment for cancer in government hospitals",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/cities/chennai/tn-to-implement-nutrition-support-programme-for-patients-undergoing-treatment-for-cancer-in-government-hospitals/article71761493.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "VVZ5UlhaaGFURm1Zdz9vYz01",
+   "date": "2026-12-06",
+   "title": "‘AI will not be truly useful unless it lives and breathes different languages’: An expert explains",
+   "summary": "‘AI will not be truly useful unless it lives and breathes different languages’: An expert explains The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEZjLXZEa0FZX0ZUS2l1NzdZblB2LXNlS0N6WXdwb0pvVlVnckEydEJSQ0UwaXVKU1F6MFdsYXpmNUNSQnZvejllaU52TVBuQjlfcGlxLXpDQkJiV3lhMzdwY0hjVmZwOXlsUWJocjVlS3VWY01rNXEzTk9Hc05yX25SQUVYN1p4MFZJajZUR1hackNsQ0VESmxCMk9QWWdVeW9oY0ZMSUZUb2tFMGdsRjVoSFRPVFpGWkdId05oSTfSAccBQVVfeXFMUEl3RlNGT1FnWTBOcHNSbHVrc3F2WGZvNU9Ia2VLNElSdHNKVXNYZU5wbjFzaVFTdVQ2N2ViZUhtdFU0MEtUYk1jWkcta2JIbUJtZmx6WjN4RUE5Y0VjQTFoTUtsN1V6dmxoSldCNkkyNklyMXlCd2gycWV0MmlEN0ltckc3c1BZYlNZNnozbllNckRxdW0tRVlhWm5oTmJfcTBVOG9SVUdXcDlkQU1tLWhQZ0RIQ1Zva1l6VWtDcUVyRXZhaTFmYw?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -1812,6 +2193,23 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "Faek1sVllNVmhuTUE_b2M9NQ",
+   "date": "2026-12-04",
+   "title": "Why MSP remains a price announced by the Government, not a legal right for farmers",
+   "summary": "Why MSP remains a price announced by the Government, not a legal right for farmers The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRTU5YS1Yc3lLaEZrSjFKTUUzWHhsYXpEdDRET09EMjRhV2VNNVRacTBoTU1NSmxSODRhcDRSV2JGeHJiY2gtZlpEZmh6cTl1M2RTZzd1V3NUX29HRW5iSWpUUW1scm40aHEwMVFuQWgxSGxkY2NBWkNtNnFhUFRxMWlfNEU1WXlrdWUtTFFMSS1oYjFJMzNpUlVMRFVqZHBYeE0zb2VTN1NhY2FnUjhqaHoyR1dOaDBCQ010ODFEbVFmOTBSUmlCRjJucjVqY1ZzMlVYMVhnMNIB1wFBVV95cUxQRTU5YS1Yc3lLaEZrSjFKTUUzWHhsYXpEdDRET09EMjRhV2VNNVRacTBoTU1NSmxSODRhcDRSV2JGeHJiY2gtZlpEZmh6cTl1M2RTZzd1V3NUX29HRW5iSWpUUW1scm40aHEwMVFuQWgxSGxkY2NBWkNtNnFhUFRxMWlfNEU1WXlrdWUtTFFMSS1oYjFJMzNpUlVMRFVqZHBYeE0zb2VTN1NhY2FnUjhqaHoyR1dOaDBCQ010ODFEbVFmOTBSUmlCRjJucjVqY1ZzMlVYMVhnMA?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
