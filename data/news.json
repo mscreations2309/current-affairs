@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:28:31.194Z",
+ "updated": "2026-12-06T17:05:42.440Z",
  "items": [
   {
    "id": "ydGljbGU3MTc4MzAzMy5lY2U",
@@ -94,6 +94,61 @@
    "gs": [
     "GS-2",
     "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODM1ODkuZWNl",
+   "date": "2026-12-06",
+   "title": "Karnataka receives deficit rainfall during northeast monsoon, adding to drought woes",
+   "summary": "Between October 1 and December 4, the State recorded rainfall of 94 mm against the normal 174 mm, according to the Karnataka State Natural Disaster Monitoring Centre",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-receives-deficient-northeast-monsoon-adding-to-drought-woes/article71783589.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODM5MTUuZWNl",
+   "date": "2026-12-06",
+   "title": "Taiwan detects Chinese military aircraft, ships as President vows to protect island's sovereignty",
+   "summary": "Taiwan’s Armed forces monitored the activities and deployed combat air patrol aircraft, naval vessels and coastal missile systems in response, the Ministry said in its statement",
+   "link": "https://www.thehindu.com/news/international/taiwan-detects-chinese-military-aircraft-ships-as-president-vows-to-protect-islands-sovereignty/article71783915.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "Polity & Governance",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "3ZDBKWFJrRnRRa0kyP29jPTU",
+   "date": "2026-12-06",
+   "title": "How delimitation package will change SC/ST reservation in Lok Sabha",
+   "summary": "How delimitation package will change SC/ST reservation in Lok Sabha The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSDM5MzF6U20zR0h3X2RvUVNzRVVJVF92SnpmdUhVSVZfYWRGaVNBV2FUbHBHU3k1UzFIRl9jc05rVmV0VkNzOXVhbG9LaUR5S1lGVXNPV2lodENQZjZDYUlBamhKOXlXejZQTmE1eDVxZ2s5eU5XV0Y2UXN4ODVKSXN5ZGROVm5seHI3akZNaHRpX0pKNl90QW42WDhkQzE0V3JXSHNsMk5NSkoyYnEwZEVEeEJoSFN1eUJWSVdvVWxiYjRhTWfSAcwBQVVfeXFMTmFlUGxoWVJiY2tyYXBZWldNdUNydnQ4TTQyalpDVlRGcXFsUU0xeWZITldLSXlTT2VaY0xjQkZVaVZ6Nkt2QmpsRWhRU3pURUJRa1NTOW5HbnQ5OURPLTVZSFZxY0pYa0dYMkRIOTV4NkRpUEhRaUkySWVTRXotMVdvNUhDNHRwTjV4S1J4cVNsNnpOdFV6N3lwOG1qR1lySmY0ZURhZWJiRlRVY2l5V0NNUUpiWDZkWDU1aWkzd1htSFowd0JXRkFtQkI2?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 4,
    "important": false
@@ -220,6 +275,120 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc4NDUzNC5lY2U",
+   "date": "2026-12-06",
+   "title": "Telangana Cabinet approves 13 sectoral policies, targets 11 lakh jobs",
+   "summary": "The Minister for Information and Public Relations said a dedicated skill development policy had been formulated to equip the youth with industry-relevant skills and enhance their employment prospects",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-cabinet-approves-13-sectoral-policies-targets-11-lakh-jobs/article71784534.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc4NDMyOC5lY2U",
+   "date": "2026-12-06",
+   "title": "Kavitha slams BJP-BRS over Delimitation Bill, demands vigilance report on Manair Riverfront Project works",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/kavitha-slams-bjp-brs-over-delimitation-bill-demands-vigilance-report-on-manair-riverfront-project-works/article71784328.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODQwMjQuZWNl",
+   "date": "2026-12-06",
+   "title": "Birth anniversary of disability welfare pioneer N.V. Gopala Sastry celebrated",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/birth-anniversary-of-disability-welfare-pioneer-nv-gopala-sastry-celebrated/article71784024.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzg0MjM0LmVjZQ",
+   "date": "2026-12-06",
+   "title": "Pinarayi Vijayan condemns orchestrated false propaganda against K. Radhakrishnan and A. Vijayaraghavan",
+   "summary": "Radhakrishnan says he will initiate legal action against those who are spreading false claims that he had abstained from voting when the Delimitation Bill was tabled in Parliament last week",
+   "link": "https://www.thehindu.com/news/national/kerala/pinarayi-vijayan-condemns-orchestrated-false-propaganda-against-k-radhakrishnan-and-a-vijayaraghavan/article71784234.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODQwNjguZWNl",
+   "date": "2026-12-06",
+   "title": "Pakistan gold mine was attacked using massive car bomb, official says",
+   "summary": "The separatist Baloch Liberation Front has ​claimed responsibility for the attack, which comes as a setback to Islamabad's efforts to seek international ⁠investment in the volatile region's mining and mineral sectors",
+   "link": "https://www.thehindu.com/news/international/pakistan-gold-mine-was-attacked-using-massive-car-bomb-official-says/article71784068.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "yTFhWTGNrdDRRMlJuP29jPTU",
+   "date": "2026-12-06",
+   "title": "Foreigners killed in Pakistan mine attack: What it says about Baloch insurgency",
+   "summary": "Foreigners killed in Pakistan mine attack: What it says about Baloch insurgency The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVJLdG9GR2c2VFk5MmVqZ29aMzlJVVBfZUxXMzhnNWNtbGNKMnJGN1B4Z2k0UXp6amJsbmEtNExKbzdyZmxsVG9yT1Q0dFFSRlcyb0NhOXk3bExDcnNFNEQ5cmpFQ1h5OEJsVGJDV2pWU0p3ejlTc0xXNTJXNG5lQk9hYjdzaWw1ZWg1eFNkVEYzOWNNdEF5MC1BaWFKaUMtdXY1dlBTX093aFNVVzVz0gG2AUFVX3lxTFBCeExIM3hYWmZMN2xBUkxEMUJJQVl2RHpLSjFuWGlDLWxBR2lucXNBVnlraVdNaHRzRmxCeFV2RmxjWTBDWElmX1A5ZzJYMTV6SHRSTThkeWVUZ3E4aUx6REdzeDQ2OFJFeEQwNlh0VjNITE9sdlVuVG9ZTDlaVDAwN3dzZGVNRy1DNFdHNkFCaW5MazRWV3V2Q0hzdEU0ZTJ1OUZmbURKaTV2OHh2LXVLckt4Q2Rn?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -491,6 +660,164 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc4Mzg2NC5lY2U",
+   "date": "2026-12-06",
+   "title": "Kirti Azad files civil and criminal defamation cases against Mahua Moitra over ‘traitor’ remark",
+   "summary": "Kirti Azad, who represents Bardhaman Durgapur, had voted in support of the delimitation Bills, defying the whip issued by Abhishek Banerjee",
+   "link": "https://www.thehindu.com/news/national/west-bengal/kirti-azad-files-civil-and-criminal-defamation-cases-against-mahua-moitra-over-traitor-remark/article71783864.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODM0OTguZWNl",
+   "date": "2026-12-06",
+   "title": "JD(S) to hold women’s convention in Bengaluru on December 20",
+   "summary": "Addressing presspersons, he said women’s reservation should translate into greater participation and influence for women in public life",
+   "link": "https://www.thehindu.com/news/national/karnataka/jds-to-hold-womens-convention-in-bengaluru-on-december-20/article71783498.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODE1MzQuZWNl",
+   "date": "2026-12-06",
+   "title": "Tech industry captains call for focused growth for Mysuru",
+   "summary": "The royal city’s challenge is not merely attracting companies, but ensuring that industrial expansion, commercial infrastructure and specialised employment grow together",
+   "link": "https://www.thehindu.com/news/national/karnataka/tech-industry-captains-call-for-focused-growth-for-mysuru/article71781534.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc4Mzc0Ni5lY2U",
+   "date": "2026-12-06",
+   "title": "Delimitation is against to framework of Indian Constitution says senior Congress leader",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/delimitation-is-against-to-framework-of-indian-constitution-says-senior-congress-leader/article71783746.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc4NDYyNy5lY2U",
+   "date": "2026-12-06",
+   "title": "Sri Lankan freed from Saudi death sentence returns home",
+   "summary": "The case had sparked concern in Sri Lanka, a major source of migrant labour for Saudi Arabia where hundreds of thousands of Sri Lankans work mainly in domestic and low-skilled jobs",
+   "link": "https://www.thehindu.com/news/international/sri-lankan-freed-from-saudi-death-sentence-returns-home/article71784627.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzg0MTk5LmVjZQ",
+   "date": "2026-12-06",
+   "title": "Iran says women can have motorbike licences, must wear hijabs",
+   "summary": "Iranian law had not explicitly prohibited women from riding motorbikes and scooters, but until now, licences have only been available to men",
+   "link": "https://www.thehindu.com/news/international/iran-says-women-can-have-motorbike-licences-must-wear-hijabs/article71784199.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzgzMjk5LmVjZQ",
+   "date": "2026-12-06",
+   "title": "U.K. MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+   "summary": "Blaise Metreweli, told a conference in Doha the peril from AI was real and, set against a backdrop of global tensions, might confront the world with “unprecedented danger”",
+   "link": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzgzMzUzLmVjZQ",
+   "date": "2026-12-06",
+   "title": "PM-Ujjwala empowered women by facilitating transition to cleaner fuels: Petroleum Minister",
+   "summary": "At present, India has about 33.4 crore households with an LPG connection, of which about 10.7 crore are beneficiaries of the PM-Ujjwala scheme",
+   "link": "https://www.thehindu.com/business/Economy/pm-ujjwala-empowered-women-by-facilitating-transition-to-cleaner-fuels-petroleum-minister/article71783353.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "RpUTFkdFIyMHRXbGM_b2M9NQ",
+   "date": "2026-12-06",
+   "title": "How Dr BR Ambedkar used Pali to reinterpret India’s ancient history",
+   "summary": "How Dr BR Ambedkar used Pali to reinterpret India’s ancient history The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaDRQVDhjcng5WFBFMDVkSjJuV2VfclRoRk5FRW42QldCSDNvVEJnallGTm1NNFRqZ2M4UUxITV9telpoOUpBQjl6TmtEYktTZkZKY0FhcHo2WGZEM2MyWGNPbkxPZ0VfbTBzUnc4c1J2cFgwUzRlZ1JCeUhrZlEtaVRXcVFWNk5ReXhTSHJfVG5ScnBlZmUycGlQRS1iYVppX01SaVFsbDVjdlN6cnRJSTJxOXcwMU44ZkpnV25HTGQzYkIxcHR4bUFB0gHQAUFVX3lxTE5GeHJ2ZkRJSEVXSHpYb2ZRaVllY1NlNXo3N0E5RFRCVFdmZXlmcmYtUGFxRjdLd3FLZWhxdUp2VDFxLVJwRTB1MzNOOUJabmVoQUs0d1k3M2xnYXBsMHdESFdtMWI0Znd1aWZxWjlmMU9LM0QwbVBWaWZNUVYtY0t4aWFuQ0dKOVI0T0xVUklzcDZIUVlCd2dLZE9kNlR5Q1NqaVlyYktBY3ZKU1lpNlRuRTQxbExFZUltWUFBa2J3aG92MnlnVzdiQ1dtR20tWlc?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
    ],
    "score": 2,
    "important": false
