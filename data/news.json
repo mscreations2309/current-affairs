@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-08T20:23:35.221Z",
+ "updated": "2026-12-09T05:41:58.805Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE3OTIzMTAuZWNl",
+   "date": "2026-12-09",
+   "title": "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
+   "summary": "The Karnataka Legislative Council passed two Bills namely, The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026, which were earlier passed by the Legislative Assembly",
+   "link": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxNzk0MTA2LmVjZQ",
+   "date": "2026-12-09",
+   "title": "Cyclone ‘Kaani’: How the storm got its name and what is its current trajectory",
+   "summary": "Cyclone Kaani, a developing storm over the Indian Ocean, is likely to strengthen into a severe cyclonic storm and move west-southwest toward Sri Lanka, Maldives, and parts of southern India this week",
+   "link": "https://www.thehindu.com/news/national/cyclone-kaani-how-storm-got-its-name-current-path-imd-forecast-indian-ocean-bay-of-bengal/article71794106.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc5MjM2NC5lY2U",
+   "date": "2026-12-09",
+   "title": "₹375 crore crop insurance relief soon for farmers in drought-hit Kalaburagi district",
+   "summary": "Deputy Commissioner Ikram Shariff said the district administration had already disbursed ₹150.09 crore in input subsidy as drought relief to 3,00,180 farmers through direct bank transfer",
+   "link": "https://www.thehindu.com/news/national/karnataka/375-crore-crop-insurance-relief-soon-for-farmers-in-drought-hit-kalaburagi-district/article71792364.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc5Mzk2OS5lY2U",
+   "date": "2026-12-09",
+   "title": "U.S. indictment alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+   "summary": "The Jensen Huang scandal has drawn attention to how China obtained restricted AI chips, widely viewed as a linchpin in the U.S.-China AI race",
+   "link": "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
   {
    "id": "J0aWNsZTcxNzkzMDYzLmVjZQ",
    "date": "2026-12-09",
@@ -16,6 +93,131 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc5MDgzNC5lY2U",
+   "date": "2026-12-09",
+   "title": "No hunting of elusive tiger without tranquilisation efforts: Madras High Court to Tamil Nadu forest department",
+   "summary": "Justices N. Sathish Kumar and G.K. Muthukumaar say that the extreme step of hunting can be taken only during inevitable circumstances",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/do-not-hunt-down-elusive-tiger-in-vandalur-madras-high-court-directs-tamil-nadu-forest-department/article71790834.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzkwNjkxLmVjZQ",
+   "date": "2026-12-09",
+   "title": "Centre working to ensure mine operated entirely by women, says Union Minister Kishan Reddy",
+   "summary": "Mr. Reddy, said that India has four key strengths in the mining sector: its mineral wealth, a strong domestic market, a robust policy framework and world-class engineering talent",
+   "link": "https://www.thehindu.com/news/national/centre-working-to-ensure-mine-operated-entirely-by-women-says-union-minister-kishan-reddy/article71790691.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc5MjQ1OS5lY2U",
+   "date": "2026-12-09",
+   "title": "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
+   "summary": "Backing the protestors, the Opposition leader is said to have made it clear that those who “switched” sides betrayed the cause of the Constitution",
+   "link": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTMyNzQuZWNl",
+   "date": "2026-12-09",
+   "title": "Afghanistan strikes Pakistan facility in Balochistan province; 24 ‘killed or wounded’",
+   "summary": "The Afghan Ministry accused the targets of being involved in training Islamic ‌State ⁠militants intent on destabilising Afghanistan and supporting exile Afghan groups that aim ⁠to return to the country and create insecurity",
+   "link": "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTM5NjcuZWNl",
+   "date": "2026-12-09",
+   "title": "Zelenskyy says U.S. troops in Europe vital to deter Russia after Trump threatens pullout",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/international/zelenskyy-says-us-troops-in-europe-vital-to-deter-russia-after-trump-threatens-pullout/article71793967.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzkwODQ2LmVjZQ",
+   "date": "2026-12-09",
+   "title": "Of infectious diseases, old and new",
+   "summary": "On the Nipah outbreak in Telangana, the new Covid-19 variant, sexual and reproductive health, and more",
+   "link": "https://www.thehindu.com/sci-tech/health/health-matters-newsletter-of-infectious-diseases-old-and-new/article71790846.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "TFRHZExUbnBJVlZCUj9vYz01",
+   "date": "2026-12-09",
+   "title": "Explained: The centuries-old inscriptions at Tirupati, and why temple halted their documentation",
+   "summary": "Explained: The centuries-old inscriptions at Tirupati, and why temple halted their documentation The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORXZ1WGpES2pIN2FvZTFEdV9mVkhCSWpLejNlTnhaWFZjS2t1T1EycmFQazA0U1FVbGZ6ajdHNnhEcldwQl93NFg3eHlmNHhJcGc4YnFtX0ZIZHFUOUtsSFhGMkxZOF8weEFwN0pIQllIc3FNUmV6UTVyQWRIaHNQYlQwMXR1cnBseW9aQU1Ic0p0TWhRRGpHZjdCM0FWMGYwNFZxOTR2a0dCMERSNlU1bXkxSU1OVlRkRG50RjRhc2lpT2pxVHlR0gHOAUFVX3lxTE1kS0RkbTlyaWZZMU9ESXptOXU5Ylp0MEs1QjJ0QjloLVJRcDViR3lfNDBrdDM0ZGszalFJN2VTMUtMejFRT2tfYVZEcTZ5LUstSm9wbFpsZ2x2RFRjWF9kb0RZd2hESXBOTGpqTU5HR0FTdEFCaUlZZE9JNGUzLUZKbHNubG5RajE3MDlKMTRIeGpRdVBtVWgtT2pzODc2Rmxfc0JGMFMxSDM5cHRrRTdzYVh6NFZJOEpsZk5EWWc4YzI3QVBLTGdLTnpIVVBR?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
    ],
    "score": 3,
    "important": false
@@ -52,6 +254,153 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTA0NjAuZWNl",
+   "date": "2026-12-09",
+   "title": "From temple trails to monsoon adventures, Goa reinvents its tourism pitch",
+   "summary": "A “Goa Tourism Roadshow” was organised in Gurugram over the weekend",
+   "link": "https://www.thehindu.com/news/national/goa/from-temple-trails-to-monsoon-adventures-goa-reinvents-its-tourism-pitch/article71790460.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzk0MjE5LmVjZQ",
+   "date": "2026-12-09",
+   "title": "Union Cabinet likely to discuss passage of Sagarmala 2.0 with outlay of about ₹9,000 crore",
+   "summary": "The Sagarmala Programme primarily focuses on modernising and building new ports and improving network connectivity",
+   "link": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzkzOTk2LmVjZQ",
+   "date": "2026-12-09",
+   "title": "Our roots are local, but vision is global: Seethakka on empowering women entrepreneurs in Telangana",
+   "summary": "At the Invest Telangana Global Summit 2026, 71 stalls had been set up for SHG women to sell products they had manufactured themselves",
+   "link": "https://www.thehindu.com/news/national/telangana/our-roots-are-local-but-vision-is-global-seethakka-on-empowering-women-entrepreneurs-in-telangana/article71793996.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc5MjE5My5lY2U",
+   "date": "2026-12-09",
+   "title": "All cost and no living in Telangana",
+   "summary": "Runaway inflation hits hard almost all sections of society – daily wage labourers cannot miss work; retired people see their savings depleting, and the salaried class with school-going children barely makes ends meet",
+   "link": "https://www.thehindu.com/news/national/telangana/all-cost-and-no-living-in-telangana/article71792193.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc5MjM2Ny5lY2U",
+   "date": "2026-12-09",
+   "title": "Controversial laws: Karnataka govt. weighs changes amid possible backlash from BJP",
+   "summary": "The government is likely to cite the prevailing drought conditions to amend the legislation to enable farmers to sell their oxen or bullocks that are older than 13 years",
+   "link": "https://www.thehindu.com/news/national/karnataka/controversial-laws-karnataka-govt-weighs-changes-amid-possible-backlash-from-bjp/article71792367.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzkzOTU5LmVjZQ",
+   "date": "2026-12-09",
+   "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+   "summary": "The gas facility attack injured four people, started a fire and caused a ‌temporary halt to operations, according to the Saudi state news agency, citing an Energy Ministry official",
+   "link": "https://www.thehindu.com/news/international/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower/article71793959.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzkzMjgxLmVjZQ",
+   "date": "2026-12-09",
+   "title": "Cuba calls on U.S. to prevent unauthorised incursions into its airspace",
+   "summary": "Cuba's Foreign Ministry warned in a statement that the country would not “tolerate” another such incident and that its armed forces “are ready” to defend Cuban airspace.",
+   "link": "https://www.thehindu.com/news/international/cuba-calls-on-us-to-prevent-unauthorised-incursions-into-its-airspace/article71793281.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ZkNk5WUm5jRnBIUXc_b2M9NQ",
+   "date": "2026-12-09",
+   "title": "‘Scam Alert’: How SEBI and Meta’s new tool helps protect investors from WhatsApp fraud",
+   "summary": "‘Scam Alert’: How SEBI and Meta’s new tool helps protect investors from WhatsApp fraud The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVDJUczZsdnRfSjhzR01UMzktSi1lb1RsTG9HMmQ5cktzY1pKZUw5d3E5VDcxU3FpVmZWRk1hUlR1TlNHYWE2VmJaaE9POEZkOVJNVVcyUk1CY3JpTVdhRENaQkl6STltUVZmVXRnYXpDYU5vUWhtSDBUUDg0Z2tvMWZBM1F5RGhYYzltVl9vZDZ5THJ2MF9URDhXSGJrQWhJSmkzaVI0UzVidU1PNGNjZXR0c0pSLS1JRmVyTW91ak01NDFBUnh1aHZvdmxLNGdPRmkwdjBYNVFOMmoyZlYxcGZlcVd6NVRncFpHQw?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -110,6 +459,26 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTc5MzAxNS5lY2U",
+   "date": "2026-12-08",
+   "title": "The untapped potential of India-Nepal economic ties",
+   "summary": "PM Balendra Shah’s Delhi visit placed economic delivery at the centre of bilateral ties; India has committed ₹15,000 crore to Nepal, with the task ahead being to improve cross-border power transmission, build climate-resilient infrastructure and capitalise on the demographic dividend",
+   "link": "https://www.thehindu.com/news/national/the-untapped-potential-of-india-nepal-economic-ties/article71793015.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 6,
    "important": true
@@ -673,6 +1042,23 @@
    "topics": [
     "Economy",
     "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTI5NTUuZWNl",
+   "date": "2026-12-08",
+   "title": "The problem of stagnant real wages",
+   "summary": "The stagnation of wages amid what is ostensibly a fast-growing economy is a cause for concern; with tax cuts and the resulting increase in profits failing to translate into higher wages, state intervention is needed through a combination of employment programmes, higher minimum wages and wealth taxes",
+   "link": "https://www.thehindu.com/business/Economy/the-problem-of-stagnant-real-wages/article71792955.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy"
    ],
    "gs": [
     "GS-3"
