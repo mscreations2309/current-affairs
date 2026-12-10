@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-09T20:53:35.590Z",
+ "updated": "2026-12-10T09:33:09.888Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE0MTk5NjAuZWNl",
+   "date": "2026-12-10",
+   "title": "Will consider Bihar’s concerns before Ganga treaty renewal, says Jaishankar",
+   "summary": "External Affairs Minister writes to Janata Dal (U) MP Sanjay Jha after he complained that the 1996 India-Bangladesh treaty had ‘negatively impacted’ Bihar; the treaty is set to lapse on December 31",
+   "link": "https://www.thehindu.com/news/national/will-consider-bihars-concerns-before-ganga-treaty-renewal-says-jaishankar/article71419960.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNTUyNTkwLmVjZQ",
+   "date": "2026-12-10",
+   "title": "Ganga Water Treaty is ‘flawed’, needs to be updated: Bangladesh river expert",
+   "summary": "“The Ganga Water Treaty is three decades old and flawed as it does not include a guarantee clause. It also does not have ecological flow and environmental flow considerations,” Manjur A. Chowdhury, chairman of Bangladesh River Conservation Commission told The Hindu",
+   "link": "https://www.thehindu.com/news/international/ganga-water-treaty-is-flawed-needs-to-be-updated-bangladesh-river-expert/article71552590.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Environment & Ecology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTc5NjUyMi5lY2U",
    "date": "2026-12-10",
@@ -53,6 +91,24 @@
    ],
    "gs": [
     "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzk1Njk0LmVjZQ",
+   "date": "2026-12-10",
+   "title": "Keralam’s private space ventures attempt to make up for lost time",
+   "summary": "Keralam is both the birthplace of the Indian space programme and home to major units of ISRO, despite this it has failed to tap opportunities and build a thriving space economy. Tiki Rajwi speaks to the stakeholders of the sector on the State’s chance to make it big in India’s space sector.",
+   "link": "https://www.thehindu.com/news/national/kerala/keralams-private-space-ventures-attempt-to-make-up-for-lost-time/article71795694.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Economy"
+   ],
+   "gs": [
     "GS-3"
    ],
    "score": 3,
@@ -209,6 +265,202 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzk4OTk5LmVjZQ",
+   "date": "2026-12-10",
+   "title": "Inter-state cyber fraud syndicate busted in Delhi, Bihar; 10 arrested",
+   "summary": "The accused allegedly contacted victims through phone calls and messages, offering dealership opportunities, solar panel and battery installation services",
+   "link": "https://www.thehindu.com/news/cities/Delhi/inter-state-cyber-fraud-syndicate-busted-in-delhi-bihar-10-arrested/article71798999.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTg5MTQuZWNl",
+   "date": "2026-12-10",
+   "title": "Assembly-LDF walks out after Speaker refuses to allow Adjournment Motion on Expatriates’ pension scheme",
+   "summary": "Speaker Radhakrishnan said that the Opposition had raised the NoRKs pension scheme issue during the Question Hour as well as through a Submission in the current session",
+   "link": "https://www.thehindu.com/news/national/kerala/assembly-ldf-walks-out-after-speaker-refuses-to-allow-adjournment-motion-on-expatriates-pension-scheme/article71798914.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc5NTMzMi5lY2U",
+   "date": "2026-12-10",
+   "title": "42 artefacts from Karnataka to be shifted to Delhi for display in Yuge Yugeen national museum",
+   "summary": "The museum will feature galleries on themes such as architecture and cityscapes, mathematics and astronomy, languages and scripts, faith and spirituality, and trade and ideas of ancient India",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnatakas-42-artefacts-to-be-shifted-for-display-at-yuge-yugeen-national-museum/article71795332.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzkxNTI0LmVjZQ",
+   "date": "2026-12-10",
+   "title": "What is Sidharthan anti-ragging Bill? | Explained",
+   "summary": "The legislation is named after J.S. Sidharthan, a student of the Kerala Veterinary and Animal Sciences University in Wayanad, who was found dead in the college hostel after being allegedly subjected to ragging on the campus",
+   "link": "https://www.thehindu.com/news/national/kerala/what-is-sidharthan-anti-ragging-bill-explained/article71791524.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTQ3MzUuZWNl",
+   "date": "2026-12-10",
+   "title": "What is the 30-year-old Ganga Water Treaty about?",
+   "summary": "The Ganga Water Treaty, which governs the dry-season sharing of Ganga waters between India and Bangladesh, was negotiated in 1996 during an Awami League government for a period of 30 years",
+   "link": "https://www.thehindu.com/news/national/what-is-the-ganga-water-treaty-and-where-do-india-and-bangladesh-stand/article71794735.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTUyNzIuZWNl",
+   "date": "2026-12-10",
+   "title": "Supreme Court to hear pleas challenging CAPF Act from January 11",
+   "summary": "The case, Sanjay Prakash and Others v. Union of India, questions the Act’s allocation of 50% IPS posts for IG and 67% for ADG, and maintains that top CAPF posts are reserved for IPS officers amid ongoing cadre reviews and scrutiny of government compliance",
+   "link": "https://www.thehindu.com/news/national/supreme-court-to-hear-pleas-challenging-capf-act-from-january-11/article71795272.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTU2NDExMi5lY2U",
+   "date": "2026-12-10",
+   "title": "Navanethem ‘Navi’ Pillay: 5 facts about 2026 Nobel Peace Prize winner",
+   "summary": "Justice Pillay has been a judge on several international courts, including the International Criminal Court and ​the International Criminal Tribunal for Rwanda.",
+   "link": "https://www.thehindu.com/news/international/navanethem-navi-pillay-facts-about-2026-nobel-peace-prize-winner/article71564112.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzk4NTM4LmVjZQ",
+   "date": "2026-12-10",
+   "title": "Malaria changed us more profoundly than we thought: impact of malaria on early human populations",
+   "summary": "The scientist says that the most deadly form of malaria affecting people today, P. falciparum, may have influenced population structure, movement and interaction, not just health",
+   "link": "https://www.thehindu.com/sci-tech/science/malaria-changed-us-more-profoundly-than-we-thought-impact-of-malaria-on-early-human-populations/article71798538.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzk4NDMxLmVjZQ",
+   "date": "2026-12-10",
+   "title": "Resistance mounts to SpaceX Starmind megaconstellation of 1M satellites",
+   "summary": "The International Astronomical Union has warned that Starmind could undermine billions of dollars’ worth of public investments in astronomical facilities worldwide",
+   "link": "https://www.thehindu.com/sci-tech/science/resistance-mounts-to-spacex-starmind-megaconstellation-of-1m-satellites/article71798431.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTA2OTQuZWNl",
+   "date": "2026-12-10",
+   "title": "What India can learn from Nepal about snow leopard conservation",
+   "summary": "The Hindu’s weekly Science for All newsletter explains all things Science, without the jargon.",
+   "link": "https://www.thehindu.com/sci-tech/science/science-newsletter-what-india-can-learn-from-nepal-about-snow-leopard-conservation/article71790694.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "International Relations",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5NjgwNzQ5Nzg5My5odG1s",
+   "date": "2026-12-10",
+   "title": "Two years of RBI governor Sanjay Malhotra: a nimble playbook meets steep future tests",
+   "summary": "From rate cut reversals to a $231 billion forward overhang, regulatory overhauls, and a firm listing stand on Tata Sons—how Sanjay Malhotra’s first two years unfolded and what tests await in his third.",
+   "link": "https://www.livemint.com/economy/rbi-governor-sanjay-malhotra-performance-gdp-growth-inflation-rupee-indian-economy-11796807497893.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -606,6 +858,23 @@
    "important": false
   },
   {
+   "id": "ydGljbGU3MTc5NTI2Mi5lY2U",
+   "date": "2026-12-09",
+   "title": "Seeing COP31 through a metaphor",
+   "summary": "A bathtub metaphor proposed in 2001 by two MIT researchers is quite instructive to show why delayed action is as good as no action when it comes to climate change; unless the speed of inflow (emissions) is balanced to outflow (natural sinks), it will not be possible to stop the tub from overflowing",
+   "link": "https://www.thehindu.com/news/international/seeing-cop31-through-a-metaphor/article71795262.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "cnRpY2xlNzE3OTMwNTIuZWNl",
    "date": "2026-12-09",
    "title": "NIA court issues proclamation against Hafiz Saeed, Lakhvi and five others in Headley case",
@@ -993,6 +1262,23 @@
    "section": "Economy",
    "topics": [
     "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzk2NTMzLmVjZQ",
+   "date": "2026-12-09",
+   "title": "Ground-level ozone pollution reaches toxic levels across India",
+   "summary": "Most of the country experienced ozone levels that have been categorised as poor, very poor and extremely poor",
+   "link": "https://www.thehindu.com/data/ground-level-ozone-pollution-reaches-toxic-levels-across-india/article71796533.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Environment & Ecology"
    ],
    "gs": [
     "GS-3"
