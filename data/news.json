@@ -1,6 +1,361 @@
 {
- "updated": "2026-12-10T09:33:09.888Z",
+ "updated": "2026-12-11T03:24:16.904Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE4MDI2MDAuZWNl",
+   "date": "2026-12-11",
+   "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks escalate",
+   "summary": "The Houthis have rattled the Kingdom with missile and drone attacks targeting Saudi infrastructure, including Riyadh's King Khalid International Airport and energy facilities",
+   "link": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODAyNTQwLmVjZQ",
+   "date": "2026-12-11",
+   "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
+   "summary": "Nvidia would introduce a new regime of physical inspections and monitoring of equipment locations while requiring cloud providers to identify end users and obtain necessary U.S. export licenses, said Jensen Huang",
+   "link": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTg1NzcuZWNl",
+   "date": "2026-12-11",
+   "title": "Riding on uncertainty: Karnataka’s bike taxi riders and commuters await policy clarity",
+   "summary": "As Karnataka prepares new regulations for bike taxis, commuters and gig workers see an affordable mobility option and a source of income, while traditional transport operators raise concerns over livelihoods, safety and fair competition, reports Darshan Devaiah B.P.",
+   "link": "https://www.thehindu.com/news/national/karnataka/riding-on-uncertainty-karnatakas-bike-taxi-riders-and-commuters-await-policy-clarity/article71798577.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMDA4OS5lY2U",
+   "date": "2026-12-11",
+   "title": "A bold new orbit for Telangana’s growth ambition",
+   "summary": "The State attracted investment commitments worth ₹9.70 lakh crore through 304 agreements at Invest Telangana Global Summit, its flagship international conclave, showcasing opportunities beyond Hyderabad’s established IT and pharmaceutical sectors. From data centres and clean energy to electric mobility, defence and startups, it pitched a broader industrial future, but the real test will be transla",
+   "link": "https://www.thehindu.com/news/national/telangana/a-bold-new-orbit-for-telanganas-growth-ambition/article71800089.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTk2MTYuZWNl",
+   "date": "2026-12-11",
+   "title": "Keralam government to consider proposal for Velliyamkallu tourism circuit: Tourism Minister",
+   "summary": "Velliyamkallu, a rocky island located 10.79 km from the Vadakara Sand Banks Beach, has considerable historical and cultural significance",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-government-to-consider-proposal-for-velliyamkallu-tourism-circuit-tourism-minister/article71799616.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMjYwOC5lY2U",
+   "date": "2026-12-11",
+   "title": "India, U.K. ease Scotch whisky standoff with release of 50,000 litres, but tariff dispute persists",
+   "summary": "Britain wants the shipments to benefit from the more favourable rate, while India insists they must be assessed under the customs category corresponding to their form at import",
+   "link": "https://www.thehindu.com/news/national/india-uk-ease-scotch-whisky-standoff-with-release-of-50000-litres-but-tariff-dispute-persists/article71802608.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDEzMjEuZWNl",
+   "date": "2026-12-11",
+   "title": "Maharashtra Assembly passes Bill against organised exam paper leaks",
+   "summary": "Maharashtra Competitive Examination (Prevention of Unfair Means) Amendment Bill, 2026 proposes a minimum ₹10 crore fine and up to 10 years’ imprisonment, among other measures against those involved in organised question paper leaks in competitive examinations",
+   "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-passes-bill-against-organised-exam-paper-leaks/article71801321.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDA0MzcuZWNl",
+   "date": "2026-12-11",
+   "title": "In Assam, alleged mafia payments, hiked land revenue rates hurt families already facing high inflation",
+   "summary": "Raijor Dal MLA Akhil Gogoi revives accusations that BJP-led Assam government is running an ‘illegal syndicate raj’; land revenue rates have recently shot up by up to 233%; families slash food expenses to save for education",
+   "link": "https://www.thehindu.com/news/national/assam/in-assam-alleged-mafia-payments-hiked-land-revenue-rates-hurt-families-already-facing-high-inflation/article71800437.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODAwMzE5LmVjZQ",
+   "date": "2026-12-11",
+   "title": "Karnataka legislature Winter Session: New pahani to include farmers’ photographs, complete land details",
+   "summary": "The State government has developed software to incorporate farmers’ photographs and comprehensive land details, including survey maps, ‘Akarband’ and encumbrance certificates into Records of Rights, Tenancy and Crops (RTC), popularly known as pahani, Deputy Chief Minister G. Parameshwara informed the Legislative Council on Thursday.",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-winter-session-new-pahani-to-include-farmers-photographs-complete-land-details/article71800319.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzk5NjkyLmVjZQ",
+   "date": "2026-12-11",
+   "title": "Karnataka Minister says revenue from Muzrai temples only spent on Hindu temples and priests",
+   "summary": "Revenue collected from Muzrai temples is spent only on the development of financially weaker temples and the welfare of priests, Muzrai Minister K.S. Basavanthappa reiterated in the Legislative Council",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-minister-says-revenue-from-muzrai-temples-only-spent-on-hindu-temples-and-priests/article71799692.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODAwOTA4LmVjZQ",
+   "date": "2026-12-11",
+   "title": "After passage of Bills in Karnataka Assembly, BJP and JD(S) begin night-long dharna in protest",
+   "summary": "The BJP said it would approach Governor Sudha Yadav and appeal to her not to give assent to the legislations that were passed by the Legislative Assembly on Thursday",
+   "link": "https://www.thehindu.com/news/national/karnataka/after-passage-of-bills-in-karnataka-assembly-bjp-and-jds-begin-night-long-dharna-in-protest/article71800908.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDAwOTUuZWNl",
+   "date": "2026-12-11",
+   "title": "Welfare Party seeks clarity on Palakkad-Kozhikode greenfield highway project",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/kerala/welfare-party-seeks-clarity-on-greenfield-highway-project/article71800095.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDE1MTEuZWNl",
+   "date": "2026-12-11",
+   "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
+   "summary": "Gadi Eisenkot took oath to become Israel’s new Prime Minister; 58 lawmakers voted in favour and 50 against Mr. Eisenkot's government, with 12 lawmakers abstaining or absent",
+   "link": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODAxMDQ4LmVjZQ",
+   "date": "2026-12-11",
+   "title": "Industry must capitalise on the FTA momentum",
+   "summary": "India’s trade agreements open markets; its industry must now deliver export success",
+   "link": "https://www.thehindu.com/opinion/op-ed/industry-must-capitalise-on-the-fta-momentum/article71801048.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "xCQ2VIWTFlRGN4Wnc_b2M9NQ",
+   "date": "2026-12-11",
+   "title": "Gadi Eisenkot: How Israel’s new PM built a consensus to unseat Netanyahu",
+   "summary": "Gadi Eisenkot: How Israel’s new PM built a consensus to unseat Netanyahu The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVpZQ2NnSXplNUtsQ053N211THRUMnF3Z1FCM1lKSDE2UDB1YTBGN0lxM0ZsM1ZvcUlES0NjcWFuMlFJWlVCVHIyMUZfakhVa3NQeXFfQzdqQVQ2SDZYN3M4QjdVZ1JvS2RzVWk1dk0xQ21lZDF4NkNfUkFxdkNlOXotZ2VqYW02RVVlSkpZcjdrR2ZrZ1A0WFFyN2ZxV0s5aTZETUFSbDhnalRERVN6T3kzYzjSAbsBQVVfeXFMTzF0NjJnbW9hYXFLNTFqM2FFVTYtcmU1SEVOd0JWMjVmZmlFT09BS2hucVA5UFJqeHgySkxMWng1cUVmMzZUSjFEMWZYa0Y3Rld1SGVVaEd6dEZ5THZPeHZyd0NIOTQxUFBnLXZjdmJHS2tYTXpUZWFoV1hnLUVORW1KU1dxb2tVT3lwd0F6NGtqVFo5YmlGbWlpcFZzdGhjSXZwZXRqR3RZOW5oWWgzbWhTNlBCeHY1eDcxZw?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ZlWEJ3WVdWWWNqTkI_b2M9NQ",
+   "date": "2026-12-11",
+   "title": "Keralam opens door to private universities: What the new Bill proposes",
+   "summary": "Keralam opens door to private universities: What the new Bill proposes The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSDVRVjVINGhZbUVJUUF0NXROTm5nQTlReUN6QXVRVFQ1ZnNkeTVyRFYzSjI0Qm9UX29HX0ZlcE1oX2lTTlBad0xRenhZR0JsUkRCWXdKUjc3b0Z0cDRMU3dERmd6SHk2N1UxZmJabVRjeG93dGItUVd0Z0RpUWlUNEhwYURta0JHZzVNZ0pkUXVYalZzVGpYQnE0ZkRndjlod1p1bjIySllTaE9zYldVS01EVnhOS1ZIUWZn0gHCAUFVX3lxTE5XdV9QVVgxQ0FRLVA1cEJPMTg5VmxlbnQwaFltLWhxRmViWnJBWlg4c1R4WVoyYm5jNkVCX1IxeXJhRm1JS2xhRkpxWEg1ejA2QmYtQkw1MVFReHlFNUU3U2FkdkNyMG9nRnpSbUxBanFfSnQ2T2MtNWtjaDg1YVpPR0I2NzRqbno2OVZnelk2cl96d1BScHU4cmVwdVBZN0RRLXBaTG4yaFdDUkhOWXBLU25RR0w3dnF6eXBwYWVYcjNB?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5Njg4OTk2NjA5Mi5odG1s",
+   "date": "2026-12-11",
+   "title": "Data recap: US Fed hike, agriculture census, SpiceJet’s woes",
+   "summary": "In this weekly Plain Facts compilation, we present to you data-based insights, with easy-to-read charts, to help you delve deeper into the stories reported by Mint in the week gone by.",
+   "link": "https://www.livemint.com/economy/us-fed-rate-hike-fomc-2027-tata-motors-pv-sales-spicejet-crisis-ipl-brand-value-11796889966092.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMTI2NC5lY2U",
+   "date": "2026-12-10",
+   "title": "Trump says will extend China trade truce",
+   "summary": "Ahead of the G20 gathering, tension remains high between the world's two biggest economies with Beijing warning it could take \"necessary measures\" after Washington unveiled new tariffs that also impact China",
+   "link": "https://www.thehindu.com/news/international/trump-says-will-extend-china-trade-truce/article71801264.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4MDA5NzQuZWNl",
+   "date": "2026-12-10",
+   "title": "Iranian province closes schools, universities to save energy",
+   "summary": "The conflict and Washington's economic pressure campaign against Iran have exacerbated the pressures already felt from decades of economic sanctions",
+   "link": "https://www.thehindu.com/news/international/iranian-province-closes-schools-universities-to-save-energy/article71800974.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
   {
    "id": "cnRpY2xlNzE0MTk5NjAuZWNl",
    "date": "2026-12-10",
@@ -35,6 +390,26 @@
     "GS-2",
     "GS-3",
     "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDExMzAuZWNl",
+   "date": "2026-12-10",
+   "title": "India, U.S. launch energy security pact to deepen trade, investment",
+   "summary": "The partnership envisages greater energy trade and investment, deeper technical and institutional cooperation, technology innovation and diversification of supply chains to strengthen energy security in both countries.",
+   "link": "https://www.thehindu.com/business/india-us-launch-energy-security-pact-to-deepen-trade-investment/article71801130.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Science & Technology",
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 4,
    "important": false
@@ -110,6 +485,99 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMDk2Ni5lY2U",
+   "date": "2026-12-10",
+   "title": "Women in Cloud, Veeam Software launch initiative to train one lakh women in AI, cybersecurity",
+   "summary": "The WICxSaksham initiative is a three-year public-private partnership to prepare women and graduating students for careers in AI and cybersecurity",
+   "link": "https://www.thehindu.com/news/cities/bangalore/women-in-cloud-veeam-software-launch-initiative-to-train-one-lakh-women-in-ai-cybersecurity/article71800966.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMTIyMy5lY2U",
+   "date": "2026-12-10",
+   "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in his year-end news conference",
+   "summary": "Putin sought to portray Russia's position as strong; he declared it was “inevitable” that his troops would take the parts of the eastern region of Donetsk still under Kyiv's control",
+   "link": "https://www.thehindu.com/news/international/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-his-year-end-news-conference/article71801223.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc5ODk2Ny5lY2U",
+   "date": "2026-12-10",
+   "title": "Why is a U.S. government shutdown looming on December 12?",
+   "summary": "Democrats and Republicans remain divided over spending linked to President Donald Trump’s war with Iran raising the possibility of an eminent U.S. government shutdown",
+   "link": "https://www.thehindu.com/news/international/us-government-shutdown-december-12-2026-reason-behind-it-past-impasses/article71798967.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3OTkwODUuZWNl",
+   "date": "2026-12-10",
+   "title": "Benefit of statins lasts decades for people at risk of heart disease, study finds",
+   "summary": "The researchers said their latest results also provide reassuring news about the overall safety of statin treatment, with no evidence of long-term serious health risks associated with the medications",
+   "link": "https://www.thehindu.com/sci-tech/health/benefit-of-statins-lasts-decades-for-people-at-risk-of-heart-disease-study-finds/article71799085.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "E3OTY5MDQwNzMyNjEuaHRtbA",
+   "date": "2026-12-10",
+   "title": "8th Pay Commission may push Centre’s fiscal burden up by upto 0.6% of GDP: Icra",
+   "summary": "The estimated additional burden could range between ₹1.9 trillion and ₹2.8 trillion, depending on the extent of salary and pension revisions",
+   "link": "https://www.livemint.com/economy/8th-pay-commission-may-push-centre-s-fiscal-burden-up-by-upto-0-6-of-gdp-icra-11796904073261.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -460,6 +928,112 @@
    ],
    "gs": [
     "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMDc3NC5lY2U",
+   "date": "2026-12-10",
+   "title": "NCC cadets hold blood donation camp with RCC",
+   "summary": "A total of 42 cadets of the NCC Army Wing of 2(K) Battalion, University College, donated blood during the camp",
+   "link": "https://www.thehindu.com/news/national/kerala/ncc-cadets-hold-blood-donation-camp-with-rcc/article71800774.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDAwNTEuZWNl",
+   "date": "2026-12-10",
+   "title": "NHRC issues notice over ‘derogatory portrayal of Hindu deities’ in furniture advertisement",
+   "summary": "The Commission issued notices to the Keralam government and Secretary of the Ministry of Electronics and Information Technology over a complaint against a promotional video for a Thiruvananthapuram-based furniture store",
+   "link": "https://www.thehindu.com/news/national/nhrc-issues-notice-over-derogatory-portrayal-of-hindu-deities-in-furniture-advertisement/article71800051.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzk5MTAwLmVjZQ",
+   "date": "2026-12-10",
+   "title": "South Korea parliament impeaches Chief Justice over martial law cases",
+   "summary": "It is the first time in ⁠South Korea’s modern history that a chief justice has been impeached",
+   "link": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "Z3hNRWszVjJwcE1UUT9vYz01",
+   "date": "2026-12-10",
+   "title": "Vande Bharat food: The big business of railway catering, and the push for better meals",
+   "summary": "Vande Bharat food: The big business of railway catering, and the push for better meals The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYld6SjEyOW1hV0pyYzh0X3NYUXU2RjJScXMyOVJBNDZudEdjMmZvVXdxbUprTXNUOWE0RFoza2MtQ3loa19VUGhhMF9OV3dZSFFzTEVHbHAxNlQ2TnZxVXJ0ODFUeDk5by1SREFxUXNnXy13VVE5VXhrbmEtSzYtYVpfd3BLRmhUclFDOFY2S18wQUhORzdEWkwxRjZ0bmdCb3dfMtIBqwFBVV95cUxPZlY4ekpJUmNhbzViSU5rSEhzaVdld0M1UmU1NUFiLTZXM0kxZHRUeEpKelBHUnN6SWs5dnAzVzA2VGJJOGduZmFmbDhXWVRjYVgzLWROdm5acmZnRzY1X091TXJzSTdaZXVQV3BYSzVLUmxVSmlJdWtOTnVOU040RHZpVGo5emNORUpsSFlTdDJ5bW5wM3Z6TjZHT2d3MGcwb0gxMEk3V2ppMTQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTlzVDFCUVYyWkhTUT9vYz01",
+   "date": "2026-12-10",
+   "title": "Target RSS? Inside Karnataka’s Bills mandating nod for gatherings, registration for groups",
+   "summary": "Target RSS? Inside Karnataka’s Bills mandating nod for gatherings, registration for groups The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTZMVVpJV085UkhhbUVTZzFOcTViM0ZFdjU4N3Frc0VNV1NDRHpaUUNzQUdTLVkzVUFydXVGOVYyeG9IbkpGSG5FX0UwOHB3YU4xZDUza01sY21SanZzN18xZGx0aURmVWIzaXBIRVRUSGRFd1R5UmhJMWVGM0lIemYwSnlfWGZJQU9aWGRVOEVMT1JxeGZ6Zm53T1ZETy1TakxyNkZfZWtUck1DR3VSZnhELWZLcUhfSjVOOXpzV0nSAccBQVVfeXFMTWlzUUJxdW00SlBiVk9xVVYzTFhZQk1NR2VPaEg2UWtVNm5vMjhubWRkSGoxSnBGMEtwcjM5bUdXY3Z6V2ZhV2lkdnVXenlUd0d4dGdKeERHaFoyRHFJSFY3NUZUUlZOa0NjT0pTeXBCTG1BUEVmTGhKbF9KdmdGcWI1REY1T2p0R3o5YjFGc0o0Zjl3Z0hzYzNPM21qUFBJa2s5U2VCN2JGVXE2aDVOWjlCVWZvOWZXYkliZV9IY19sT1BQV2ZHSQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "bDZjMGN6YkVOdlpYYz9vYz01",
+   "date": "2026-12-10",
+   "title": "More US Fed rate hikes loom: Why this could put pressure on Indian markets, rupee",
+   "summary": "More US Fed rate hikes loom: Why this could put pressure on Indian markets, rupee The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeW1WUmZpU2JMR1Y4c0FCNEU4Q0JfdXhjVmhxUzh0d0JpSXk4OGxzdEM0YlVkWEdxbVB6ejBDLWk5MVlhcENOSGE0Y0NmdjJUTWg0clZxMW1tblVRSW1xVHlScVZCTlh1a09TS0MwdzZ3NVhBNkg5U3BfbkFqT1c2VkhfU3kwcFBBem9SRGRNN2w4UDlqeGhkMFpvSHRNeW5JSk9HaGc3ZUFPbkZyekUxOG1CWDliM1pTVEhfbHhJc9IBxgFBVV95cUxPMWlkSW9wcTlvNFJ0QTBpYnZ0X0RwX0xmZm5JT05ITkQxQXN6YzlKcHl0bUJoWmJmNXEyOWktZlp0YVlVVDZNbGczaDZoeVZmSVNkWWlvemdIakIzQWgybjVvYjRjcGVsUTZGcDJDVW1VZzNBYnRsWlV3YVdFTmN1enRPcDlnWXM1MTlPM19jNWNnaGU2TVpfUERXX0xja1VacU54cy16OU9kV3hLdjZ5ZU5naVlDX1JaOWxMdml6c0czbENvZXc?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
     "GS-3"
    ],
    "score": 2,
