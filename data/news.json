@@ -1,6 +1,137 @@
 {
- "updated": "2026-12-11T03:24:16.904Z",
+ "updated": "2026-12-11T20:49:40.744Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxODA0NjM3LmVjZQ",
+   "date": "2026-12-12",
+   "title": "Bitter blowback: On Pakistan and the Balochistan terror attack",
+   "summary": "Pakistan should address public resentment in Balochistan",
+   "link": "https://www.thehindu.com/opinion/editorial/bitter-blowback-on-pakistan-and-the-balochistan-terror-attack/article71804637.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwNDY1Ny5lY2U",
+   "date": "2026-12-12",
+   "title": "Past history of Vandalur’s elusive tiger necessary to decide whether it should be killed, says expert",
+   "summary": "Wildlife scientist Y.V. Jhala asserts that if GFD-22 ’s previous human kills were accidental encounters, it will run away and go back into the jungle if left alone, but if they were deliberate, leaving it in the landscape risked further fatalities and a backlash against tigers",
+   "link": "https://www.thehindu.com/news/national/past-history-of-vandalurs-elusive-tiger-necessary-to-decide-whether-it-should-be-killed-says-expert/article71804657.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMjY0NC5lY2U",
+   "date": "2026-12-12",
+   "title": "Escaped Vandalur tiger darted; search temporarily halted as kumki elephants brought back to zoo",
+   "summary": "The kumki elephants deployed for the search have been brought back to the zoo premises to rest and feed",
+   "link": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-darted-kumki-elephants-deployed-to-track-it/article71802644.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMzIzMi5lY2U",
+   "date": "2026-12-12",
+   "title": "Karnataka Legislature passes Cow Protection Bill to replace the BJP govt’s Anti-Cow Slaughter law amid protests by BJP",
+   "summary": "The new legislation continues to prohibition sale of cow of all ages and calf of the cow, but allows farmers to sell bull, bullock and buffalo that are older than 13 years",
+   "link": "https://www.thehindu.com/news/national/karnataka/assembly-passes-karnataka-protection-of-cow-and-preservation-of-cattle-bill-2026-replaces-law-that-had-draconian-provision/article71803232.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMjk2MC5lY2U",
+   "date": "2026-12-12",
+   "title": "Kerala High Court seeks State’s response to plea against closure of co-operative bank corruption case",
+   "summary": "Petitioner alleges that the Muvattupuzha Special Court ignored 10 points identified for further investigation into the alleged ₹3.5-crore irregularity",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-high-court-seeks-states-response-to-plea-against-closure-of-co-operative-bank-corruption-case/article71802960.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODAzMzE5LmVjZQ",
+   "date": "2026-12-11",
+   "title": "U.S. defence policy bill would block Trump's 'Department of War' rebranding, push for Iran war details",
+   "summary": "The House and Senate are yet to agree on a unified version of the National Defence Authorisation Act, a sweeping piece of annual legislation that sets military spending parametres and policies across the U.S. government’s largest agency",
+   "link": "https://www.thehindu.com/news/international/us-defence-policy-bill-would-block-trumps-department-of-war-rebranding-push-for-iran-war-details/article71803319.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 8,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTgwNTQ1Ni5lY2U",
+   "date": "2026-12-11",
+   "title": "Afghanistan’s aspirations of self-reliance can’t be achieved without its women: India in UNSC",
+   "summary": "Indian envoy stresses greater opportunities and participation in public life by Afghan women will contribute to the development of Afghan society. India also takes a veiled dig at Pakistan over the persistence of terror infrastructure beyond Afghanistan’s borders",
+   "link": "https://www.thehindu.com/news/national/afghanistans-aspirations-of-self-reliance-cant-be-achieved-without-its-women-india-in-unsc/article71805456.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 7,
+   "important": true
+  },
   {
    "id": "cnRpY2xlNzE4MDI2MDAuZWNl",
    "date": "2026-12-11",
@@ -13,6 +144,122 @@
     "International Relations",
     "Internal Security & Defence",
     "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTgwNTIzMS5lY2U",
+   "date": "2026-12-11",
+   "title": "Vandalur tiger: Expression ‘hunt’ doesn’t necessarily mean shooting down, Madras High Court told",
+   "summary": "The Principal Chief Conservator of Forests-cum-Chief Wildlife Warden says he had used the expression ‘hunt’ in his December 8, 2026 proceedings in the statutory sense, which includes live capture of the animal",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/vandalur-tiger-expression-hunt-doesnt-necessarily-mean-shooting-down-madras-high-court-told/article71805231.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4MDUxNzAuZWNl",
+   "date": "2026-12-11",
+   "title": "Delhi, Sikkim, Tripura, Haryana and Rajasthan Assemblies ratify Constitution Amendment Bill",
+   "summary": "Delhi Chief Minister Rekha Gupta calls Congress and the Samajwadi Party as ‘traitors’ for standing in the way of 33% reservation for women",
+   "link": "https://www.thehindu.com/news/national/delhi-sikkim-tripura-haryana-and-rajasthan-assemblies-ratify-constitution-amendment-bill/article71805170.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4MDUxNTkuZWNl",
+   "date": "2026-12-11",
+   "title": "Karnataka will not accept delimitation Bill, says Shivakumar; BJP protests",
+   "summary": "Chief Minister D.K. Shivakumar on Friday said Karnataka would not accept the delimitation Bill passed by Parliament, asserting that it was against the interests of southern States. He, however, clarified that the Congress was not opposed to women’s reservation.",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-will-not-accept-delimitation-bill-says-shivakumar-bjp-protests/article71805159.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTgwNDI5OS5lY2U",
+   "date": "2026-12-11",
+   "title": "Border crossings with Afghanistan will remain closed until security improves: Pakistan",
+   "summary": "Addressing the Senate, Parliamentary Affairs Minister Tariq Fazal Chaudhry also acknowledged that the closure of the border had badly affected bilateral trade, a media report said",
+   "link": "https://www.thehindu.com/news/international/border-crossings-with-afghanistan-will-remain-closed-until-security-improves-pakistan/article71804299.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4MDI3OTYuZWNl",
+   "date": "2026-12-11",
+   "title": "At UNSC, India condemns Pakistan \"weaponising\" Afghanistan's access to world in breach of international standards",
+   "summary": "Delivering a pointed critique of the authorities in Kabul, India’s Permanent Representative P. Harish said, ‘Afghanistan’s aspirations for economic self-reliance cannot be fully realised without harnessing the talent, skills and entrepreneurial potential of Afghan women’",
+   "link": "https://www.thehindu.com/news/national/at-unsc-india-condemns-pakistan-weaponising-afghanistans-access-to-world-in-breach-of-international-standards/article71802796.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4MDM4NzEuZWNl",
+   "date": "2026-12-11",
+   "title": "Afghan polio vaccine drive at risk as new ban hits women",
+   "summary": "Polio mostly affects children under five, who can be paralysed or die from the disease, and it remains endemic only in Afghanistan and neighbouring Pakistan",
+   "link": "https://www.thehindu.com/sci-tech/health/afghan-polio-vaccine-drive-at-risk-as-new-ban-hits-women/article71803871.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues",
+    "Science & Technology"
    ],
    "gs": [
     "GS-2",
@@ -37,6 +284,27 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODAyOTExLmVjZQ",
+   "date": "2026-12-11",
+   "title": "Maldives hit by cyclone for first time in 150 years",
+   "summary": "Cyclone Kaani entered the archipelago after midnight, as President Mohamed Muizzu declared a national state of disaster and about 5,000 residents were evacuated",
+   "link": "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Geography & Disasters",
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-2",
+    "Prelims"
    ],
    "score": 4,
    "important": false
@@ -96,6 +364,116 @@
    "gs": [
     "GS-3",
     "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODAzMDI0LmVjZQ",
+   "date": "2026-12-11",
+   "title": "Pakistan, U.S. discuss trade, security, regional issues in bilateral talks held after nearly a decade",
+   "summary": "The U.S. appreciated Pakistan's mediatory role in West Asia",
+   "link": "https://www.thehindu.com/news/international/pakistan-us-discuss-trade-security-regional-issues-in-bilateral-talks-held-after-nearly-a-decade/article71803024.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODAyOTAxLmVjZQ",
+   "date": "2026-12-11",
+   "title": "U.S. unveils new minimum wage rule for foreign workers; to come into effect in February",
+   "summary": "Alongside H-1B visas, the increased minimum wages will apply to H-1B1 and E-3 speciality occupation visas, as well as the labour certification process used to sponsor foreign workers for EB-2 and EB-3 employment-based green cards",
+   "link": "https://www.thehindu.com/news/international/us-unveils-new-minimum-wage-rule-for-foreign-workers-to-come-into-effect-in-february/article71802901.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDM4OTkuZWNl",
+   "date": "2026-12-11",
+   "title": "WWF spotlights 19 lesser-known Himalayan species in three countries",
+   "summary": "The global wildlife conservation organisation will reveal the name of a species per day from International Mountain Day; the first species unveiled is Pallas’ cat",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/wwf-spotlights-19-lesser-known-himalayan-species-in-three-countries/article71803899.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMTI0NC5lY2U",
+   "date": "2026-12-11",
+   "title": "Is India ready for a super El Niño?",
+   "summary": "India has already had a weak monsoon, with rainfall about 13% below normal, and researchers at the University of Chicago estimate that India could see about 55,000 additional heat deaths between October and March",
+   "link": "https://www.thehindu.com/opinion/op-ed/the-hindus-parley-podcast-is-india-ready-for-a-super-el-nino/article71801244.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Geography & Disasters",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "xV2w5U05HdDJaRUZ2P29jPTU",
+   "date": "2026-12-11",
+   "title": "Why Cyclone Kaani crossing Maldives is a ‘rarest-of-the rare’ phenomenon",
+   "summary": "Why Cyclone Kaani crossing Maldives is a ‘rarest-of-the rare’ phenomenon The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYlkxVUdES1AxSTVOdTZjS3pBYjMxTEtYRVJQbUs1eXNSM1ZkTmlDQ0tjVzBJdWRkLWpRLTNJeDVsYThCTThXN0p2UDREWFhzNTM0UW9PcWZvd2ZrNHVDeG5ORTJQOXR0MXJDMVpMdnAwQkppUWdDZWg0RmpKcGxLS192SVU4WkNTdzAtUm5vVVlCUzU1b3dTNmRZWEFuNmVuNmlZQzlhSFNtc0g5ZlJOZExIaVNEWXVh0gG_AUFVX3lxTE1TQk9CMHFUOTZpYUNNbER3LWJiSGdmb05oSGNUUk1IelF3U3ZWLS1TQ3JJalRRLWlDSkkzUnQtWFBvMFB0Mkh5WUNxbG1KMkhNZGtsQlRKNnFKMXVjMGN2QmNPWDFuTzBuNGEwVWdwUWFNZ1lzUUhidVprcXQ1cTcxZlQ0M1Z4bGVScDN6ZHlXaFNuVWNZekRoWFA1bFE0UEp6RE03VEV2aDViXzlIaEdvaUhubVB1Wl9SNGt2ZEFv?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "xNzk2OTY0ODI3NzEzLmh0bWw",
+   "date": "2026-12-11",
+   "title": "India to outpace China as ADB lifts FY27 growth forecast to 7.1%: What’s driving growth?",
+   "summary": "ADB raised India’s FY27 growth forecast to 7.1%, citing resilient consumption, investment and stronger exports, while keeping its FY28 projection unchanged. It cut China’s forecasts to 4.5% for 2026 and 4.4% for 2027.",
+   "link": "https://www.livemint.com/economy/india-to-outpace-china-as-adb-projects-7-1-growth-in-fy27-what-is-driving-the-gap-11796964827713.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -313,6 +691,280 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMzk4Ny5lY2U",
+   "date": "2026-12-11",
+   "title": "Unchecked infrastructure expansion, tourism threaten mountain ecosystems, say experts",
+   "summary": "Unchecked infrastructure expansion, overexploitation of natural resources and commercial tourism are putting India’s fragile mountain ecosystems and the communities dependent on them at growing risk, warn experts",
+   "link": "https://www.thehindu.com/news/national/kerala/call-for-ecologically-sensitive-development-to-protect-mountain-ecosystems/article71803987.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDQ4NzcuZWNl",
+   "date": "2026-12-11",
+   "title": "India, Kenya review defence cooperation, explore industrial partnerships",
+   "summary": "The discussions were held during the 5th meeting of the India–Kenya Joint Defence Cooperation Committee (JDCC) in New Delhi on December 10-11, said Ministry of Defence",
+   "link": "https://www.thehindu.com/news/national/india-kenya-review-defence-cooperation-explore-industrial-partnerships/article71804877.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDUwMTMuZWNl",
+   "date": "2026-12-11",
+   "title": "Ajay K. Sood to deliver Prof. M.S. Valiathan Memorial Lecture",
+   "summary": "The commemorative oration is being organised by the Kerala State Council for Science, Technology and Environment in association with SCTIMST.",
+   "link": "https://www.thehindu.com/news/national/kerala/ajay-k-sood-to-deliver-prof-ms-valiathan-memorial-lecture/article71805013.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODA0OTI5LmVjZQ",
+   "date": "2026-12-11",
+   "title": "T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
+   "summary": "Sri Lord Venkateshwara Religious and Charitable Trust will start the work soon under the supervision of two retired senior ASI officials",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-signs-mou-for-conservation-works-at-meenakshi-amman-temple/article71804929.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMzM0MC5lY2U",
+   "date": "2026-12-11",
+   "title": "BJP alleges Karnataka Congress of trying to ‘remove obstacle for cow slaughter’ by punishing vigilantism",
+   "summary": "The BJP members maintained that the Bill will only encourage cow slaughter and their illegal transportation; Chief Minister insisted the new law protects cows as well as farmers",
+   "link": "https://www.thehindu.com/news/national/karnataka/bjp-alleges-karnataka-congress-of-trying-to-remove-obstacle-for-cow-slaughter-by-seeking-to-punish-vigilantism-cm-says-new-law-protects-cows-and-farmers/article71803340.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODA0ODkxLmVjZQ",
+   "date": "2026-12-11",
+   "title": "India-Bangladesh Ganga treaty expires; deadlock continues",
+   "summary": "New Delhi has maintained that the treaty is structurally one-sided and has declined to renew the treaty on existing terms",
+   "link": "https://www.thehindu.com/news/national/india-bangladesh-ganga-treaty-expires-deadlock-continues/article71804891.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODAyNjgzLmVjZQ",
+   "date": "2026-12-11",
+   "title": "Madras High Court grants conditional bail to Anbil Mahesh Poyyamozhi in ₹400-crore private schools fraud case",
+   "summary": "The judge directs him to stay in Puducherry’s Yanam town in Andhra Pradesh for eight weeks and not enter T.N. without the trial court’s permission; asks the former Minister to surrender passport before a special court in Chennai",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-grants-conditional-bail-to-anbil-mahesh-poyyamozhi-in-400-crore-private-schools-fraud-case/article71802683.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODA0OTY3LmVjZQ",
+   "date": "2026-12-11",
+   "title": "Karnataka Rakshana Vedike to launch protest seeking priority for Kannadigas in private jobs",
+   "summary": "T.A. Narayan Gowda, State president of the vedike, said the agitation would continue for several days, as ensuring employment opportunities for locals in the private sector would require sustained efforts.",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-rakshana-vedike-to-launch-protest-seeking-priority-for-kannadigas-in-private-jobs/article71804967.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODA1NDMwLmVjZQ",
+   "date": "2026-12-11",
+   "title": "Japan deploys long-range missiles near Russia",
+   "summary": "The installation is part of Japan's efforts to boost its ‘counterstrike’ capabilities to discourage potential enemy attack",
+   "link": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODA1MjkwLmVjZQ",
+   "date": "2026-12-11",
+   "title": "Yemen’s Houthis threaten Saudi capital's towers, Jeddah port",
+   "summary": "Houthi military spokesman Yahya Saree said Jeddah port had become a “legitimate target” in ‌response to Saudi strikes on Yemen’s Hodeidah port",
+   "link": "https://www.thehindu.com/news/international/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/article71805290.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwMzE5NC5lY2U",
+   "date": "2026-12-11",
+   "title": "U.S. House backs resolution seeking to end Iran war",
+   "summary": "Democrats, who will hold 56 seats in the 100-member ​Senate and at least ‌a 260-to-173 seat majority in the House, have vowed to end the war on Iran",
+   "link": "https://www.thehindu.com/news/international/us-house-backs-resolution-seeking-to-end-iran-war/article71803194.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODAzNDE1LmVjZQ",
+   "date": "2026-12-11",
+   "title": "Indonesia parliament picks Agriculture Minister as new Vice President",
+   "summary": "Indonesian lawmakers convened for a special session Friday to elect a successor to Vice President Gibran Rakabuming Raka",
+   "link": "https://www.thehindu.com/news/international/indonesia-parliament-picks-agriculture-minister-as-new-vice-president/article71803415.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDI4ODQuZWNl",
+   "date": "2026-12-11",
+   "title": "Daily Quiz: On Apollo 17 mission",
+   "summary": "On December 11, 1972, Apollo 17 landed in the Taurus-Littrow valley, marking the final crewed lunar landing of the Apollo programme. Test your knowledge of the mission, its astronauts, scientific discoveries, and place in the history of space exploration",
+   "link": "https://www.thehindu.com/sci-tech/science/daily-quiz-on-apollo-17-mission/article71802884.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDM4NjIuZWNl",
+   "date": "2026-12-11",
+   "title": "Novo Nordisk and U.S. NIH to study semaglutide for long COVID",
+   "summary": "Long COVID, defined as symptoms persisting for at least three months after initial COVID-19 infection, involves a collection of symptoms from chronic fatigue to brain fog, breathlessness and joint pain. The trial will measure patient assessments of symptom improvements, Novo said",
+   "link": "https://www.thehindu.com/sci-tech/health/novo-nordisk-and-us-nih-to-study-semaglutide-for-long-covid/article71803862.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc4ODE4NS5lY2U",
+   "date": "2026-12-11",
+   "title": "Menopause is finally being discussed. But who is listening?",
+   "summary": "As menopause enters public-health conversations and the wellness market, women are finding new language for what they experience. But will greater visibility translate into better care?",
+   "link": "https://www.thehindu.com/sci-tech/health/c/article71788185.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
