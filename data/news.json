@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-11T20:49:40.744Z",
+ "updated": "2026-12-12T11:02:11.664Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTgwNzQwMy5lY2U",
+   "date": "2026-12-12",
+   "title": "Kalady University files caveat in Supreme Court against suspended SFI students’ plea",
+   "summary": "The students filed the SLP challenging a Division Bench verdict of the Kerala High Court that quashed a Single Judge order setting aside an inquiry report submitted by the university against the petitioners",
+   "link": "https://www.thehindu.com/news/national/kerala/kalady-university-files-caveat-in-supreme-court-against-suspended-sfi-students-plea/article71807403.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxNzY0OTg0LmVjZQ",
+   "date": "2026-12-12",
+   "title": "Delimitation Bill: Fewer women MPs spoke during parliamentary debate",
+   "summary": "We looked at recordings from Sansad TV, the official YouTube channel to view Parliament proceedings, to analyse speech times. Here are key takeaways",
+   "link": "https://www.thehindu.com/data/few-women-mps-speak-as-parliament-debates-delimitation-womens-reservation-bill-analyis-speeches/article71764984.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
   {
    "id": "J0aWNsZTcxODA0NjM3LmVjZQ",
    "date": "2026-12-12",
@@ -15,6 +53,113 @@
    ],
    "gs": [
     "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDY5MjcuZWNl",
+   "date": "2026-12-12",
+   "title": "Magnitude of renal failure burden in Keralam could overwhelm the State’s health system, reports study",
+   "summary": "Annually, at least 8,200 - 8,500 new patients with end-stage renal disease, requiring renal replacement therapy (dialysis or transplant) are entering Kerala’s healthcare system, placing a massive strain on individual households and the State’s health system",
+   "link": "https://www.thehindu.com/news/national/kerala/magnitude-of-renal-failure-burden-in-keralam-could-overwhelm-the-states-health-system-reports-study/article71806927.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwNzA0OS5lY2U",
+   "date": "2026-12-12",
+   "title": "Terror module busted in Punjab, one held with hand grenades and drone",
+   "summary": "Preliminary investigation revealed that the accused retrieved the consignment on the directions of Pakistan-based handlers, police said",
+   "link": "https://www.thehindu.com/news/national/punjab/terror-module-busted-in-punjab-one-held-with-hand-grenades-and-drone/article71807049.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwNzE1NC5lY2U",
+   "date": "2026-12-12",
+   "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
+   "summary": "Houthi leader Abdul Malik al-Houthi said 2,472 missiles and drones had been launched at Saudi Arabia, vowing to fight \"escalation with escalation\" and retaliate \"airport for airport, port for port\" against Saudi strikes.",
+   "link": "https://www.thehindu.com/news/international/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-at-riyadh/article71807154.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwNTM5NC5lY2U",
+   "date": "2026-12-12",
+   "title": "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce",
+   "summary": "Donald Trump announced on his Truth Social platform that Russia and Ukraine have agreed to swap a total of 3,404 prisoners of war",
+   "link": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "kblMxTTJiVEZEVGtFP29jPTU",
+   "date": "2026-12-12",
+   "title": "Ganga Water Treaty: What is at stake for India and Bangladesh?",
+   "summary": "Ganga Water Treaty: What is at stake for India and Bangladesh? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYmFjUlB3eXJVZURxYng3aks5bEIxUDVndm5MT3pYSThOMmw3bDVFMHhEcldwbzdOdWdOeW5Jc2pyb2xJdkFyeXVoWnh5d0I0RXVib19iYWIyNlVGODJ0QUl2dWpzMWV1cmlhS2paSm0tejhxLW12RUpHQ2tHWWRxZm1GcncyeGM4dFBjb28wbTlkRTBBMGZuMFdsZDRuYzNkbV9ROXlHY2xGT3hIcHd3MHRqQ292YWpXYkNwMDVscVg5dmlvSDkyNWpGc9IB0gFBVV95cUxNS0FpdkdBUllaNmZWRjlVMi1pSHFJMTRMTnBVaWhFNHdsT0U1UjJLc0tKSUtabnd3QkpZUXB1NjlrZWItem5xMUx6UWNyT2xzcldMem5mVmxYLWxVYUFGUDhOWG1TS29JRXlMMXE5Tm93YnNVZ05Sc2JONUR1bzlMMWFYS3k4WGxpRlVlZ0YwLXZOSHhVMlhwQ091REpCUTVkaEpJYm9UOXpQTm5CZ0NsREp4N192cDBldWxFU3NpNGlVVEtHSS1LUmdnS1M2bTFDTkE?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "aV1VUVmhaMk10TTBFP29jPTU",
+   "date": "2026-12-12",
+   "title": "Beyond quantum computing: Why cryptographers are now thinking about ‘post-AI security’",
+   "summary": "Beyond quantum computing: Why cryptographers are now thinking about ‘post-AI security’ The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMG5kTUlzbUVQTkJ2UjRrREt1c2JWa0ljSnNpeEo2cHYyZWRaOUpCTjNiSW9XTGtMSFh3TVlKRlB1cmxQdUtRRlZBSnhURWNsM0dIcU55bjdXMEJ0Z0pndnNSQmctN0w4WlVjM1pOWjJrVDJyWkwzQkR4bWVhbHBVSEhKNjBXMk1SMmVnb1NENW41cWhMdHBlb0k4XzdPd0pGT3F5X3NNMW5XcnVhekZzakpEckl1cmJyV25nNXdTZUlGX3NBdml3clpwMNIB0gFBVV95cUxNQmhfaHJzVmtzeW9rUU9BWGhFbUF0VEk0ekRSaDFRUlVuNkRqNm1xQkYtNDN0M2ljVnZWTG1SOGlRUmpyUDRxdVJmcmI0TkJwcnBTLUVQOVJXNXNkb0ZJNDk5b0dfYWxqb1NILUluTEhXajJXYXV0djFWWWNVZEZOb29rbzdiVUhyOE9IOFRoSkp4RjFFMVhjeW1ucEJPQnl6Z2txWXFqTnlMOS1nd2xMQWh0Rmh5Z2hTWnMwV2tzZFFOMkVYT0xqNHZWUTVhZ2MtM0E?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
     "GS-3"
    ],
    "score": 3,
@@ -87,6 +232,202 @@
    ],
    "gs": [
     "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODA3MTYxLmVjZQ",
+   "date": "2026-12-12",
+   "title": "Trinamool leader Abhishek Banerjee’s convoy attacked at Joka",
+   "summary": "Abhishek Banerjee was visiting Diamond Harbour as per the instructions of the Calcutta High Court to appear before the police in connection with FIRs registered against him for holding health camps Sebaashray at his constituency during the Trinamool Congress regime",
+   "link": "https://www.thehindu.com/news/cities/kolkata/tmcs-abhishek-alleges-attack-on-his-convoy-in-kolkatas-joka/article71807161.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDcyOTQuZWNl",
+   "date": "2026-12-12",
+   "title": "OpenAI to explore setting up global AI Centre of Excellence in Telangana",
+   "summary": "OpenAI Chief Technology Officer Uday Ruddarraju, met Chief Minister A. Revanth Reddy",
+   "link": "https://www.thehindu.com/news/national/telangana/openai-to-explore-setting-up-global-ai-centre-of-excellence-in-telangana/article71807294.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODA3MTIyLmVjZQ",
+   "date": "2026-12-12",
+   "title": "Pawan Kalyan urges newly elected village representatives to uphold people’s trust",
+   "summary": "Andhra Pradesh Deputy Chief Minister calls for strengthening Gram Sabhas and prioritising rural infrastructure and public welfare",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/pawan-kalyan-urges-newly-elected-village-representatives-to-uphold-peoples-trust/article71807122.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwNzE2MC5lY2U",
+   "date": "2026-12-12",
+   "title": "All 19 samples from Haryana's Sirsa test negative for Nipah virus: official",
+   "summary": "The 19 samples were sent to the Indian Council of Medical Research–National Institute of Virology (ICMR-NIV), Pune for testing after death of three people who returned from Telangana",
+   "link": "https://www.thehindu.com/news/national/haryana/all-19-samples-from-haryanas-sirsa-test-negative-for-nipah-virus-official/article71807160.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODA3MTY2LmVjZQ",
+   "date": "2026-12-12",
+   "title": "Women own just 15.8% of food enterprises in India, says study",
+   "summary": "Men own 97.5% of wholesale trade enterprises, while women’s share is just 2.5%. In retail trade, women account for 16.1% of enterprises and in food services, 12.9%. Their share in food manufacturing is 20.9%",
+   "link": "https://www.thehindu.com/business/Industry/women-own-just-158-of-food-enterprises-in-india-says-study/article71807166.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwNjk5Ny5lY2U",
+   "date": "2026-12-12",
+   "title": "IAF cadets of 218th course earn wings at Dundigal’s Air Force Academy",
+   "summary": "Sri Lankan Air Force chief reviewed the Combined Graduation Parade featuring aerial displays by Sarang and Suryakiran teams",
+   "link": "https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDU3NzEuZWNl",
+   "date": "2026-12-12",
+   "title": "U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’",
+   "summary": "A document created before the attack by a writer identifying himself as Kaiden Fitterer, the suspected shooter, contains a litany of race-based grievances over what the man says are demographic changes in the United States harming the “white race”",
+   "link": "https://www.thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODA1MjM4LmVjZQ",
+   "date": "2026-12-12",
+   "title": "What next after lapse of Ganga Water Treaty? | Explained",
+   "summary": "Though the agreement is no longer in force, water will not stop flowing to Bangladesh, but India will be free of its treaty commitments that it adhered to for the past three decades",
+   "link": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwNTc0MS5lY2U",
+   "date": "2026-12-12",
+   "title": "Israeli strikes kill nine in Gaza, say emergency workers",
+   "summary": "Gaza's civil defence agency, which provides rescue services under Hamas authority, reported nine deaths in total across the territory on Friday, December 11, with all of them confirmed by hospitals",
+   "link": "https://www.thehindu.com/news/international/israeli-strikes-kill-nine-in-gaza-say-emergency-workers/article71805741.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDQ1NzQuZWNl",
+   "date": "2026-12-12",
+   "title": "In Bihar, everyone feels the pinch of inflation",
+   "summary": "From doctors running small hospitals to coaching centre owners, from storekeepers to domestic helps, everyone has a ‘price rise’ story to tell in Bihar; inflation has put healthcare beyond the reach of many and family budgets have been spread too thin",
+   "link": "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "kUmJFTktjelZMVFhjP29jPTU",
+   "date": "2026-12-12",
+   "title": "How RBI moves could scrutinise Tata Trusts’ grip on Tata Sons; trustees may need its nod",
+   "summary": "How RBI moves could scrutinise Tata Trusts’ grip on Tata Sons; trustees may need its nod The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcllTczhfcXhKUzlBSEo0UXZxcGhNSWF1S1FWZ0x1bDJmSmFnaG1SUFZyT0p0R21nWEpWLXZnOGFEbldqS3R1WkVJS2lXdWhaTmRVNDJiZWptR2RmUUNzbDFoTVJsZGNFZkh3MnpVOE85UF9JRzItTkpIWk1ZMkFZRjNCZ0dpVFhWTk1kdnFLdGdmM1ZXT2FXRlRtdFhiZTRSc3lwc3hrdG1XZGFLaGF5VtIBtwFBVV95cUxOOGhmRHhPZC1aeXNHTUdzdFBOWWctODJNSUYzMnd5aEV1ZW14LW5ZWnA0d1lHSF9FeWNDQW5rZW9mSkZvRGxVSnRqcjRqN2g0Q3dVdzctWE15XzA5OEdwTnBhR0hMRjExNmNad1dySlpWOWN3YXJ2UmZLdGpxbXk3a3dhcXJXNllqbENsTG81NDBDVmxJekoxZFVldUJZWFVvTm55T0x1bjJYRlBFWGdRbENKczVLTXc?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
     "GS-3"
    ],
    "score": 2,
