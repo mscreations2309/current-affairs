@@ -1,6 +1,664 @@
 {
- "updated": "2026-12-14T07:50:36.178Z",
+ "updated": "2026-12-15T05:02:56.050Z",
  "items": [
+  {
+   "id": "E3OTcyOTk1NzgzMDMuaHRtbA",
+   "date": "2026-12-15",
+   "title": "India-US trade deal: Which sectors will benefit from historic $500 billion interim pact? - Explained",
+   "summary": "India and United States signed a long-awaited trade deal at the G20 summit, with Donald Trump valuing it at about $500 billion. It will expand trade, investment and technology cooperation, create jobs and boost exports across sectors including pharmaceuticals, textiles, gems, leather and machinery.",
+   "link": "https://www.livemint.com/economy/indiaus-trade-deal-which-sectors-will-benefit-from-the-historic-500-billion-interim-pact-explained-11797299578303.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 7,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTgxMzgzNi5lY2U",
+   "date": "2026-12-15",
+   "title": "Supreme Court slams Tamil Nadu pollution board, orders immediate closure of 198 tanneries polluting Palar river",
+   "summary": "We regret to observe that the Board has failed in its statutory as well as constitutional duty to protect the environment, says the Bench",
+   "link": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Environment & Ecology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4MTU1NjEuZWNl",
+   "date": "2026-12-15",
+   "title": "Putin tells G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
+   "summary": "Speaking from the Valdai presidential residence in northwestern Russia, Putin rejected the Western criticism of Moscow's military actions in Ukraine as an unprovoked act of aggression",
+   "link": "https://www.thehindu.com/news/international/putin-tells-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard/article71815561.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4MTUyMjguZWNl",
+   "date": "2026-12-15",
+   "title": "Thirupparankundram deepam lit without obstructing worshippers at dargah, SC told",
+   "summary": "Arulmigu Subramaniaswamy Temple’s Supreme Court-appointed Joint Receivers and former High Court judges, Justices S. Vaidyanathan and V. Parthiban, file compliance report in the top court",
+   "link": "https://www.thehindu.com/news/national/thirupparankundramdeepamlit-without-obstructing-worshippers-atdargah-sc-told/article71815228.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "History, Art & Culture",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE0NjY5LmVjZQ",
+   "date": "2026-12-15",
+   "title": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
+   "summary": "A new polio vaccination campaign has started in several Afghan Provinces, but women have been banned from administering the vaccines",
+   "link": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Health & Social Issues",
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTUzNzYuZWNl",
+   "date": "2026-12-15",
+   "title": "G20 summit LIVE: Agreement with U.S. will be a game changer in India’s journey to 'Viksit Bharat', says Goyal",
+   "summary": "Trump earlier signed a trade deal with Vietnamese President To Lam",
+   "link": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE1NTUxLmVjZQ",
+   "date": "2026-12-15",
+   "title": "Nirmala Sitharaman holds pre-Budget consultation with states and UTs",
+   "summary": "Nirmala Sitharaman is likely to present her tenth consecutive Union Budget on February 1, against the backdrop of geopolitical uncertainties and rising inflation",
+   "link": "https://www.thehindu.com/news/national/nirmala-sitharaman-holds-pre-budget-consultation-with-states-and-uts/article71815551.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNDc2Mi5lY2U",
+   "date": "2026-12-15",
+   "title": "Yogi Adityanath launches CM Kamal Yojana, applications open December 15",
+   "summary": "Applications to begin from December 15, financial assistance of ₹20,000 to be provided under the scheme",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-launches-cm-kamal-yojana-applications-open-december-15/article71814762.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE2NDg3LmVjZQ",
+   "date": "2026-12-15",
+   "title": "While IPCC scientists wait, nations spend years squabbling over a calendar",
+   "summary": "At the heart of their disagreement is whether the IPCC should publish its reports in time for a global review of climate action due in 2028. India and some other developing countries have argued that doing so would compromise their ability to participate on equitable terms",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Environment & Ecology",
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNjQ3Ni5lY2U",
+   "date": "2026-12-15",
+   "title": "Iran claims drone attack on air base in Kuwait used by U.S. forces",
+   "summary": "Iran's paramilitary Revolutionary Guard said it targeted a “radio command-and-control center for American drones supporting oil smuggling” at the Ali Al Salem Air Base in Kuwait",
+   "link": "https://www.thehindu.com/news/international/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-forces/article71816476.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTU2ODguZWNl",
+   "date": "2026-12-15",
+   "title": "U.K. PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
+   "summary": "Speaking at the G20 summit in Florida, Andy Burnham reiterated that Britain will put AI safety at the top of the agenda when it assumes the grouping's presidency next year and bids to secure an international pact",
+   "link": "https://www.thehindu.com/news/international/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027/article71815688.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNTU2MC5lY2U",
+   "date": "2026-12-15",
+   "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
+   "summary": "Washington reimposed a naval blockade on ‌Iran and added new aviation ‌and ⁠land transport restrictions through subsequent sanctions ⁠after an interim agreement to end the war stalled in July",
+   "link": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "MlRUbGtiVkZMVDI5Mz9vYz01",
+   "date": "2026-12-15",
+   "title": "Sardar’s ‘final mission’: Why Patel backed Nehru’s 1950 pact with Pakistan",
+   "summary": "Sardar’s ‘final mission’: Why Patel backed Nehru’s 1950 pact with Pakistan The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZHFpYXpuT0hrU09JMllDTE50enlZUnc0d3hpMk1pRmM1NEZReFFLZGhDWHBiMEJyeWZUWm1iZ2M5dlp6MUE5eDlTM1hOQ2Z4UTVSb2FXR3Y3Qlp5SUN3emZiSXpqMUR5d1c0VFBYZmhlc0NreUs0cFJJRjJ2UUF2ek1XTUhzd2pNZEFuOW5RRmo0Q3Y3Q055ejd1Qy16aTl1YjZIb0QxVG55dUhSdm9BZ3NtNFFnb1IyWGJfcGxpR0g2bkpTdUhZblk3Z0JoR1dG0gHXAUFVX3lxTE1meEllb2tmVzJJLWR6YkdEOVo5blVTcXVlSGFZWDJzYzNWcXlzUjY0NXlYMFVWNW5DbWRBWERBVG91SnhxRUxmWldvNDk1SEhDQmJhSmZzZnZHVW4zek50M2NfMDhqNC13RXVYMElmNnZsc0V5bldEcnpIMTFwdW0wUlVOa2loQ0gxdEtQYXRpQ1RhTUV4amhsOGhGVDkxSkxHRXUzT20tblk3V2ZLeDlHS3oxdlJDb2o0Y1FJMkpxRlpLbERjTWh2RmxUWGY2TTlkbVFLT293?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "HSnNWVWcwWWpGWFVRP29jPTU",
+   "date": "2026-12-15",
+   "title": "As India begins manufacturing rare earth permanent magnets, will dependence on China reduce?",
+   "summary": "As India begins manufacturing rare earth permanent magnets, will dependence on China reduce? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZThRc1E0QUNjaWdxdjFCM0JYSXdEM3FMdWNKN0daM1lEb1JleTNzb0RiYXJjZ1FsbVp5OU45dE1sOUJfOWJlNmtxMXFyOFkxOTlNSzVEWFkzOWFmUElaOU4wOVdKV2pjQXpVdHUwMElaYXJfdGFLWnVjekp1SW9zNjhQQUtWT3UyeU13SmRDMnNnWVl3ZGl0akdwOGZMRktQcjBWaG05SDZ6NFRnMkRsd0g4OTUwRm4tdXdoN0lJam9TamfSAcoBQVVfeXFMT2w5MDM0cFN3N1BXLTNEaEc5aW9UWktkZ0lGUVkyYWRIeHBObzI4Q21HZHZRZHhmTDFVRlhTSVQ0ZEVuc0hqUlFwa3ZhNXhLdVRIN1ZPdXB4VlEtVzFMU0tycDVJeTJOOUVrMnZKclV3Zk5IWEpNMkUxMlUyQlNKcTlxUFBIZ1dBU3NGRndlc1hVdnZ0bVZYYU0xcXhlS0VTWkhKYmh3UTNiNHhaUVpNNWdxT1RZYWdFM2F1R0c3N3hqWGJsVUg0YjFXUQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "waWF6WktYMWR0YmtjP29jPTU",
+   "date": "2026-12-15",
+   "title": "The three red flags in India’s inflation data the RBI will have to navigate",
+   "summary": "The three red flags in India’s inflation data the RBI will have to navigate The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV0FiNllNamxZTXJoMExrazFzbGxPR0lYZ2U2OXhTTTZzTW1oVkRmXy0tckVtZWZYdzROa1pYa2x0OFNzaFYySjliR0E0ZmNPcUNZLUItLTRQNGM0MUhWR1VLN1M2MXBiRUd2ZXhMa0ROT09jRmJkSjJ2WWtEMmNvRVRBUE52ZVVSMnoyNHVodjJpTjQ3dDJ0cEhxd3lRX3EybzhyZFp5YzlPemNlTUl3LTFkU3JLZkswOFprb3NlOXdTNmkyb1FDZlNyZ1JIVngybFBGQ3JweUxYZjdHN3hjR2d30gHoAUFVX3lxTE9fdnN5M0JfRlhvUi1IYnNySklEXzFXVE1UeXZEUHhVZVF1akhwVHEyMllsTDRwT2xsTVVJX0lsR255akZuQnJhNTZGSl9tZ251T0JRZGdNT185T3VTV293dWUwbGNrQklPMi1pVE8yQUhlTmdCVHNNU0VBb3lDQ2Q1SVFUX1RVX05oMDRja0pSdXBBREVOV2NBdHE3TzUzd3ozT2cwWGtuSkpKMmxsOTRpSC0xSmVsbjU4TmRGUzFLMmo5dXR5SnFGMU9kYmYyZkpyR0JwTnpKeWRkMlNsdnpiazZKX1dtbkc?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTY0NDkuZWNl",
+   "date": "2026-12-15",
+   "title": "India-U.S. trade deal: High on intent, opaque in content, heavily in favour of U.S. on extent, says Congress",
+   "summary": "India and the U.S. announced a substantial conclusion of negotiations for the first phase of the bilateral trade agreement (BTA), aimed at doubling bilateral trade to $500 billion by 2030",
+   "link": "https://www.thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxMzcxNS5lY2U",
+   "date": "2026-12-15",
+   "title": "Coffee plantation worker dies in elephant attack in Kodagu, Forest Department alert ignored",
+   "summary": "Sources said the Forest Department had issued an alert around 6.30 a.m. about the presence of an elephant in the area",
+   "link": "https://www.thehindu.com/news/national/karnataka/forest-dept-alert-ignored-coffee-plantation-worker-dies-in-elephant-attack/article71813715.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE2NDE2LmVjZQ",
+   "date": "2026-12-15",
+   "title": "India-U.S. trade deal: Historic day, moment in time to be remembered for India’s growth journey, says Piyush Goyal",
+   "summary": "The two countries have announced a \"substantial conclusion\" of negotiations for the first phase of the bilateral trade agreement (BTA), aimed at doubling bilateral trade to $500 billion by 2030",
+   "link": "https://www.thehindu.com/news/national/india-us-trade-deal-union-commerce-minister-piyush-goyal/article71816416.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODEzNzQ2LmVjZQ",
+   "date": "2026-12-15",
+   "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+   "summary": "While the Consumer Price Index showed that retail inflation continues to spread across categories, wholesale inflation cooled marginally on lower oil prices, but it remained in double-digits",
+   "link": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNTM5NC5lY2U",
+   "date": "2026-12-15",
+   "title": "Centre to revise CRPF recruitment rules, limit direct intake of Assistant Commandants to 25%",
+   "summary": "The Union government’s Central Armed Police Forces (General Administration) Act has been challenged in the court; the next date of hearing is January 11",
+   "link": "https://www.thehindu.com/news/national/centre-to-revise-crpf-recruitment-rules-limit-direct-intake-of-assistant-commandants-to-25/article71815394.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE1NTQzLmVjZQ",
+   "date": "2026-12-15",
+   "title": "Bengal assembly repeals 2 colonial-era acts, amends 2 others due to ‘redundancy’",
+   "summary": "Speaking on the bill, Minister of State for Hill and Home Affairs Bishal Lama said the Law Commission of India had proposed repeal of old and redundant laws",
+   "link": "https://www.thehindu.com/news/national/west-bengal/bengal-assembly-repeals-2-colonial-era-acts-amends-2-others-due-to-redundancy/article71815543.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE0ODYwLmVjZQ",
+   "date": "2026-12-15",
+   "title": "Hold legislature session at Bidar’s Anubhava Mantapa in 2027: Eshwar Khandre",
+   "summary": "Minister for Rural Development and Panchayat Raj Eshwar B. Khandre has urged Chief Minister D.K. Shivakumar to inaugurate the Anubhava Mantapa at Basavakalyan in Bidar district on the occasion of Basava Jayanti in 2027 and hold a State legislature session at the historic venue",
+   "link": "https://www.thehindu.com/news/national/karnataka/hold-legislature-session-at-anubhava-mantapa-in-2027-eshwar-khandre/article71814860.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTQ5MDQuZWNl",
+   "date": "2026-12-15",
+   "title": "Reservation will empower women from ordinary families to assume leadership role: Nitin Nabin",
+   "summary": "Nitin Nabin was responding to a question on whether the benefits of such reservation would only be limited to women from political families at a Yuva Samvad programme held in IIM Raipur",
+   "link": "https://www.thehindu.com/news/national/reservation-will-empower-women-from-ordinary-families-to-assume-leadership-role-nitin-nabin/article71814904.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNDc5Ni5lY2U",
+   "date": "2026-12-15",
+   "title": "Did you inquire Finance Minister Marie Wilson in connection with private schools fraud case? Madras High Court asks CCB",
+   "summary": "A special Division Bench of Justices Mummineni Sudheer Kumar and N. Ramesh pose the query during the hearing of a plea for ordering a CBI probe",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/did-you-inquire-finance-minister-marie-wilson-in-connection-with-private-schools-fraud-case-madras-high-court-asks-ccb/article71814796.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTQzMTYuZWNl",
+   "date": "2026-12-15",
+   "title": "Female elephant found dead in Gopalaswamy forest range",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/karnataka/female-elephant-found-dead-in-gopalaswamy-forest-range/article71814316.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTUxNjUuZWNl",
+   "date": "2026-12-15",
+   "title": "Show restraint, Calcutta High Court cautions Abhishek Banerjee",
+   "summary": "Division Bench hears contempt proceedings arising from the Diamond Harbour MP’s alleged derogatory comments about judiciary",
+   "link": "https://www.thehindu.com/news/national/west-bengal/show-restraint-calcutta-high-court-cautions-abhishek-banerjee/article71815165.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTY1NTMuZWNl",
+   "date": "2026-12-15",
+   "title": "Nvidia is turning into an AI landlord. Will its customers pay the price?",
+   "summary": "Nvidia is shifting its business model to supply complete computer systems to regional cloud providers, retaining ownership and implementing stricter controls due to export control concerns",
+   "link": "https://www.thehindu.com/sci-tech/technology/nvidia-is-turning-into-an-ai-landlord-will-its-customers-pay-the-price/article71816553.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNjM3MC5lY2U",
+   "date": "2026-12-15",
+   "title": "Trump’s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock",
+   "summary": "Nuclear fusion is still not commercially available, and experts say it could take years to reach a point where it can be used on the electric grid — if ever",
+   "link": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTYzNzEuZWNl",
+   "date": "2026-12-15",
+   "title": "Vietnam says trade talks with U.S. concluded, joint statement signed",
+   "summary": "The U.S. President dismissed the notion that there was a conflict of interest as he negotiated a trade deal with Vietnam at the same time Vietnamese officials were fast-tracking plans for a $920 million Trump Tower in Hanoi",
+   "link": "https://www.thehindu.com/news/international/vietnam-says-trade-talks-with-us-concluded-joint-statement-signed/article71816371.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE1NTcwLmVjZQ",
+   "date": "2026-12-15",
+   "title": "Trump, Vietnamese President Lam sign trade agreement",
+   "summary": "‘This represents a ‌new ⁠chapter in ⁠the relationship between the United States and Vietnam,’ Donald Trump said",
+   "link": "https://www.thehindu.com/news/international/trump-vietnamese-president-lam-sign-trade-agreement/article71815570.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE2MzQ2LmVjZQ",
+   "date": "2026-12-15",
+   "title": "Musk’s SpaceX faces mass litigation over AI-generated child sexual abuse images",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/international/musks-spacex-faces-mass-litigation-over-ai-generated-child-sexual-abuse-images/article71816346.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNTU2OS5lY2U",
+   "date": "2026-12-15",
+   "title": "UAE to support UN OCHA work in Nepal and Colombia",
+   "summary": "The agreement was signed in Abu Dhabi on the sidelines of the United Nations Water Conference",
+   "link": "https://www.thehindu.com/news/international/uae-to-support-un-ocha-work-in-nepal-and-colombia/article71815569.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTU1NTMuZWNl",
+   "date": "2026-12-15",
+   "title": "Donald Trump says U.S. to sign trade deal with India",
+   "summary": "‘I'm actually signing two trade deals, one with Vietnam, one with India,’ Donald Trump said",
+   "link": "https://www.thehindu.com/news/international/donald-trump-says-us-to-sign-trade-deal-with-india/article71815553.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTQ4MzguZWNl",
+   "date": "2026-12-15",
+   "title": "Health Minister launches ‘Tamil Nadu Rare Blood Donor Registry’",
+   "summary": "The State government is implementing various new initiatives to make voluntary blood donation into a people’s movement, the Minister says",
+   "link": "https://www.thehindu.com/news/cities/chennai/health-minister-launches-tamil-nadu-rare-blood-donor-registry/article71814838.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNDI1NC5lY2U",
+   "date": "2026-12-15",
+   "title": "Back on track: On India-Canada bilateral ties",
+   "summary": "India and Canada have been brought together by transactional pragmatism",
+   "link": "https://www.thehindu.com/opinion/editorial/back-on-track-on-india-canada-bilateral-ties/article71814254.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTQyMjguZWNl",
+   "date": "2026-12-15",
+   "title": "Occupation loop: On Israel’s Gadi Eisenkot government",
+   "summary": "Israel is changing, but it must also accept a two-state solution",
+   "link": "https://www.thehindu.com/opinion/editorial/occupation-loop-on-israels-gadi-eisenkot-government/article71814228.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "cnRpY2xlNzE4MTI5MjEuZWNl",
    "date": "2026-12-14",
@@ -102,6 +760,99 @@
    "section": "Explained",
    "topics": [
     "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNDM5OS5lY2U",
+   "date": "2026-12-14",
+   "title": "Modern libraries to be developed in all districts with public support in Bihar",
+   "summary": "To increase the participation of female students in the fields of higher education and research, the state government has decided to launch Mukhyamantri Balika PhD Fellowship Yojana",
+   "link": "https://www.thehindu.com/news/national/bihar/modern-libraries-to-be-developed-in-all-districts-with-public-support-in-bihar/article71814399.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNTQwMC5lY2U",
+   "date": "2026-12-14",
+   "title": "Western Air Command’s meet deliberates on strengthening India’s aerospace ecosystem",
+   "summary": "Defence Ministry says the initiative aims to highlight aerospace as a strategic civil-military sector and explore ways to harness its potential through cross-sector engagement among policymakers and industry leaders",
+   "link": "https://www.thehindu.com/news/national/western-air-commands-meet-deliberates-on-strengthening-indias-aerospace-ecosystem/article71815400.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "Polity & Governance",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTUyNTIuZWNl",
+   "date": "2026-12-14",
+   "title": "U.S. President Trump says Vladimir Putin agreed to Ukraine holiday ceasefires, prisoner swap",
+   "summary": "The ceasefire announcement came as Ukrainian President Volodymyr Zelensky condemned insane Russian strikes on two buses in the southern city of Zaporizhzhia on Friday that killed at least 25 people",
+   "link": "https://www.thehindu.com/news/international/us-president-trump-says-vladimir-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap/article71815252.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTUyMzYuZWNl",
+   "date": "2026-12-14",
+   "title": "Trump hosts G20 amid tensions over Russia",
+   "summary": "The G20 leaders will get a very Trumpian welcome to the summit, arriving on one of the greens outside the opulent clubhouse, next to a supersized gold statue of himself that Trump installed earlier this year.",
+   "link": "https://www.thehindu.com/news/international/trump-hosts-g20-amid-tensions-over-russia/article71815236.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "xNzk3MjQxNjg5NTAyLmh0bWw",
+   "date": "2026-12-14",
+   "title": "India’s GDP growth to slow to 7% in 2027, warns Fitch; AI automation and rising costs pose risks: What report says",
+   "summary": "Fitch forecasts India’s growth will slow to 7% in 2027 and 6.7% in 2028, while inflation and interest rates rise. Softer energy prices and steady consumption may support businesses, though higher spending, borrowing costs and global uncertainty pose risks, the rating agency says.",
+   "link": "https://www.livemint.com/economy/indias-gdp-growth-to-slow-to-7-in-2027-flags-risks-from-ai-automation-higher-costs-fitch-hereswhat-report-sa-11797241689502.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Science & Technology",
     "Reports & Indices"
    ],
    "gs": [
@@ -276,6 +1027,154 @@
    "important": false
   },
   {
+   "id": "cnRpY2xlNzE4MTUzOTcuZWNl",
+   "date": "2026-12-14",
+   "title": "A closer look at the India-Canada CEPA",
+   "summary": "India and Canada have announced the conclusion of negotiations on a Comprehensive Economic Partnership Agreement, which aims to ‘eliminate or reduce tariff and non-tariff barriers on over 95% of trade’ between the two countries; a significant development amid the unilateral trade measures adopted by the Trump administration",
+   "link": "https://www.thehindu.com/news/international/a-closer-look-at-the-india-canada-cepa/article71815397.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxMzYzMi5lY2U",
+   "date": "2026-12-14",
+   "title": "Israel’s new government launches inquiry into October 7 security lapses",
+   "summary": "The investigation into the security failures that preceded the October 7, 2023 attack by the Palestinian militant ​group Hamas on Israel, in which around 1,200 people were killed and 251 taken hostage to Gaza, could take years",
+   "link": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTM2MzguZWNl",
+   "date": "2026-12-14",
+   "title": "Andhra man Brahmaji Rao dies serving in Russian Army after being sent on patrol with fever",
+   "summary": "Officials say Brahmaji Rao’s health suffered because there was no vegetarian food for him at the Russian military camp and he was sent on patrol duty when he had fever",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-man-brahmaji-rao-dies-in-russian-army-after-being-sent-on-patrol-with-fever/article71813638.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxMzk1OC5lY2U",
+   "date": "2026-12-14",
+   "title": "French supermarket cyber attack: EU adopts sanctions against Iran",
+   "summary": "In November, ‌French officials ​accused Iran’s Revolutionary Guards of responsibility for ⁠the cyberattacks that knocked out commercial refrigerators ‌and freezers across France in October",
+   "link": "https://www.thehindu.com/news/international/french-supermarket-cyber-attack-eu-adopts-sanctions-against-iran/article71813958.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE0OTQ1LmVjZQ",
+   "date": "2026-12-14",
+   "title": "States ask Centre for GST revenue loss compensation, continuation of capex scheme",
+   "summary": "Union Finance Minister Nirmala Sitharaman held a pre-Budget consultative meeting on Monday with States and Union Territories with legislatures",
+   "link": "https://www.thehindu.com/business/Economy/states-ask-centre-for-gst-revenue-loss-compensation-continuation-of-capex-scheme/article71814945.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODEzMzMyLmVjZQ",
+   "date": "2026-12-14",
+   "title": "Vandalur tiger: Do conflict carnivores belong in rescue facilities?",
+   "summary": "Scientists argue that in cases such as tiger GFD-22, keeping them alive in dank enclosures is both cruel and is of no conservation value",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Environment & Ecology",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "kbFIyVlZhbnBJYmxVP29jPTU",
+   "date": "2026-12-14",
+   "title": "Voluntary safeguards, zero guarantees: Why RBI’s AI guidance isn’t strong enough",
+   "summary": "Voluntary safeguards, zero guarantees: Why RBI’s AI guidance isn’t strong enough The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSk11eWpIWll6VFhfNU9wa1dxeXltSGplQ1FjSjVUUmVnYTF2bG1fTkZFUFN4ZkYyLWxCR3pROVBLc1JBMXFkTktGdk51TlVZd3RuZ3FCalk1RWpkbFhzZU5vZFdEc1psZ1ZSbDNFcElTazFSTWNqV3QyajI3VkotMml1X2tLU3pETE45cFU1ZENfaWpqM3FKcGJiNFVCOUN0Q2hPdnVRU3RiN1ptSEhnUWFyS0FhdGpaSm82UFdUNVdiUXd4eEZWTTY1cnNQREdEaW9JQtIB2wFBVV95cUxQZV96cS0yb2dvWFB4X3ZPdk5IbXdzOE5RMW03ZWxBRkliVzc3NUZfZktVcFNkTzY0SXpSbnZLTmJvTlNaLUUzN25yU3RhUHg4Vm1xdUgxdkc1NFBBN3lEd2JUUXBDUl9HRHEtT2VMUmRaWlU0bHhhOWtacVVMcDl0bHNVQUgtelZnRDNFdFJvT0JCblcyQ3pDZzc3MDczU2N1QnA2OVMwVF9yVWlrT09LaTRHZVVSUmRldXAxZVc1ZVc0THFHMEV3RzBNQ2FYU0drYUdlR2VVanpIblU?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "MTc5NzI2NTU0NDQ2Ni5odG1s",
+   "date": "2026-12-14",
+   "title": "India inflation, record trade deficit keep RBI under pressure",
+   "summary": "The inflation and trade deficit data vindicate the RBI's decision to deliver an outsized repo-rate hike and strengthen the case for further tightening.",
+   "link": "https://www.livemint.com/economy/india-inflation-trade-deficit-data-rbi-monetary-policy-repo-rate-indian-economy-11797265544466.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "cnRpY2xlNzE4MTI5MDYuZWNl",
    "date": "2026-12-14",
    "title": "Recover govt. lands leased out to MGR’s Sathya Studios in 1968, orders Madras High Court",
@@ -429,6 +1328,150 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE1NDE2LmVjZQ",
+   "date": "2026-12-14",
+   "title": "Govt. school students get AI access",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/govt-school-students-get-ai-access/article71815416.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTMzMjQuZWNl",
+   "date": "2026-12-14",
+   "title": "U.K.’s Burnham accuses Russia of cyberattack on energy sector; Moscow denies accusation",
+   "summary": "In a newly declassified assessment, Britain's Joint Intelligence Committee said Russia doesn't want war with the West but is likely to intensify hybrid attacks in Europe in 2027.",
+   "link": "https://www.thehindu.com/news/international/uks-burnham-accuses-russia-of-cyberattack-on-energy-sector-moscow-denies-accusation/article71813324.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTM3NTcuZWNl",
+   "date": "2026-12-14",
+   "title": "India’s trade deficit jumps 335% to $33.5 billion in November 2026 on higher oil, gold and metal imports",
+   "summary": "However, a government study also shows that the majority of product lines where volume data is available saw growth in the quantity being exported, showing growth is not just price-led",
+   "link": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "VlJjRFZPWWpCR01VVT9vYz01",
+   "date": "2026-12-14",
+   "title": "Right, left, and centre: Who is who in Israel’s new government",
+   "summary": "Right, left, and centre: Who is who in Israel’s new government The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTmZjMVd0VlgzMFJSOW9qVjhvek5ORURUZWFPS1dEZHg2TXdQNVhObnlMMzJmcUVsdmNLaXFNcUJfNDBOTFIyTDZxNTY4STlHcGJtQVZyR01wdmhzZjBtVi15MlZ4bHZKdENkcjJWYm5Mb1lRMjE0aGFMbzdvMVdESkppeEx3UkplOHdnWXdmbTh4VkRaT3ExT1BJTUxTcVdjdkhjZFo0RTF1bTRuZHMxWWln0gG4AUFVX3lxTE0zYTFLRGZsX25ISUpCUUtEQVJCMGJoeE9pZW43YkVXSmM2RmNic1RKOWhWUV9GY1VlelJvZGZzN2NvNDZZby1sWjdkYnVBZXd1T0JlQ0gzNTRvZkhFc0NJMDZjNlNKMlVvRnpuSGFydHNab2xWNHBxd3RwRC1xN0VfdE4tVXNybFM3b1BIVGMwWXJBc3Jkb0NaX0s5cHo5VU9QT2ZyWEFVREdJa2pUdUVRcDVOYjBGMUU?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "pOVkZ5YjJkaVJFa3Q_b2M9NQ",
+   "date": "2026-12-14",
+   "title": "Delimitation debate: Why Ambedkar opposed large states, warned of balkanisation of the South",
+   "summary": "Delimitation debate: Why Ambedkar opposed large states, warned of balkanisation of the South The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWdRZTBKVjlCOFFOdjU4YmhrVEVHN0ZFdWc2OWwwZU5LWTBlZFhDTkYyMXFVTEwtZTdBT3BpaktfTFRUcmlGN3haVVR5OUkyNXBrZUQ0UUtkY1pSVUlfbHUzV2dJc282U01yaXhVRHNYbEt4eURlMzBJY1I4TjdrUzhILUozZ3JhdnpXVURMYlQ1SjZvZHFrRGNSWE5Ta19STk92SzZ5SEhwZDh5NHZ0NTVBQlJKZDF4YUtPdS1uV2wyRDZNZ3AwSVFLOXBKdmszc2fSAdgBQVVfeXFMUDF4Z3VNcVdySGZGd3JvUkJUM3NoamJWbzVhd3JxRTlLcnltd3JZc2pkWDRsdi05N3lBLXp6UVZnd1FLV0hha3Nnb3JzMm02RU9PWXUxRFY4RGQ4ZE01bmNBWXdpVnBkSWV4V3ZPSmFUV214bmFrNW8tZTFDNXNmVnJsUVpLVjA0NmQtZE9NcXJEYmJaZ253Um9JMUxpVUFwdjdjZTBDVGkxNFJrX2RTWjlMcjM0TzV3Nng3VmwzakpOLVc1N0N6c1dUWG1uMDNjNVFyb2diREkt?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "xNzk3MjYyNzIwODQyLmh0bWw",
+   "date": "2026-12-14",
+   "title": "States seek greater flexibility, higher allocation under capex loan scheme",
+   "summary": "States say existing conditions and procedural hurdles limit their ability to use the 50-year interest-free loans for capital expenditure, and seek higher allocations to support infrastructure development.",
+   "link": "https://www.livemint.com/economy/states-seek-greater-flexibility-higher-allocation-capex-loan-scheme-procedural-hurdles-interest-free-loan-infrastructure-11797262720842.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTcyNDg1OTgwMDEuaHRtbA",
+   "date": "2026-12-14",
+   "title": "India’s overall exports rise 10.22% to $79.48 billion in November; trade deficit widens to $33.54 billion",
+   "summary": "The trade deficit as a proportion of total trade also increased sharply to 17.42% in November 2026 from 5.10% in the year-ago period.",
+   "link": "https://www.livemint.com/economy/india-overall-exports-rise-10-22-percent-to-79-48-billion-in-november-trade-deficit-widens-to-33-54-billion-11797248598001.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "xNzk3MjMzOTY3MDIxLmh0bWw",
+   "date": "2026-12-14",
+   "title": "India’s wholesale inflation moderates to 11.92% in November 2026 from 12.29% in October; fuel and power YoY rates ease",
+   "summary": "Year-on-year inflation for Primary Articles edged up to 9.35 per cent in November from 9.24 per cent in October.",
+   "link": "https://www.livemint.com/economy/indias-wholesale-inflation-moderates-to-11-92-in-november-2026-from-12-29-in-october-fuel-and-power-yoy-rates-ease-11797233967021.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 2,
    "important": false
