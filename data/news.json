@@ -1,6 +1,343 @@
 {
- "updated": "2026-12-15T05:02:56.050Z",
+ "updated": "2026-12-16T01:08:30.211Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE4MTg2MjUuZWNl",
+   "date": "2026-12-16",
+   "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+   "summary": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean Eric Pacquet",
+   "link": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 8,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTgxODA1My5lY2U",
+   "date": "2026-12-16",
+   "title": "India’s deadliest coal mine disasters: Major tragedies since 1936",
+   "summary": "India’s long history of deadly coal mine disasters is further driven by aging infrastructure, weak safety enforcement, and limited training, with a 2026 government report showing deaths rising from 28 in 2022 to 54 in 2025 across the sector.",
+   "link": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIwMDI4LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
+   "summary": "U.S. President Donald Trump has made it clear that his hosting duties at his Miami-area golf club have been focused on Xi Jinping despite their friction over trade and global conflicts",
+   "link": "https://www.thehindu.com/news/international/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings/article71820028.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE5OTA1LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
+   "summary": "A total of 1,002 prisoners from each side will be exchanged",
+   "link": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxODUyNS5lY2U",
+   "date": "2026-12-16",
+   "title": "Rabi crops face bigger El Niño threat as farm stress deepens",
+   "summary": "With farm incomes and rural consumption facing mounting risks, farmers’ organisations and industry players are looking to the Union Budget for higher agricultural allocations and targeted relief to cushion the impact of weather-related losses",
+   "link": "https://www.thehindu.com/business/Economy//article71818525.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE4NTMwLmVjZQ",
+   "date": "2026-12-16",
+   "title": "Mend the farm: on November’s retail inflation",
+   "summary": "Inflation may remain above RBI’s upper tolerance limit in the near term",
+   "link": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "E3OTczNDQ5MDg0ODkuaHRtbA",
+   "date": "2026-12-16",
+   "title": "Win-win for India and US, but structural caveats remain",
+   "summary": "The proposed pact offers tariff relief to Indian exporters, including labour-intensive industries, drugs and select manufacturers, while protecting agriculture and dairy. However, unresolved legal safeguards and the pending Section 301 process leave the agreement vulnerable to policy changes.",
+   "link": "https://www.livemint.com/economy/winwin-for-india-and-us-but-structural-caveats-remain-11797344908489.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxODY1OC5lY2U",
+   "date": "2026-12-16",
+   "title": "Cabinet revises circle rates by up to 20%, plans colony-wise survey",
+   "summary": "Circle rate for agricultural land also raised from ₹53 lakh to ₹2 crore per acre; aim to bring the govt. valuation of properties closer to their actual market value, says CM Gupta",
+   "link": "https://www.thehindu.com/news/cities/Delhi/cabinet-revises-circle-rates-by-up-to-20-plans-colony-wise-survey/article71818658.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTg5OTMuZWNl",
+   "date": "2026-12-16",
+   "title": "First verify the complainant’s credentials, establish the authenticity, says U.P. guidelines on complaints against school, teachers",
+   "summary": "Opposition Congress hit out over the circular, alleging the decision will weaken transparency mechanism in the school education",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/first-verify-the-complainants-credentials-establish-the-authenticity-says-up-guidelines-on-complaints-against-school-teachers/article71818993.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNzkyMy5lY2U",
+   "date": "2026-12-16",
+   "title": "Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights",
+   "summary": "Protesters demand reservation, land rights; State government forms panel to look into demands; Minister blames Congress for the incident; Opposition seeks Chief Minister Vishnu Deo Sai’s resignation",
+   "link": "https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTk2NzYuZWNl",
+   "date": "2026-12-16",
+   "title": "Climate’s impact on seasonal migration in Maharashtra",
+   "summary": "As the climate crisis intensifies, seasonal migration may become more pronounced, making it increasingly urgent for both traditional destinations and emerging ones, including cities and industrial zones, to recognise migrant workers’ climate vulnerabilities",
+   "link": "https://www.thehindu.com/opinion/op-ed/climates-impact-on-seasonal-migration-in-maharashtra/article71819676.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE5MjU0LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy",
+   "summary": "CM presents M.S. Subbulakshmi Award instituted by The Hindu to veena exponent Jayanthi Kumaresh; music is an integral part of State’s identity and heritage, says Music Academy president N. Murali",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIwMDM0LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Trump defends Russia stance, says ‘here to make peace’",
+   "summary": "Trump added that his relationship with Putin is ‘a positive, not a negative’",
+   "link": "https://www.thehindu.com/news/international/trump-defends-russia-stance-says-here-to-make-peace/article71820034.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIwMDMxLmVjZQ",
+   "date": "2026-12-16",
+   "title": "Russian missile attack on Kyiv kills seven: Mayor Vitali Klitschko mayor",
+   "summary": "He reported ‘damage to essential infrastructure’ and heating cuts in two districts",
+   "link": "https://www.thehindu.com/news/international/russian-missile-attack-on-kyiv-kills-seven-mayor/article71820031.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxOTkwMS5lY2U",
+   "date": "2026-12-16",
+   "title": "Trump administration cites national security in asking appeals court to lift blocks on arch",
+   "summary": "In the meandering filing that read like one of the president's Truth Social posts, the government noted that Washington is ‘the only great Capital, and one of the few Cities, which does not have a Triumphal Arch,’",
+   "link": "https://www.thehindu.com/news/international/trump-administration-cites-national-security-in-asking-appeals-court-to-lift-blocks-on-arch/article71819901.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTk4OTkuZWNl",
+   "date": "2026-12-16",
+   "title": "Trump says Turkey will receive F-35 warplanes ‘quickly’",
+   "summary": "The United States kicked Turkey out of the F-35 program in 2019 over Ankara's decision to purchase the Russian S-400 air defense system two years earlier",
+   "link": "https://www.thehindu.com/news/international/trump-says-turkey-will-receive-f-35-warplanes-quickly/article71819899.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxODQ5MS5lY2U",
+   "date": "2026-12-16",
+   "title": "Stress test: on India and the Azure outage",
+   "summary": "India must adopt a mixed-ownership computing economy",
+   "link": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "FZEhscWJtMVRWVFJuP29jPTU",
+   "date": "2026-12-16",
+   "title": "Nipah in Telangana: Is the virus spreading and forming new hotspots?",
+   "summary": "Nipah in Telangana: Is the virus spreading and forming new hotspots? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVM3RGkyVFB0TDh3TWt2TEY3VkIyaFlaeDZaNEV4LVM4N09mTVgzQzUtN051dGpMdHJ0TnZBZTlQd2xKME9xbVc2Y181Z0hfdlpJZ3JGRmRxMTdDeUdRQkZvc2gwckZYZFpqU3o0TnRKNGx1V3Z2ZVFrQ2FiZ2RWcjI5aXYxZUc5RUM2ZWYzeWFPZ254T1JreHVxUk1VdllVSFNrLWZmWnpjZ1pZNTFN0gG2AUFVX3lxTE1LdXBULXRiQUt5WkV2a3Z1bHRIaWV1d3kyb2lyWEYta0xRTmpQUkpMRWhNUzNCTDNaT25kRk9OY0JzNU1qR29hQmhjQl9VOVZWQ2lfNi1LU0VRdkVYdFhGN1FnNXZBN3pHOXZZc1FlZTk4UERTQnNTNGVRUTlWZUpuWll3bHJXekNLY0lxY2tlWU1xdnJtV0hma29ESE0zOHMwdjNhNU9UdjFXVUZEdHlqbm1TVTRn?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "VEpOTTFKcFEyTjBRUT9vYz01",
+   "date": "2026-12-16",
+   "title": "50 years before West Bengal, how India’s worst mining disaster caused 375 deaths in Chasnala",
+   "summary": "50 years before West Bengal, how India’s worst mining disaster caused 375 deaths in Chasnala The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdm5JWFc2azR2eGhhdzIyMHVYLTZfYTBmMjJaVTloR0xrQ24zOGRXYkVaUlVRNE1iTlo5S0YyNW56Q0c0S1ozVTZXQTlsOXJValdia3NTRGtpdHlDNEI0NVNnUjVYSUJjZWN6SHBrLVF0N09PTEZmNmVRYi04RUJiZlpubW1nUnN1MnRxeF9nRy1ieUJwdlE4RUtnd3ZSU0EzVTNlT0JwVlp5ZmpNMG93eldYLXU4alnSAb4BQVVfeXFMT3dTSE1LWUFjWnA3Rks5QnU5VFZZTjU4TElxUW1QNXVoUHRhX1ZlYmo5VnNBdmtaSkVUZXpJMWhtUlpZemNyRFh2T1NSQzNzVmoxYXo5bzBoZjNLQ2M0eHFfUlZ6QmxBUWw4alp3aFNxY01BTlU5Z1Z4TWE3bDVMd3lmWlBheHJYWHhmNlRwbDJYUTUyX285WjQ3WFBXcy05MXk4WXEycGNuVF9OSWE0cHRqYkoyMTJNM1JpQ2N0QQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "E3OTcyOTk1NzgzMDMuaHRtbA",
    "date": "2026-12-15",
@@ -63,6 +400,27 @@
    "important": true
   },
   {
+   "id": "ydGljbGU3MTgxNjgxNS5lY2U",
+   "date": "2026-12-15",
+   "title": "U.S. space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "summary": "Experts expressed alarm at how quickly the discovery of a single crack ‌in commonly deployed software could escalate into a global cybercrime spree",
+   "link": "https://www.thehindu.com/news/international/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/article71816815.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Science & Technology",
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
    "id": "cnRpY2xlNzE4MTUyMjguZWNl",
    "date": "2026-12-15",
    "title": "Thirupparankundram deepam lit without obstructing worshippers at dargah, SC told",
@@ -116,6 +474,25 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "xNzk3MzIwNTQ2MDAyLmh0bWw",
+   "date": "2026-12-15",
+   "title": "Textiles, apparel, gems and jewellery eye gains from US trade deal",
+   "summary": "Lower tariffs could help Indian exporters regain lost ground in the US market and compete with suppliers such as China, Vietnam, Bangladesh, Thailand, Italy, Belgium and Israel, but the extent of the gains will depend on product-specific concessions and implementation.",
+   "link": "https://www.livemint.com/economy/india-us-trade-deal-textiles-apparel-gems-jewellery-gains-china-vietnam-bangladesh-lower-tariffs-11797320546002.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 4,
    "important": false
@@ -278,6 +655,81 @@
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV0FiNllNamxZTXJoMExrazFzbGxPR0lYZ2U2OXhTTTZzTW1oVkRmXy0tckVtZWZYdzROa1pYa2x0OFNzaFYySjliR0E0ZmNPcUNZLUItLTRQNGM0MUhWR1VLN1M2MXBiRUd2ZXhMa0ROT09jRmJkSjJ2WWtEMmNvRVRBUE52ZVVSMnoyNHVodjJpTjQ3dDJ0cEhxd3lRX3EybzhyZFp5YzlPemNlTUl3LTFkU3JLZkswOFprb3NlOXdTNmkyb1FDZlNyZ1JIVngybFBGQ3JweUxYZjdHN3hjR2d30gHoAUFVX3lxTE9fdnN5M0JfRlhvUi1IYnNySklEXzFXVE1UeXZEUHhVZVF1akhwVHEyMllsTDRwT2xsTVVJX0lsR255akZuQnJhNTZGSl9tZ251T0JRZGdNT185T3VTV293dWUwbGNrQklPMi1pVE8yQUhlTmdCVHNNU0VBb3lDQ2Q1SVFUX1RVX05oMDRja0pSdXBBREVOV2NBdHE3TzUzd3ozT2cwWGtuSkpKMmxsOTRpSC0xSmVsbjU4TmRGUzFLMmo5dXR5SnFGMU9kYmYyZkpyR0JwTnpKeWRkMlNsdnpiazZKX1dtbkc?oc=5",
    "source": "Indian Express",
    "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE2OTkzLmVjZQ",
+   "date": "2026-12-15",
+   "title": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February",
+   "summary": "The new joint statement on the deal and supporting documents by the Commerce Ministry show the latest version of the interim trade deal does not differ in substance from what was agreed in February 2026",
+   "link": "https://www.thehindu.com/business/Economy/india-us-deal-moves-forward-but-tariffs-not-set-and-other-terms-largely-the-same-as-in-february/article71816993.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "E3OTczNDc2NDY3MzMuaHRtbA",
+   "date": "2026-12-15",
+   "title": "India, EU to formally sign FTA in Brussels on 16 December",
+   "summary": "The India-EU free trade agreement, due to be formally signed in Brussels, would connect markets of about 2 billion people. It promises zero-duty access for many Indian exports, particularly labour-intensive goods.",
+   "link": "https://www.livemint.com/economy/india-eu-formally-sign-fta-brussels-16-december-11797347646733.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "xNzk3MzMzNzUyMjE1Lmh0bWw",
+   "date": "2026-12-15",
+   "title": "Jobless rate falls second month in a row, 4.7% in Nov from 4.9% of Oct",
+   "summary": "India’s unemployment rate fell to 4.7% in November from 4.9% in October, with joblessness easing across rural and urban areas. Rising labour force participation, particularly among women, points to improving employment conditions, though joblessness was flat year-on-year.",
+   "link": "https://www.livemint.com/economy/unemployment-rate-plfs-rural-urban-nso-mospi-economy-data-11797333752215.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "MTc5NzMxNzU1OTMzOC5odG1s",
+   "date": "2026-12-15",
+   "title": "India's trade deal with US may lift exports, bolster growth outlook",
+   "summary": "The interim US trade deal could improve Indian exporters’ competitiveness through lower tariffs and greater certainty, potentially encouraging investment and job creation. However, the agreement is not yet in force, and its impact will depend on final terms and implementation",
+   "link": "https://www.livemint.com/economy/india-us-trade-deal-lift-exports-growth-outlook-export-competitiveness-job-creation-investment-final-terms-11797317559338.html",
+   "source": "Mint",
+   "section": "Economy",
    "topics": [
     "Economy"
    ],
@@ -655,6 +1107,150 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTk1MDIuZWNl",
+   "date": "2026-12-15",
+   "title": "Encounter with elephants killed 89 people in Assam in 2026",
+   "summary": "Forest Minister Jayanta Mallabaruah says 1,809 houses were damaged in human-elephant conflicts",
+   "link": "https://www.thehindu.com/news/national/assam/encounter-with-elephants-killed-89-people-in-assam-in-2026/article71819502.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE5MjQyLmVjZQ",
+   "date": "2026-12-15",
+   "title": "BJP using delimitation for political gains, alleges Congress MP",
+   "summary": "Jebi Mather says proposed changes could undermine federalism and parliamentary representation",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-using-delimitation-for-political-gains-alleges-congress-mp/article71819242.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE4NDc5LmVjZQ",
+   "date": "2026-12-15",
+   "title": "EU lawmakers push for broader weakening of emission targets for cars",
+   "summary": "Under pressure from an industry facing fierce competition from China, the commission suggested last year that the envisaged 100% cut in tailpipe emissions by 2035 be lowered to 90%, opening the door to the continued sale of some polluting vehicles.",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/eu-lawmakers-push-for-broader-weakening-of-emission-targets-for-cars/article71818479.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE3NjYwLmVjZQ",
+   "date": "2026-12-15",
+   "title": "Three, including Bangladeshi national, held for allegedly smuggling SIM cards to aid Pakistani intelligence",
+   "summary": "The agency suspects these SIM cards may have been used to transmit classified details regarding the Indian Air Force and the Indian Navy",
+   "link": "https://www.thehindu.com/news/national/threeincluding-bangladeshi-nationalheld-for-allegedly-smuggling-sims-to-aid-pakistani-intelligence/article71817660.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTcxMDEuZWNl",
+   "date": "2026-12-15",
+   "title": "Three Russian workers at nuclear plant die in Bangladesh: police",
+   "summary": "Mohammad Asadur Rahman, officer-in-charge of the local Ishwardi police station, said the three deaths were reported over the last 10 days from Rooppur village",
+   "link": "https://www.thehindu.com/news/international/russian-workers-at-nuclear-plant-die-in-bangladesh-says-police/article71817101.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE3MDE4LmVjZQ",
+   "date": "2026-12-15",
+   "title": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
+   "summary": "Vietnam has emerged in the past decade as a major trading partner for the U.S.",
+   "link": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxODM3Ny5lY2U",
+   "date": "2026-12-15",
+   "title": "India’s ‘sustained comparative advantage’ to remain even if U.S. changes base tariffs: Commerce Secretary",
+   "summary": "Commerce Secretary Rajesh Agrawal said that the U.S. is still finalising its tariff structure and is implementing executive tariffs over and above the most-favoured nation (MFN) tariffs that all trading countries implement",
+   "link": "https://www.thehindu.com/business/Economy/indias-sustained-comparative-advantage-to-remain-even-if-us-changes-base-tariffs-commerce-secretary/article71818377.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "T01GQkNjM1pxVjJVMT9vYz01",
+   "date": "2026-12-15",
+   "title": "Despite past failures, why new satellite matters for India’s homegrown GPS ‘NavIC’",
+   "summary": "Despite past failures, why new satellite matters for India’s homegrown GPS ‘NavIC’ The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUdab3JyQ1hRME9Rakg2WXNPR1BZWUM5ZFlzaUNNUHRvalA1eWxnbUEwS3RVYkw2STd5NzFWYmxST2Fkd3liOHlrcFVwcDVMMUd5SHhNOHBMc0hCc0tfdVRpUUU0T2lxVW5GUjEwcTl0SkdRX1ZIY0M2UGhkWXlUamMxeUNGb0RIdmtRbER6WWFEcXo2eUxTOVlHdUpwU1BFN0tXaTExcWdoeEl2TzJjc2hmenNMOUROY2fSAcABQVVfeXFMTmRwZks5ak9kaHd1Xzg3ODlFeXRCZjVHVDIxOHNMVkctckJlRTFVYlZDb2s5SjNCb1c2WGd0T202N25RZjl0UFMzNEs2TzhEc1hlRE5GSjB3ZWRheElUcjduUDF1RHZUU3ZUQUs2NWd5S1ZPUy12ZDdMUGV5ZVl6U2R3b3d5cFRuNlk2S0RBS2V2RGluZUllQUR3S3JiRWVxemRRUW1vZWZTWVNPcTJDc3FuTzg1dEJOMFBCc3ZqV2U1?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
