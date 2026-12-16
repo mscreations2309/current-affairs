@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-16T12:21:33.818Z",
+ "updated": "2026-12-16T21:42:19.000Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxODIzNzkyLmVjZQ",
+   "date": "2026-12-17",
+   "title": "‘BJP attempting to fulfil its political agenda by linking delimitation with 33% reservation for women’",
+   "summary": "Even if the people of the southern States vote against the BJP, the party could come to power solely on the basis of the seats from the northern States, says CPI(M) leader",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/bjp-attempting-to-fulfil-its-political-agenda-by-linking-delimitation-with-33-reservation-for-women/article71823792.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjM0MjEuZWNl",
+   "date": "2026-12-17",
+   "title": "Draft a policy providing separate quota for transpersons in public employment, HC tells T.N. govt.",
+   "summary": "Justice B. Pugalendhi says transpersons continued to face discrimination and social exclusion on account of their gender identity",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/draft-a-policy-providing-separate-quota-fortranspersonsin-public-employment-hc-tells-tn-govt/article71823421.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI0MjI0LmVjZQ",
+   "date": "2026-12-17",
+   "title": "CRPF operationalises drone training laboratory in Manipur",
+   "summary": "Manipur armed groups using drones to track movement of rival ethnic groups and security forces",
+   "link": "https://www.thehindu.com/news/national/manipur/crpf-operationalises-drone-training-laboratory-in-manipur/article71824224.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyMzYwMy5lY2U",
+   "date": "2026-12-17",
+   "title": "Will send legal notice to Akhilesh for OBC reservation post, says Suvendu",
+   "summary": "Akhilesh Yadav has said that the WB govt has brought OBC reservation from 17 % to 7 %",
+   "link": "https://www.thehindu.com/news/national/west-bengal/will-send-legal-notice-to-akhilesh-for-obc-reservation-post-says-suvendu/article71823603.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjM4OTguZWNl",
+   "date": "2026-12-17",
+   "title": "Supreme Court asks ECI to examine if new ID cards endanger welfare benefits of re-enrolled voters in Delhi",
+   "summary": "SC extends deadline for submission of enumeration forms for deleted electors to December 31",
+   "link": "https://www.thehindu.com/news/national/supreme-court-asks-eci-to-examine-if-new-id-cards-endanger-welfare-benefits-of-re-enrolled-voters-in-delhi/article71823898.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "cnRpY2xlNzE4MTg2MjUuZWNl",
    "date": "2026-12-16",
@@ -57,11 +148,68 @@
    "important": true
   },
   {
+   "id": "cnRpY2xlNzE4MjQ0MTEuZWNl",
+   "date": "2026-12-16",
+   "title": "World leaders chart own course, expose rifts with Trump at G-20",
+   "summary": "Canada, Brazil and Mexico announce plans for closer cooperation on trade and critical minerals; leaders criticise G-20 agenda for ignoring climate change; Finland seeks safeguards on AI technology; Trump and Xi hold talks over private dinner",
+   "link": "https://www.thehindu.com/news/international/world-leaders-chart-own-course-expose-rifts-with-trump-at-g-20/article71824411.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Science & Technology",
+    "Geography & Disasters",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1",
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
    "id": "ydGljbGU3MTgyMTQyOC5lY2U",
    "date": "2026-12-16",
    "title": "Trump open to AI guardrails, but only with China as other leaders voice concerns",
    "summary": "The United States and China — by far the world's biggest AI powers — have agreed to pursue some form of cooperation on artificial intelligence, but so far without any breakthroughs",
    "link": "https://www.thehindu.com/news/international/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns/article71821428.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODI0MjAyLmVjZQ",
+   "date": "2026-12-16",
+   "title": "Collegium recommends Chief Justice of Punjab and Haryana High Court Ashwani Mishra’s elevation as Supreme Court judge",
+   "summary": "If the elevation of Punjab and Haryana High Court Chief Justice Ashwani Kumar Mishra is cleared, the Supreme Court’s judicial strength will increase to 37",
+   "link": "https://www.thehindu.com/news/national/collegium-recommends-chief-justice-of-punjab-and-haryana-high-court-ashwani-mishras-elevation-as-supreme-court-judge/article71824202.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODIzNDMyLmVjZQ",
+   "date": "2026-12-16",
+   "title": "Four U.S. states sue American, Chinese AI giants, demand independent safety oversight",
+   "summary": "The ⁠lawsuit comes after U.S. President Donald Trump rejected international oversight of AI at the G20 summit this week",
+   "link": "https://www.thehindu.com/news/international/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/article71823432.ece",
    "source": "The Hindu",
    "section": "International",
    "topics": [
@@ -141,6 +289,59 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODE2ODM4LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Supreme Court tells judges to avoid sweeping comments on religion, communities",
+   "summary": "Three-judge Bench headed by CJI Surya Kant says it will invoke Article 142 to remove comments in a Madras High Court judgment hurtful to the Christian community",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/sc-tells-judges-to-avoid-sweeping-comments-on-religion-communities/article71816838.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjMzODMuZWNl",
+   "date": "2026-12-16",
+   "title": "Collective failure: on the Donald Trump-hosted G-20 summit",
+   "summary": "The United States turned the G-20 summit into a show of unilateral, brute force",
+   "link": "https://www.thehindu.com/opinion/editorial/collective-failure-on-the-donald-trump-hosted-g-20-summit/article71823383.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "MTc5NzQyODI5MTAyNC5odG1s",
+   "date": "2026-12-16",
+   "title": "The 17% edge: EU trade deal has a leg-up for labour-intensive exports from India",
+   "summary": "The elimination of import duties of up to 17% will help Indian textile, leather and jewellery exporters compete with rivals such as Bangladesh, Vietnam and China, opening up growth opportunities in three European markets collectively valued at over $500 billion.",
+   "link": "https://www.livemint.com/economy/indiaeu-fta-to-boost-textiles-gems-and-jewellery-leather-exports-11797428291024.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 4,
    "important": false
@@ -392,6 +593,120 @@
     "Economy"
    ],
    "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIzNDUwLmVjZQ",
+   "date": "2026-12-16",
+   "title": "Second diving support craft delivered to Navy at Visakhapatnam",
+   "summary": "According to the Defence Ministry, the vessel will augment the Eastern Naval Command’s capabilities in underwater maintenance, inspection and salvage operations",
+   "link": "https://www.thehindu.com/news/national/second-diving-support-craft-delivered-to-navy-at-visakhapatnam/article71823450.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNDI1MC5lY2U",
+   "date": "2026-12-16",
+   "title": "Russia hits Ukraine with deadly strikes despite start of prisoner swap",
+   "summary": "The ballistic missile barrage on Tuesday (December 15, 2026) night also wounded 12 people and disrupted heating supplies in parts of Kyiv, the city’s mayor said, as temperatures fell below zero",
+   "link": "https://www.thehindu.com/news/international/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap/article71824250.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNDIwMy5lY2U",
+   "date": "2026-12-16",
+   "title": "Russia a growing threat to the West: Danish military intelligence",
+   "summary": "The agency warned in particular of “destructive cyberattacks with serious consequences for essential societal functions, and acts of sabotage posing a high risk of injury”",
+   "link": "https://www.thehindu.com/news/international/russia-a-growing-threat-to-the-west-danish-military-intelligence/article71824203.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI0MjI5LmVjZQ",
+   "date": "2026-12-16",
+   "title": "China, U.S. agree to cooperate on chips in Xi-Trump talks",
+   "summary": "The two countries should respect each other’s core interests and major concerns, and “remain committed to their constructive relationship of strategic stability”, Xinhua quoted Chinese President Xi Jinping as saying",
+   "link": "https://www.thehindu.com/news/international/china-us-agree-to-cooperate-on-chips-in-xi-trump-talks/article71824229.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyMzQ5Ny5lY2U",
+   "date": "2026-12-16",
+   "title": "India has protected itself from future policy & tariff changes in both EU and U.S. deals",
+   "summary": "The EU is currently in the process of framing or implementing several environmental measures that could affect trade in the future, while the U.S. still has to finalise its baseline tariffs",
+   "link": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgwNzI2OS5lY2U",
+   "date": "2026-12-16",
+   "title": "A smartphone, AI, and a potential rural eye-care revolution in the works",
+   "summary": "A device developed by researchers at Johns Hopkins University and Aravind Eye Hospital could help community health workers screen patients in remote areas, allowing doctors to assess eye conditions without requiring every patient to travel to a hospital",
+   "link": "https://www.thehindu.com/sci-tech/health/a-smartphone-ai-and-a-potential-rural-eye-care-revolution-in-the-works/article71807269.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
     "GS-3"
    ],
    "score": 3,
@@ -913,6 +1228,169 @@
    "gs": [
     "GS-3",
     "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjM1OTQuZWNl",
+   "date": "2026-12-16",
+   "title": "Andhra Pradesh govt. explores ways to increase Floor Space Index in Amaravati",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/cities/Vijayawada/andhra-pradesh-govt-explores-ways-to-increase-floor-space-index-in-amaravati/article71823594.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyMzU2My5lY2U",
+   "date": "2026-12-16",
+   "title": "Mega Parent-Teacher Meeting 5.0 to be held across Andhra Pradesh on December 22",
+   "summary": "Awareness sessions to cover exam stress, bullying, child safety and dangers of drug abuse; students to explain responsible use of AI to their parents",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/mega-parent-teacher-meeting-50-to-be-held-across-andhra-pradesh-on-december-22/article71823563.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIzNzM2LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Karnataka government signs ₹2,500-crore MoU with Asian Development Bank for higher education sector",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-government-signs-2500-crore-mou-with-asian-development-bank-for-higher-education-sector/article71823736.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI0MTA5LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Karnataka seeks fair allocation of water to drought-prone areas under river linking projects",
+   "summary": "Karnataka has made a fervent plea to the Centre to ensure a fair allocation of water to drought-prone regions under the proposed river-linking projects as Karnataka has the largest extent of drought-prone land in the country next only to Rajasthan",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-seeksfair-allocation-of-water-to-drought-prone-areas-under-river-linking-projects/article71824109.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNDE5MS5lY2U",
+   "date": "2026-12-16",
+   "title": "Pakistan military says 10 civilians killed in militant attack",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/international/pakistan-military-says-10-civilians-killed-in-militant-attack/article71824191.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyMzM1NS5lY2U",
+   "date": "2026-12-16",
+   "title": "Several labour-surplus Indian sectors to see immediate duty-free access under EU FTA",
+   "summary": "The India-EU FTA will see the immediate removal of duties on 90.7% of the value of what India exports to the EU and 30% of what the EU exports to India",
+   "link": "https://www.thehindu.com/business/Economy/several-labour-surplus-indian-sectors-to-see-immediate-duty-free-access-under-eu-fta/article71823355.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "bVpRTUZCM01FVnRVUT9vYz01",
+   "date": "2026-12-16",
+   "title": "India-EU FTA: Five takeaways from India’s three trade agreements in one week",
+   "summary": "India-EU FTA: Five takeaways from India’s three trade agreements in one week The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVlIzeGFWYzhGQ0RXWjF3Zl9GNERpMDU0NndzT0N6eDVjbTd0TDZPVWhnemoxOWV0ZkN0OEFYRnBOQkNtZGQzcy1uNjlCSnlGWTYtYVIxWS1FNHFySjhGdGZEOWdSSFdQcGlKOWlzYUllVlBSRVhXcEx6aTk2ck5nQTlCenZtOUUzczBkMWdQS1JicklXSHNUVzhGTUQ4WkFQOW5fektoYUFUUWVPX0MyUGtpUlN4Rk5iRGg4ZFozdzXSAccBQVVfeXFMUHB4YzJNOWpuVnFlNUhEUHpoQ3ZaTEg0aTZDa3hlLVI1ZUhmeE4yQVVHVDByY1RPdnhRY0N1aUVaYk1JdHJxNmQ5VU84c24zMXNJU1Jsazg1N1BLTDJzak8yLWlUMmZSZXVpNEdEaUJFNjBjUWY5eDg3Z21PY1JnYUlkeEVVOEp1NWJ3YWFiQzBEbVZEUnNQdXdBQThJWDFDZ2ZUdUZFNWVDVkFGS1A0QzVEdFdUTGsycHcwcG9famZQMFB3MEVtUQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "xNzk3NDM1NzEwOTIzLmh0bWw",
+   "date": "2026-12-16",
+   "title": "US bond market is flashing a weaker recession warning: Should the global economy be concerned? | Explained",
+   "summary": "The US Treasury yield curve has flattened sharply, reviving concerns about a possible economic slowdown. However, questions over its predictive reliability, changing market dynamics and resilient economic indicators suggest a US recession is not imminent.",
+   "link": "https://www.livemint.com/economy/us-bond-market-is-flashing-a-weaker-recession-warning-should-the-global-economy-be-concerned-explained-11797435710923.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "xNzk3NDM0NDIyNTgwLmh0bWw",
+   "date": "2026-12-16",
+   "title": "India, EU sign free trade agreement to reduce dependence on China, US",
+   "summary": "The two sides held on-and-off negotiations for almost 20 years, concluding talks on what some called “the mother of all deals” in January.",
+   "link": "https://www.livemint.com/economy/india-eu-free-trade-agreement-fta-11797434422580.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
