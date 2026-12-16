@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:08:30.211Z",
+ "updated": "2026-12-16T12:21:33.818Z",
  "items": [
   {
    "id": "cnRpY2xlNzE4MTg2MjUuZWNl",
@@ -19,6 +19,131 @@
    ],
    "score": 8,
    "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODIyMjExLmVjZQ",
+   "date": "2026-12-16",
+   "title": "Why does a Constitution Amendment Bill have a different number from the Act it becomes?",
+   "summary": "Bills can also lapse when the Lok Sabha is dissolved, if they are pending in that House or have been passed by it but remain pending in the Rajya Sabha",
+   "link": "https://www.thehindu.com/news/national/why-does-a-constitution-amendment-bill-have-a-different-number-from-the-act-it-becomes/article71822211.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODE3MDY4LmVjZQ",
+   "date": "2026-12-16",
+   "title": "A new TB vaccine, persistent health threats",
+   "summary": "On a new tuberculosis vaccine trial in India, infections, children’s online safety and mental health, food safety, new research on chronic diseases and more",
+   "link": "https://www.thehindu.com/sci-tech/health/health-matters-a-new-tb-vaccine-persistent-health-threats/article71817068.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTgyMTQyOC5lY2U",
+   "date": "2026-12-16",
+   "title": "Trump open to AI guardrails, but only with China as other leaders voice concerns",
+   "summary": "The United States and China — by far the world's biggest AI powers — have agreed to pursue some form of cooperation on artificial intelligence, but so far without any breakthroughs",
+   "link": "https://www.thehindu.com/news/international/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns/article71821428.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODIyMTU5LmVjZQ",
+   "date": "2026-12-16",
+   "title": "TMC moves 21 fresh disqualification petitions against rebel MPs, Kirti Azad",
+   "summary": "The party has sought action against the 20 MPs who had earlier announced merger with the little-known NCPI, as well as Mr. Azad for defying the party whip on the Constitution amendment Bill related to delimitation",
+   "link": "https://www.thehindu.com/news/national/west-bengal/tmc-moves-21-fresh-disqualification-petitions-against-rebel-mps-kirti-azad/article71822159.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIxNDA3LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Attappady infant deaths due to UDF's ‘apathy’ toward tribal welfare, says Pinarayi Vijayan",
+   "summary": "Keralam Opposition Leader accuses State govt of 'systematically depriving' Attappady of essential healthcare infrastructure that cater to pregnant women, lactating mothers and infants",
+   "link": "https://www.thehindu.com/news/national/kerala/pinarayi-vijayan-says-attapady-infant-deaths-due-to-udfs-apathy-toward-tribal-welfare/article71821407.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIxMzk0LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Maldives, Bangladesh discuss revitalising SAARC",
+   "summary": "Maldives’s role in an effort to revive the grouping is significant, given the archipelago’s cordial ties with India and close ties with both, Bangladesh and Pakistan",
+   "link": "https://www.thehindu.com/news/international/presidents-of-maldives-bangladesh-discuss-revitalising-saarc/article71821394.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIwNzU5LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Trump deepens Zelenskyy rift as Ukraine war hijacks G20 summit; pushes to hold elections in Ukraine",
+   "summary": "“I believe that Putin wants to make a deal; I don’t believe that Zelenskyy wants to make a deal. Now, I may be wrong, but I just don’t believe it,” says Donald Trump",
+   "link": "https://www.thehindu.com/news/national/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit-pushes-to-hold-elections-in-ukraine/article71820759.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
   },
   {
    "id": "ydGljbGU3MTgxODA1My5lY2U",
@@ -124,6 +249,150 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjIzNjYuZWNl",
+   "date": "2026-12-16",
+   "title": "200 SC paddy farmers in Keralam’s Kuttanad get support under AICRIP",
+   "summary": "The scheme aims at improving paddy production and livelihoods among Scheduled Caste rice farmers",
+   "link": "https://www.thehindu.com/news/national/kerala/200-sc-paddy-farmers-in-keralams-kuttanad-get-support-under-aicrip/article71822366.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyMTg2MC5lY2U",
+   "date": "2026-12-16",
+   "title": "Former Karnataka CM Siddaramaiah demands implementation of caste census",
+   "summary": "The former Chief Minister, during whose term Mr. Naik led -Commission was tasked to undertake the survey, said it has to be implemented because it is the commitment of the party and the government.",
+   "link": "https://www.thehindu.com/news/national/karnataka/former-karnataka-cm-siddaramaiah-demands-implementation-of-caste-census/article71821860.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIyMDIyLmVjZQ",
+   "date": "2026-12-16",
+   "title": "Keralam govt announces major development package for Attappady tribal region",
+   "summary": "Chief Minister V.D. Satheesan says government will implement a coordinated drive in Attappady to tackle persistent malnutrition among pregnant women and children",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-announces-major-development-package-for-attappady-tribal-region/article71822022.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIxNTUzLmVjZQ",
+   "date": "2026-12-16",
+   "title": "Manipur CM inspects Myanmar border fencing work",
+   "summary": "Six Kuki organisations had opposed Yumnam Khemchand Singh’s visit to Churachandpur district because of the unresolved issues affecting the community",
+   "link": "https://www.thehindu.com/news/national/manipur-cm-inspects-myanmar-border-fencing-work/article71821553.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTcwNTUuZWNl",
+   "date": "2026-12-16",
+   "title": "Professionals providing consensual healthcare to transgenders must not face coercive action: SC",
+   "summary": "The petitioners, who include transgender rights activists, said the 2026 Amendment Act veered away from the Supreme Court’s own 2014 NALSA judgement that identity was determined by the person",
+   "link": "https://www.thehindu.com/news/national/professionals-providing-consensual-healthcare-to-transgenders-must-not-face-coercive-action-sc/article71817055.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjExNjIuZWNl",
+   "date": "2026-12-16",
+   "title": "G-20 leaders adopt Doral Declaration; urge deregulation, freer trade and counter-terrorism action",
+   "summary": "Hosted by the U.S. President Donald Trump, the Declaration praises the U.S. host year’s “back-to-basics approach” and frames the G-20 around growth, stability, and practical cooperation",
+   "link": "https://www.thehindu.com/news/international/g-20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action/article71821162.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxOTc4NC5lY2U",
+   "date": "2026-12-16",
+   "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
+   "summary": "The space agency said that the test conducted in Sheopur, Madhya Pradesh, was the first time that a two-stage reefing configuration was introduced in a parachute system in India",
+   "link": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "E3OTczOTg3NTAyNTUuaHRtbA",
+   "date": "2026-12-16",
+   "title": "Mint Explainer: Will food inflation stay high through 2027?",
+   "summary": "A weaker kharif harvest, subdued rabi sowing, and the prospect of a prolonged El Niño could keep food supplies under pressure, even as the government takes steps to cool prices.",
+   "link": "https://www.livemint.com/economy/will-food-inflation-stay-high-through-2027-el-nino-mint-explainer-11797398750255.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -334,6 +603,316 @@
    ],
    "gs": [
     "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIyNDQ1LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Punjab Congress leader shot dead in Chandigarh",
+   "summary": "The attackers allegedly fired at him from a car, after which he was taken to the Post-Graduate Institute of Medical Education and Research, where doctors declared him dead",
+   "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyMjE2OS5lY2U",
+   "date": "2026-12-16",
+   "title": "Supreme Court seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired",
+   "summary": "The Supreme Court also expressed concern over visually impaired persons being required to physically visit banks or LPG agencies for completing KYC formalities when others could access such services digitally",
+   "link": "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIxOTIzLmVjZQ",
+   "date": "2026-12-16",
+   "title": "Telangana Power Dept uses tools to measure agricultural borewell water levels, help farmers select suitable crops",
+   "summary": "The tool, with a cable and probe, is dropped into the well casing. It triggers a buzzer upon reaching the groundwater surface",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-power-dept-uses-tools-to-measure-agricultural-borewell-water-levels-help-farmers-select-suitable-crops/article71821923.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIyMDY4LmVjZQ",
+   "date": "2026-12-16",
+   "title": "India-U.S. interim trade pact will help Andhra Pradesh exporters, says CII",
+   "summary": "Chilli farmers in Guntur, mango growers in Chittoor and cashew growers in Srikakulam stand to gain from the pact",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/india-us-interim-trade-pact-will-help-andhra-pradesh-exporters-says-cii/article71822068.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyMjIwMi5lY2U",
+   "date": "2026-12-16",
+   "title": "Depts should reach their expenditure targets for 2026-27 fiscal: Telangana Deputy CM",
+   "summary": "Finance dept asked to focus on augmenting non-tax revenue",
+   "link": "https://www.thehindu.com/news/national/telangana/depts-should-reach-their-expenditure-targets-for-2026-27-fiscal-telangana-deputy-cm/article71822202.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIxNjY2LmVjZQ",
+   "date": "2026-12-16",
+   "title": "Nilgiri Documentation Centre seeks halt of Eco Park works at Ooty race course",
+   "summary": "In an urgent appeal sent to Tamil Nadu Chief Minister C. Joseph Vijay ahead of his proposed visit to The Nilgiris on December 18, it said the 55-acre open space was crucial for the town's environmental balance and disaster management.",
+   "link": "https://www.thehindu.com/news/cities/Coimbatore/nilgiri-documentation-centre-seeks-halt-of-eco-park-works-at-ooty-race-course/article71821666.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjE4OTguZWNl",
+   "date": "2026-12-16",
+   "title": "Kuvempu University to host two-day conference on human-elephant conflict",
+   "summary": "The conference has been convened in view of the human-elephant conflict in Hassan, Chikkamagaluru district and other parts of Karnataka",
+   "link": "https://www.thehindu.com/news/national/karnataka/kuvempu-university-to-host-two-day-conference-on-human-elephant-conflict/article71821898.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIxNTY5LmVjZQ",
+   "date": "2026-12-16",
+   "title": "PM must answer for growing outrage among tribals in Chhattisgarh: Kharge",
+   "summary": "\"The rights of Adivasis are not some form of government charity; they are their fundamental entitlements, guaranteed by the Constitution,\" Congress president Mallikarjun Kharge said",
+   "link": "https://www.thehindu.com/news/national/pm-must-answer-for-growing-outrage-among-tribals-in-chhattisgarh-kharge/article71821569.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MTkwMDkuZWNl",
+   "date": "2026-12-16",
+   "title": "Bihar Congress passes unanimous resolution to end 30-year-old alliance with RJD",
+   "summary": "Those who supported the Bill and stood with the BJP are enemies of Dalits, the backward classes, the extremely backward classes, minorities, and the poor, says Rajya Sabha MP Randeep Singh Surjewala",
+   "link": "https://www.thehindu.com/news/national/bihar/bihar-congress-passes-unanimous-resolution-to-end-30-year-old-alliance-with-rjd/article71819009.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjEzMzkuZWNl",
+   "date": "2026-12-16",
+   "title": "Rahul Gandhi 'perpetual rudali' of Indian politics, spreading misinformation on India-U.S. deal: BJP",
+   "summary": "Sambit Patra asserted that India secured the deal at a tariff rate lower than those of its neighbouring countries, which shows India has presented itself on the world stage today as an \"emerging leader\"",
+   "link": "https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIxNTA1LmVjZQ",
+   "date": "2026-12-16",
+   "title": "NAREDCO to hold Amaravati Property Festival in Vijayawada from December 18",
+   "summary": "The Amaravati Pavilion lets visitors virtually explore the capital city through digital twin technology",
+   "link": "https://www.thehindu.com/news/cities/Vijayawada/naredco-to-hold-amaravati-property-festival-in-vijayawada-from-december-18/article71821505.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIwODA4LmVjZQ",
+   "date": "2026-12-16",
+   "title": "India agrees to spend $500 billion to buy American products: Trump",
+   "summary": "India and the U.S. issued a joint statement on December 14, announcing “substantial conclusion” of the negotiations",
+   "link": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyMDc0NS5lY2U",
+   "date": "2026-12-16",
+   "title": "Lula criticizes Trump for not acknowledging his election victory",
+   "summary": "Mr. Lula's rival, Flavio Bolsonaro, who was defeated in the second round, fled to the United States shortly after the vote.",
+   "link": "https://www.thehindu.com/news/international/lula-criticizes-trump-for-not-acknowledging-his-election-victory/article71820745.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjA3NjUuZWNl",
+   "date": "2026-12-16",
+   "title": "Quorum sensing: Scientists are snooping on bacteria to clean water, fight disease",
+   "summary": "Long before humans or even complex life emerged on the earth, bacteria had mastered social networking and collective action",
+   "link": "https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "T2QzTjBSMUZtZFVKbj9vYz01",
+   "date": "2026-12-16",
+   "title": "India-EU FTA to be signed today: What India gains, and the one major concern",
+   "summary": "India-EU FTA to be signed today: What India gains, and the one major concern The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYTUyS3JxOGJ6QzN0WkVsVmdwNkMwazBPN2FQYV9LRFNMcWZidWxqQTJ0a21YcUhzS01jWVpTeUdPZ21rSzRxbDA2QTJYWFQ0YjBBM3pacGpIeXBqQW9LOXc4d0tTY280ZktzOVdpcG4zTFMzSG16V2RQMkpGektNTXIyVjU4SGVxaU94azNXaktycGJ5MFptdW9wYUhMZnJ0bnBtQnB0aXhlb2VLVDRnbjV1ZDVPcUxtWnBzbmhnRTBPM0dCdWdB0gHOAUFVX3lxTE9mMm9IVG9VLWJHQTR3eHA4V2NxelR6ZFNPblNuRm1XQXZselNZUU5IbTE3UG5DQ1VDN0NZMC1UUTNMTXQ4N21aUUxvdGF0SXFhSnN6Y19TT0dvcWpTNUI2ck9faUNxMzJOdlU2b3NQaUZxWU5oMHhvZktsSXVnZE93S0xKSTZvZ3F0Q0pwOWRIRjFUWmZKdEZRR3dUeUpEUUdCYUtiZzNCaTdBejRnWmVLZXhfbGVBMUNhWUI1UG9WVm1ROXdOd3N0R1FmdUJn?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "pZV3BKTWtsRlZ6Rm0_b2M9NQ",
+   "date": "2026-12-16",
+   "title": "India-US trade deal: Farm shield, $500-billion goal, 17% tariff or less",
+   "summary": "India-US trade deal: Farm shield, $500-billion goal, 17% tariff or less The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQal9QX0g4NmlidWl3cXd0NnlPTU9GZ1kyMkxjN0szemtnbWNYUldyZlFCQzJvbldhM1FySE9jbzk0YkRBQ0Q4VWFLZ0Z0YzJqeldvUnZXWXBBTWZsY2EycUxPbkh1Y1c2YU5vUERqOEVFX2M0XzRVLWRmVjFOT1dYTVFMX1V6Y1BtVEFUVFg1bHNraUNFNzB3Rk1mcVRzSVR1c2pNSFd2VzEwQ2tDaFFfSXRSV1VVNTdlbDNxcFVPYjI0dDVFeEo0MURoTGxoSDdrSnfSAdgBQVVfeXFMTTg3UlJBMkhiTGx6Wk95UlJ1M0JqNmJDV1JZejlOM0NlNHFzQWt2b1ZoYnl3X25tbFo1T29XYTE1bmgtQ1lfVVllZzZiQWFtbFZ2NUNFX2J4STlLSm5kYmpodS01bzBjVTdpNzE3bUFJU3k0TlgzSS11V3p2TTdHWmgzOHY1ZEh2eHlfZnNZbTJGa3hHVHFWUHVzVHlPclhMVFFTZ0wteUc2TnNBNHdIWWExcjVxT1NWRVYxNk5hVnlDWDhYbjZmVlQyNElXYlpzYWpJMklFVzFm?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTc0MDY4OTU3NzguaHRtbA",
+   "date": "2026-12-16",
+   "title": "India’s business activity hits seven-month high in December on stronger demand",
+   "summary": "HSBC’s flash PMI survey showed India’s private-sector activity rising to a seven-month high in December, driven by stronger domestic and export demand, even as business confidence weakened and input-cost pressures edged higher.",
+   "link": "https://www.livemint.com/economy/india-business-activity-seven-month-high-december-2026-hsbc-s-flash-pmi-11797406895778.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
    ],
    "score": 2,
    "important": false
