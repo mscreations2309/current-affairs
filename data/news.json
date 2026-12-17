@@ -1,6 +1,101 @@
 {
- "updated": "2026-12-17T02:22:47.639Z",
+ "updated": "2026-12-17T09:45:35.025Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTgyNTc0OS5lY2U",
+   "date": "2026-12-17",
+   "title": "China hails U.S. ties after G20 talks, despite tensions",
+   "summary": "The fourth face-to-face talk this year between U.S. President Trump and Chinese counterpart Xi Jinping “sent a positive signal” about bilateral ties, said China’s Foreign Minister Wang Yi",
+   "link": "https://www.thehindu.com/news/international/china-hails-us-ties-after-g20-talks-despite-tensions/article71825749.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODI2MTEzLmVjZQ",
+   "date": "2026-12-17",
+   "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
+   "summary": "G20 summit in Miami announces Doral Declaration minus consensus as Brazil refuses to endorse. The document prioritises energy and market forces, but skips critical areas like peace, conflict resolution and climate change and AI",
+   "link": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Environment & Ecology",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI1NTEyLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Colombia announces U.S. trade agreement, ending some tariffs",
+   "summary": "In July, Washington imposed tariffs of 12.5% on imports from Colombia, one of dozens of countries targeted in an investigation into forced labour",
+   "link": "https://www.thehindu.com/news/international/colombia-announces-us-trade-agreement-ending-some-tariffs/article71825512.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNDI1NS5lY2U",
+   "date": "2026-12-17",
+   "title": "The new math behind RBI panel’s 2029 post-quantum deadline",
+   "summary": "An RBI report has called on banks to adopt post-quantum cryptography by 2029 to guard against the threat posed by quantum computers; the Controller of Certifying Authorities has directed that all new electronic signature certificates use longer keys as an interim security measure",
+   "link": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Economy",
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "PVWw4MlpXSlhhM05hP29jPTU",
+   "date": "2026-12-17",
+   "title": "How China’s first-ever satellite-based weapon test could change the rules of warfare in space",
+   "summary": "How China’s first-ever satellite-based weapon test could change the rules of warfare in space The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMmF4NmwyOWxiTjdvRE1ZM1NUak5LU2toWW1mT3hNMjNLa2F5bkJic1dDRU1pb3ptZV85VzFocmhDMTlhSm1qaGttTXZFb3RnNEdxMGFrai05VVBlaUtPWUZfd3NJZk8wSWU2UXkwUWlGby10Z0xMSzM5NkxlLWdYWllMSUV2Q0xTY2tFWFdPMklYNVBvaHpEZVVkd2hxcFRuUTlmUUI4VGFreU50V1VwR0Z0T3BWb3ZxeWRpcGY3YzZnV3J6QVHSAcwBQVVfeXFMTlFkVDU5QVV3djJSQXpXN08yTUg3UkJ4cVY4TE5YTkE2QkhNZHdra3JsdjYwVUlPQWxZclIzZ1VRcmMzYzdza05icHhteVp3anNfYzRRcW1RMFd6Slhnb3c2dU13RUxNOFY3cmlvc0VXZUpTYy1wRTU1WTJpV0toNXVMZVFJYnpJYXJ6Q0dSN29WVXhCc05GMEUzMlBWNmgxUFptY19GTlNDMUw4THRxZ21WeDJGTklITXFOa3IzNDdzdlNOUl82ZWJXa3Na?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
   {
    "id": "J0aWNsZTcxODIzNzkyLmVjZQ",
    "date": "2026-12-17",
@@ -109,6 +204,192 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNDUzMi5lY2U",
+   "date": "2026-12-17",
+   "title": "Kerala HC seeks report on steps preventing electrocution, enforcement of safety standards from KSEB",
+   "summary": "Division Bench was considering a PIL by a lawyer seeking enforcement of safety standards as per Electricity Act and rectification of life-threatening electrical hazards in public spaces frequented by schoolchildren and vulnerable population",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-seeks-report-on-steps-preventing-electrocution-enforcement-of-safety-standards-from-kseb/article71824532.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjYzOTQuZWNl",
+   "date": "2026-12-17",
+   "title": "One killed as BSF foils infiltration bid along India-Pakistan border in Ferozepur",
+   "summary": "The Border Security Force lodges a strong protest with Pakistan Rangers",
+   "link": "https://www.thehindu.com/news/national/india-pakistan-border-ferozepur-infiltration-bid-border-security-force/article71826394.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjYxOTEuZWNl",
+   "date": "2026-12-17",
+   "title": "Youth must stay connected to civilisational heritage while embracing technology: President Murmu",
+   "summary": "Speaking at the Kalakshetra Foundation, she added: “We must draw strength from our roots even as we move confidently towards the future.”",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/youth-must-stay-connected-to-civilisational-heritage-while-embracing-technology-president-murmu/article71826191.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjYyMjYuZWNl",
+   "date": "2026-12-17",
+   "title": "India-EU FTA: Why is it called the ‘mother of all deals’?",
+   "summary": "The Free Trade Agreement (FTA) will bring together about two billion people and account for a quarter of global GDP",
+   "link": "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI1ODY1LmVjZQ",
+   "date": "2026-12-17",
+   "title": "Another foetal death in Keralam’s Attappady puts maternal health concerns in tribal region in focus",
+   "summary": "The mother, from Mele Kandiyoor tribal hamlet, had been receiving treatment for preeclampsia, a pregnancy-related condition marked by high blood pressure, until the 35th week of pregnancy",
+   "link": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjQwMzMuZWNl",
+   "date": "2026-12-17",
+   "title": "Telangana invites suggestions from people on SSC-Intermediate merger draft policy; window open until December 31",
+   "summary": "Telangana’s draft policy on the proposed unified school education system outlines how the merger of school and Intermediate education will roll out across government and private institutions, including existing affiliations, assurances to students and parents, the crucial transition period, and the administrative framework. All stakeholders can submit their views online or in person by December 31",
+   "link": "https://www.thehindu.com/news/national/telangana/draft-policy-on-ssc-intermediate-merger-released-suggestions-to-be-accepted-till-dec-31/article71824033.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjI3MzAuZWNl",
+   "date": "2026-12-17",
+   "title": "Telangana sets up charitable trust to mobilise donations for strengthening govt schools",
+   "summary": "Contributions to the trust will qualify as CSR expenditure under the provisions of the Companies Act for the promotion of education",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-sets-up-charitable-trust-to-mobilise-donations-for-strengthening-govt-schools/article71822730.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI2NDI1LmVjZQ",
+   "date": "2026-12-17",
+   "title": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war",
+   "summary": "Prolonged Russian blockades and port disruptions in the Black Sea have stalled key Ukrainian grain exports, adding pressure to global food prices and vulnerable importing nations, especially in several African and Asian countries",
+   "link": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjYyMTMuZWNl",
+   "date": "2026-12-17",
+   "title": "Trump ‘taking Russia’s side’: Zelenskyy",
+   "summary": "The statement came after Trump said at the G20 in Miami that he did not believe the Ukrainian President wanted to make a deal to end the conflict, which began with Russia’s full-scale invasion in 2022",
+   "link": "https://www.thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "MTc5NzQ3MjM4MDgyMy5odG1s",
+   "date": "2026-12-17",
+   "title": "India, EU trade deal signed: Key highlights, benefits and how tariffs would change after $25 trillion partnership",
+   "summary": "Union minister Piyush Goyal called the India-EU trade deal “the 'Mother of All Trade Deals', forging a new economic bridge between two global powerhouses.” Here's a look at how the landmark trade deal is set to transform India's export landscape:",
+   "link": "https://www.livemint.com/economy/india-eu-trade-deal-signed-key-highlights-benefits-and-how-tariffs-would-change-after-25-trillion-partnership-11797472380823.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -300,6 +581,166 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI2MDQ1LmVjZQ",
+   "date": "2026-12-17",
+   "title": "India concludes three major trade agreements in 6 days, says Piyush Goyal",
+   "summary": "The Commerce Minister says deals with the U.S., Canada and the EU are expected to boost India’s trade and economic ties with key markets and open opportunities for businesses and exporters",
+   "link": "https://www.thehindu.com/news/national/india-concludes-three-major-trade-agreements-in-6-days-says-goyal/article71826045.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI2NDIzLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Supreme Court holds off extension of SIR re-enrollment deadline in Maharashtra to February 2027",
+   "summary": "On December 16, a three-judge Bench headed by Chief Justice of India Surya Kant directed the ECI to extend the deadline for excluded voters in Delhi to submit enumeration forms to December 31, push the last date for disposing claims and objections to January 15, and publish the final electoral roll by January 31, 2027",
+   "link": "https://www.thehindu.com/news/national/supreme-court-refuses-plea-to-extend-sir-re-enrollment-in-maharashtra-to-february-2027/article71826423.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjY0NTEuZWNl",
+   "date": "2026-12-17",
+   "title": "Revanth Government’s year of reform and reckoning",
+   "summary": "2026 will be remembered as a year of ambitious governance, intense political contestation and consequential policy choices for Telangana",
+   "link": "https://www.thehindu.com/news/national/telangana/revanth-governments-year-of-reform-and-reckoning/article71826451.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjU5NzEuZWNl",
+   "date": "2026-12-17",
+   "title": "Every day six people complain about police in Maharashtra: India Justice Report",
+   "summary": "The study concludes there is a gap in the Commission’s ability to translate its statutory mandate into effective redressal for those approaching it with complaints of alleged human rights violations",
+   "link": "https://www.thehindu.com/news/national/maharashtra/every-day-six-rights-complaints-are-raised-about-police-in-maharashtra-india-justice-report/article71825971.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNjA2NS5lY2U",
+   "date": "2026-12-17",
+   "title": "Supreme Court records West Bengal govt. assurance to review threat perception against Abhishek Banerjee",
+   "summary": "Case revived in Calcutta High Court; Abhishek Banerjee’s apprehensions about his personal security became a “reality” after his vehicle convoy was ambushed and attacked by armed mobs twice on December 12",
+   "link": "https://www.thehindu.com/news/national/supreme-court-records-west-bengal-govt-assurance-to-review-threat-perception-against-abhishek-banerjee/article71826065.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIzODgxLmVjZQ",
+   "date": "2026-12-17",
+   "title": "API maker Matrix Pharmacorp opens 2 lakh sq ft R&D centre in Genome Valley",
+   "summary": "Nearly 1,000 people, including 750 scientists, can be employed at the facility in Turkapally",
+   "link": "https://www.thehindu.com/news/national/telangana/api-maker-matrix-pharmacorp-opens-2-lakh-sq-ft-rd-centre-in-genome-valley/article71823881.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI1OTU3LmVjZQ",
+   "date": "2026-12-17",
+   "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+   "summary": "President Donald Trump said the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims” and said the bill would take resources away from fighting crime",
+   "link": "https://www.thehindu.com/news/international/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/article71825957.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI1NzUzLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Indian national arrested in U.S. on charges of ‘human smuggling’",
+   "summary": "The accused coordinated border crossings with co-conspirators through encrypted messages",
+   "link": "https://www.thehindu.com/news/international/indian-national-arrested-in-us-on-charges-of-human-smuggling/article71825753.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ZObVY0VFRsbVQxWkY_b2M9NQ",
+   "date": "2026-12-17",
+   "title": "India-EU FTA: From cars to liquor, what can get cheaper in India?",
+   "summary": "India-EU FTA: From cars to liquor, what can get cheaper in India? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc1lzWmpnSmNDMFlpdmxoTW83dENXRlZHel9RcXhMU1VtR0NBbjVmYmVWN3lSbXFmdlBwalVNOXBpRnZ3QjVXa2pHOU1UeWJsbTdVbWptLXRPd3U5cUpDWDloeGd5RGFtRWc5eHN1NHhiakhSMUZHbnktanE0T1I1Ylk5SlJjUjV2OXpVN3lMWGNKeXBjaGdtVFRNT3FKQncycnJVcnc3bW01aGI1ZmhpV2pfWW5MZmdlQnlTTXhKTjYzdkxnYmhPRTR2UFFobkVpS1HSAdgBQVVfeXFMTTRSeHBaZENtQ0pZX1lRRFg2aldhX1hHa29jYWRuYkROUEFyY2pRbDRvQzVpQmZaWVhDQzRNVG9ucWNLd2JsX3pMTTVKTnBwM0tMOVRfV3BiRFpDMVBTTXRwNjdXejFVYWpPRUF5Ykx5UDhHYWN4XzM0ZnJjeHVRM1VwY3doeTIyeWcxS1JpNndTZzZ3TUdYU3pyWUUxTUZrZ2lPajEtV2JjY1hjSGxFQTNJWHhYRXlqWS1PNWdhRWVsdndpR2RuaTBvd0VuWFJFNmV4TTlmT1ZF?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
