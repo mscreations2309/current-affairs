@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:42:19.000Z",
+ "updated": "2026-12-17T02:22:47.639Z",
  "items": [
   {
    "id": "J0aWNsZTcxODIzNzkyLmVjZQ",
@@ -57,6 +57,63 @@
    "important": false
   },
   {
+   "id": "J0aWNsZTcxODIyNzUyLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Tiger Shroff firing case: Four accused seek to retract confessions, judicial custody extended till December 28",
+   "summary": "The court also allowed an application submitted by the Byculla jail superintendent regarding the submission of applications by the two women accused",
+   "link": "https://www.thehindu.com/news/cities/mumbai/tiger-shroff-firing-case-four-accused-seek-to-retract-confessions-judicial-custody-extended-till-december-28/article71822752.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyMzI3Ny5lY2U",
+   "date": "2026-12-17",
+   "title": "NMC launches online portal to streamline recognition of foreign medical qualifications and enlistment of foreign medical institutions",
+   "summary": "‘This will provide students and parents with an accessible reference to verify the recognition status of institutions before taking admission,’ said a senior health ministry official",
+   "link": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjQ2ODQuZWNl",
+   "date": "2026-12-17",
+   "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+   "summary": "Dan Rogers, director of the Canadian Security Intelligence Service, in an ‌annual speech said while Canada has been less directly affected by hybrid ‌attacks ⁠Russia has conducted in Europe",
+   "link": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTgyMzYwMy5lY2U",
    "date": "2026-12-17",
    "title": "Will send legal notice to Akhilesh for OBC reservation post, says Suvendu",
@@ -88,6 +145,161 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIyOTI2LmVjZQ",
+   "date": "2026-12-17",
+   "title": "Panellists stress need for practical, hands-on contextual learning with a futuristic approach",
+   "summary": "It’s high time the school education system in India is changed, they say at a The Hindu Sustainability Dialogues 2026 in Chennai",
+   "link": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjQ2NzEuZWNl",
+   "date": "2026-12-17",
+   "title": "BMC achieves success in ‘Anvekshan‘ AI Pilot to fix sanitation staff attendance",
+   "summary": "Pilot experiment of ‘Anvekshan‘, an indigenous Artificial Intelligence (AI) based system for Human Recognition and QR Code attendance, was implemented for the first time this year.",
+   "link": "https://www.thehindu.com/news/cities/mumbai/bmc-achieves-success-in-anvekshan-ai-pilot-to-fix-sanitation-staff-attendance/article71824671.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjIyMDguZWNl",
+   "date": "2026-12-17",
+   "title": "Ahead of Chandigarh municipal election, Manish Tewari pledges ₹1 crore per underdeveloped ward",
+   "summary": "Congress MP presents a ‘comprehensive report card’ of his work as the MP representing Chandigarh over the past two-and-a-half years",
+   "link": "https://www.thehindu.com/news/national/haryana/ahead-of-chandigarh-municipal-election-manish-tewari-pledges-1-crore-per-underdeveloped-ward/article71822208.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjI1ODkuZWNl",
+   "date": "2026-12-17",
+   "title": "Delhi High Court seeks CJP’s Ratna Singh’s response in contempt case",
+   "summary": "In a letter dated November 2, Amol Sinha said appropriate steps could be taken to initiate proceedings against Ratna Singh under Section 15(2) of the Contempt of Courts Act",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-seeks-cjps-ratna-singhs-response-in-contempt-case/article71822589.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODIyOTUyLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Empower girls through education and entrepreneurship, says KBN varsity Chancellor; Nasheman School marks 50 years of educational service",
+   "summary": "Education must enable girls to become independent, pursue meaningful careers and venture into entrepreneurship, said Dr Hafiz Syed Mohammed Ali Al Hussaini",
+   "link": "https://www.thehindu.com/news/national/karnataka/empower-girls-through-education-and-entrepreneurship-says-kbn-varsity-chancellornasheman-school-marks-50-years-of-educational-service/article71822952.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI0MjczLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Tamil Nadu played a crucial role in delimitation issue: J.P. Nadda",
+   "summary": "Mr. Nadda also criticised the Congress party for failing to act as a constructive opposition",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-played-a-crucial-role-in-delimitation-issue-jp-nadda/article71824273.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjM4MjYuZWNl",
+   "date": "2026-12-17",
+   "title": "Keep tulsi, mint, lemongrass indoors to ward off mosquitoes, say experts",
+   "summary": "Health authorities plan to promote mosquito-repellent plants indoors amid concerns that pots of indoor water plants are serving as breeding grounds for mosquitoes and contributing to the rise in vector-borne diseases, including dengue",
+   "link": "https://www.thehindu.com/news/national/kerala/keep-tulsi-mint-lemongrass-indoors-to-ward-off-mosquitoes-say-experts/article71823826.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "8tcmVwYWlyLTExMDA4ODYyLw",
+   "date": "2026-12-17",
+   "title": "New government in Israel: Easy wins, hard questions, and an image to repair",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-global/new-government-israel-easy-wins-hard-questions-image-to-repair-11008862/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5NzQ3MTM4NjY1MC5odG1s",
+   "date": "2026-12-17",
+   "title": "India seals 3 trade pacts with Canada, US, EU in 6 days, covering 50% of global GDP; eyes $30 trillion economy by 2047",
+   "summary": "India has concluded three major trade pacts with Canada, the US and EU in six days, connecting 30 nations representing 50% of global GDP. Commerce Minister Piyush Goyal said India aims to become a $30 trillion economy by 2047.",
+   "link": "https://www.livemint.com/economy/india-seals-3-trade-pacts-with-canada-us-eu-in-6-days-covering-50-of-global-gdp-eyes-30-trillion-economy-by-2047-11797471386650.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -1396,6 +1608,23 @@
    "important": false
   },
   {
+   "id": "1bGF0aW9ucy0xMTAwODQ1NC8",
+   "date": "2026-12-16",
+   "title": "India-EU FTA signed: What India gains, and the one major concern",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-economics/india-eu-fta-trade-deal-exports-tariffs-eu-regulations-11008454/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
    "id": "E3OTcyOTk1NzgzMDMuaHRtbA",
    "date": "2026-12-15",
    "title": "India-US trade deal: Which sectors will benefit from historic $500 billion interim pact? - Explained",
@@ -1787,6 +2016,23 @@
    "link": "https://www.livemint.com/economy/india-us-trade-deal-lift-exports-growth-outlook-export-competitiveness-job-creation-investment-final-terms-11797317559338.html",
    "source": "Mint",
    "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "5hdmlnYXRlLTExMDA2MTM2Lw",
+   "date": "2026-12-15",
+   "title": "Beyond the headline number: 3 inflation red flags the RBI can’t ignore",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-economics/the-three-red-flags-in-indias-inflation-data-the-rbi-will-have-to-navigate-11006136/",
+   "source": "Indian Express",
+   "section": "Explained",
    "topics": [
     "Economy"
    ],
@@ -2818,6 +3064,23 @@
    "link": "https://www.livemint.com/economy/india-inflation-trade-deficit-data-rbi-monetary-policy-repo-rate-indian-economy-11797265544466.html",
    "source": "Mint",
    "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "QtdmliaW5nLTExMDA0MjMzLw",
+   "date": "2026-12-14",
+   "title": "Booming on paper, gloomy on the street: Why RBI’s consumer ‘vibe check’ contradicts GDP numbers",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-economics/high-growth-low-confidence-rbi-surveys-show-consumers-gdp-data-are-not-vibing-11004233/",
+   "source": "Indian Express",
+   "section": "Explained",
    "topics": [
     "Economy"
    ],
@@ -7274,6 +7537,23 @@
    "important": false
   },
   {
+   "id": "LWxlYmFub24tMTA5OTYzODkv",
+   "date": "2026-12-08",
+   "title": "Gadi Eisenkot could be Israel’s next PM. What does he think about Iran war, Gaza",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-global/gadi-eisenkot-israel-next-prime-minister-views-iran-gaza-lebanon-10996389/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
    "id": "J0aWNsZTcxNzg4ODY5LmVjZQ",
    "date": "2026-12-08",
    "title": "Tejashwi should have apologised in Assembly: Rohini Acharya on RJD MPs supporting delimitation bill",
@@ -8848,6 +9128,23 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "2ZXJubWVudC0xMDk5NDcyMC8",
+   "date": "2026-12-07",
+   "title": "Does Israel have a new Prime Minister? What Eisenkot’s latest emergency government proposal means",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-global/eisenkot-is-he-the-new-israel-prime-minister-and-emergency-government-10994720/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
