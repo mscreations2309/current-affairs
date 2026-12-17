@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:45:35.025Z",
+ "updated": "2026-12-17T16:31:34.179Z",
  "items": [
   {
    "id": "ydGljbGU3MTgyNTc0OS5lY2U",
@@ -16,6 +16,87 @@
     "GS-2"
    ],
    "score": 6,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4MjczNTAuZWNl",
+   "date": "2026-12-17",
+   "title": "Neglect of tribal demands may trigger widespread unrest in Andhra Pradesh too, warns CPI(M)",
+   "summary": "Among others, the party wants restoration of G.O. 3 providing reservation in employment for the Scheduled Tribes and implementation of the Land Transfer Regulation 1/70 Act",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/neglect-of-tribal-demands-may-trigger-widespread-unrest-in-andhra-pradesh-too-warns-cpim/article71827350.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4MjY5NTEuZWNl",
+   "date": "2026-12-17",
+   "title": "Supreme Court bans construction in entire 100-year floodplain zone of Ganga, directs satellite surveillance",
+   "summary": "The latest amendment removes the “construction free zone” wording and instead says that the banks of the Ganga and its tributaries and their floodplains shall be maintained to reduce pollution sources and pressures, and preserve their natural groundwater recharge functions through necessary measures",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/article71826951.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4Mjc1NjkuZWNl",
+   "date": "2026-12-17",
+   "title": "Amaravati Quantum Valley set to export indigenous systems to U.S., Europe",
+   "summary": "Chief Minister N. Chandrababu Naidu reportedly will flag off the consignments at Quantum Leap on December 21; the event is expected to see a slew of launches related to quantum technology, including an indigenously designed quantum chip and Bharat Quantum OS, a national quantum operating system, besides announcement of various new initiatives in the area",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valley-set-to-export-indigenous-systems-to-us-europe/article71827569.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "VZWs5NVUyRlBNblJSP29jPTU",
+   "date": "2026-12-17",
+   "title": "5 highlights from the G20 Summit in Miami, from AI to no mention of climate change",
+   "summary": "5 highlights from the G20 Summit in Miami, from AI to no mention of climate change The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTh1alJQZkRhd2M2OS1TQU96RWlobFZTdVdyNTVjODl3RkdiWHdnRGYxQjd0NGdjMEcwLWZrTEU0ZzVjZm1rV3FyS1Qwd1NMak95RG1SYnFXa1hYZk55OHBVN29ReXVzakJRUlpkXzl2S0VweVlwYWRVNXFPZVlNVy1jOENIaExqUENkY1dhcXlmNko2QnNhRm93QUdtaTg3LUV6aTZPejhLUmJ5Zm5tRVZfY0tVVFhj0gG_AUFVX3lxTFBFb0ZEZ0lZVWJKMHNWYzh1VjdNQmFZZTJsNWk2Tm40aHRoNU5qUW1UMUFNX2JsanlOb0tPaU5EOHBCVXhtSWJ1WldaQjFaMGoycDVleVN3dHM3bE13aVE0UWpoNk9HV1NITml6QzRGWkVZcmZiR1J3czZHOEdKOE9YdU9fRXp5cko5WDZyaDdjZFU1ZWhyT1pRb0VOdDBGZ2dvdkE4S3pVcXBPTThiUUJrdVFQUjNUek95U2FPMnRR?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Environment & Ecology",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
    "important": true
   },
   {
@@ -91,6 +172,24 @@
    ],
    "gs": [
     "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI2NzcyLmVjZQ",
+   "date": "2026-12-17",
+   "title": "China, U.S. will work to extend trade truce: Chinese Ministry",
+   "summary": "U.S. President Donald Trump said he and Chinese President Xi Jinping discussed trade when they ‌met in Miami earlier this week, but gave no details about ‌the trade truce",
+   "link": "https://www.thehindu.com/news/international/china-us-will-work-to-extend-trade-truce-chinese-ministry/article71826772.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
     "GS-2"
    ],
    "score": 4,
@@ -389,6 +488,82 @@
     "Economy"
    ],
    "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNjg3Ni5lY2U",
+   "date": "2026-12-17",
+   "title": "Former NITI Aayog member Vinod Kumar Paul to lead UGC panel reviewing 2026 equity regulations",
+   "summary": "The committee will also consider the use of the term segregation in the regulations, particularly in provisions concerning the allocation of hostels, classrooms and mentorship groups",
+   "link": "https://www.thehindu.com/news/national/former-niti-aayog-member-vinod-kumar-paul-to-lead-ugc-panel-reviewing-2026-equity-regulations/article71826876.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI3NDgyLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Green Hydrogen Live Lab to come up at Amaravati; Green Hydrogen Centre of Excellence at Kakinada",
+   "summary": "MoUs were also signed at the Green Hydrogen Summit for promotion of renewable energy production and utilisation and setting up of a skill academy in this area",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/green-hydrogen-live-lab-to-come-up-at-amaravati-green-hydrogen-centre-of-excellence-at-kakinada/article71827482.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNzYxMi5lY2U",
+   "date": "2026-12-17",
+   "title": "CII-AP welcomes India-EU Free Trade Agreement",
+   "summary": "It as a significant opportunity for the State to expand exports, attract investments and strengthen its integration with global supply chains, it says",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/cii-ap-welcomes-india-eu-free-trade-agreement/article71827612.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNzY5NC5lY2U",
+   "date": "2026-12-17",
+   "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
+   "summary": "On the movement of people to deliver services, under the liberalised service trade between India and the E.U., Mr. Goyal said business visas would be facilitated for professionals to temporarily move across borders",
+   "link": "https://www.thehindu.com/news/national/india-eu-investment-protection-agreement-negotiations-in-final-stages-goyal/article71827694.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
     "GS-3"
    ],
    "score": 3,
@@ -741,6 +916,173 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNzcwOS5lY2U",
+   "date": "2026-12-17",
+   "title": "Ganta pushes for better infrastructure in government schools",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/ganta-pushes-for-better-infrastructure-in-government-schools/article71827709.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjgxODUuZWNl",
+   "date": "2026-12-17",
+   "title": "Satheesan, Sudheeran lock horns over Keralam govt.’s liquor policy at Congress PAC meeting",
+   "summary": "Sudheeran expresses concern over reports of the State government going back on its stance on liquor. Satheesan rubbishes reports of deliberations to do away with ‘dry day’ on the first day of every month",
+   "link": "https://www.thehindu.com/news/national/kerala/satheesan-sudheeran-lock-horns-over-keralam-govts-liquor-policy-at-congress-pac-meeting/article71828185.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI1NjYwLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Congress raises concerns over India-EU trade deal, flags impact on domestic industries",
+   "summary": "Congress leader Jairam Ramesh questions lack of CBAM exemption for steel and aluminium exports; warns of risks to domestic auto, pharma sectors; seeks clarity on refined fuel exports, which are mostly sourced from Russia",
+   "link": "https://www.thehindu.com/news/national/congress-raises-concerns-over-india-european-union-free-trade-agreement/article71825660.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNjgyMi5lY2U",
+   "date": "2026-12-17",
+   "title": "SEIAA to hear stakeholders before deciding on Anakkampoyil-Kalladi-Meppadi tunnel road project’s environmental clearance",
+   "summary": "SEIAA cites ‘serious safety and environmental concerns’ flagged in the field inspection report on the July 7 landslide, including the instability of the affected slope, the need for comprehensive geological, geotechnical and hydrogeological investigations, and the adequacy of existing slope stabilisation and drainage arrangements",
+   "link": "https://www.thehindu.com/news/national/kerala/seiaa-to-hear-stakeholders-before-deciding-on-anakkampoyil-kalladi-meppadi-tunnel-road-projects-environmental-clearance/article71826822.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI2NDIwLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Greens call for end to tranquilising, radio-collaring of wild elephants",
+   "summary": "Forum urges the authorities to deploy modern methods to capture or monitor elephants and tigers without using tranquiliser darts",
+   "link": "https://www.thehindu.com/news/national/kerala/greens-call-for-end-to-tranquilising-radio-collaring-of-wild-elephants/article71826420.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjY5MzQuZWNl",
+   "date": "2026-12-17",
+   "title": "Only Congress stood up to BJP while others bowed before it: Rahul on Delimitation Act",
+   "summary": "Mr. Gandhi said the political battle was fundamentally ideological and alleged that leaders facing corruption allegations or having committed financial wrongdoing could not effectively challenge the BJP and the RSS",
+   "link": "https://www.thehindu.com/news/national/rahul-gandhi-congress-saharanpur-rally-december-17-2026/article71826934.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyODAwMS5lY2U",
+   "date": "2026-12-17",
+   "title": "CSIR-CFTRI, AWAKE join hands to promote women-led food enterprises",
+   "summary": "MoU to facilitate technology transfer, skill development and technical support for women entrepreneurs",
+   "link": "https://www.thehindu.com/news/national/karnataka/csir-cftri-awake-join-hands-to-promote-women-led-food-enterprises/article71828001.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNzE1Ni5lY2U",
+   "date": "2026-12-17",
+   "title": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords",
+   "summary": "The move was announced as part of a 10-year government plan that includes changes to Britain's democracy and economy",
+   "link": "https://www.thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI2NjEyLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Lukashenko says Belarus 'ready' to work towards Ukraine war end, slams West",
+   "summary": "Lukashenko's Belarus is economically and politically reliant on the Kremlin and hosts some of Moscow's nuclear-capable weapons on its territory",
+   "link": "https://www.thehindu.com/news/international/lukashenko-says-belarus-ready-to-work-towards-ukraine-war-end-slams-west/article71826612.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 2,
    "important": false
