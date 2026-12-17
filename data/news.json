@@ -1,6 +1,93 @@
 {
- "updated": "2026-12-17T16:31:34.179Z",
+ "updated": "2026-12-17T21:11:34.085Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxODI4MjQwLmVjZQ",
+   "date": "2026-12-18",
+   "title": "Two-day special session of Karnataka legislature to be held from December 21",
+   "summary": "The Karnataka Cabinet formally decided to convene a two-day special session of the State legislature to consider two Bills pertaining to State identity, flag and symbols, and also discuss the delimitation Bill passed by Parliament",
+   "link": "https://www.thehindu.com/news/national/karnataka/two-day-special-session-of-karnataka-legislature-to-be-held-from-december-21/article71828240.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjczOTUuZWNl",
+   "date": "2026-12-18",
+   "title": "Andhra Pradesh pensioners seek welfare corporation, demand restoration of OPS",
+   "summary": "Andhra Pradesh JAC Amaravati demand solution to long-pending demands including strengthening of Employees Health Scheme and enhancement of the maximum gratuity limit to ₹25 lakh",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-pensioners-seek-welfare-corporation-demand-restoration-of-ops/article71827395.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNzg5OS5lY2U",
+   "date": "2026-12-18",
+   "title": "Congress to hold Jan Sabhas in over 10,500 blocks on Foundation Day",
+   "summary": "Party leader Venugopal accuses Centre of using delimitation and women’s reservation as a cover to redraw constituencies for electoral advantage",
+   "link": "https://www.thehindu.com/news/national/congress-to-hold-jan-sabhas-in-over-10500-blocks-on-foundation-day/article71827899.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI4NjE2LmVjZQ",
+   "date": "2026-12-18",
+   "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
+   "summary": "The Bill that Trump vetoed had passed the Senate without opposition this month and the House nearly unanimously.",
+   "link": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI3ODEwLmVjZQ",
+   "date": "2026-12-18",
+   "title": "‘BioMicroFrontiers 2026’ begins at SPMVV, Tirupati",
+   "summary": "The event brings together scientists, academicians, industry experts, research scholars and students from India and abroad, providing a platform to present research findings and exchange scientific knowledge",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/biomicrofrontiers-2026-begins-at-spmvv-tirupati/article71827810.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTgyNTc0OS5lY2U",
    "date": "2026-12-17",
@@ -188,6 +275,24 @@
    "topics": [
     "International Relations",
     "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI4NDQ1LmVjZQ",
+   "date": "2026-12-17",
+   "title": "Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir",
+   "summary": "Humayun Kobir’s remarks came on a day when New Delhi hosted Bangladesh’s Health and Family Welfare Minister Sardar Md. Sakhawat Husain who chaired the Candidates’ Forum organised as part of the election of the World Health Organisation (WHO) Regional Director for South-East Asia",
+   "link": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
    ],
    "gs": [
     "GS-2"
@@ -565,6 +670,80 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI4MDE2LmVjZQ",
+   "date": "2026-12-17",
+   "title": "Tribal welfare, inclusive development key to making Polavaram Naxal-free, says Collector",
+   "summary": "Initiatives, including Chetana, Parivartana and Amrita Jaladhara, are promoting tribal livelihoods and welfare, says SP",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/tribal-welfare-inclusive-development-key-to-making-polavaram-naxal-free-says-collector/article71828016.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjgwNzkuZWNl",
+   "date": "2026-12-17",
+   "title": "Supreme Court asks Bar Council of India to consider menstrual leave policy for law students",
+   "summary": "The court made the observations while hearing an appeal by an LL.M. student who had been barred from her end-semester examination at Maharashtra National Law University for falling short of the minimum attendance requirement",
+   "link": "https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI3MjA4LmVjZQ",
+   "date": "2026-12-17",
+   "title": "Seminar discusses women’s reservation and delimitation",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/seminar-discusses-womens-reservation-and-delimitation/article71827208.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNzI4My5lY2U",
+   "date": "2026-12-17",
+   "title": "Dead with pollutants: on the Court and Palar river pollution",
+   "summary": "PCBs have become clearinghouses for cheap industrial development",
+   "link": "https://www.thehindu.com/opinion/editorial/dead-with-pollutants-on-the-court-and-palar-river-pollution/article71827283.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Environment & Ecology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
    ],
    "score": 3,
    "important": false
@@ -1083,6 +1262,76 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyODAwMy5lY2U",
+   "date": "2026-12-17",
+   "title": "NASA recognises VIT-A.P. students for reporting critical security risks",
+   "summary": "Second-year student Krishnab Sarkar and third-year student Swarnim Bandekar, both members of VIT-AP’s Centres of Excellence, report Remote Code Execution vulnerabilities in the NASA system",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/nasa-recognises-vit-ap-students-for-reporting-critical-security-risks/article71828003.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNzk3Ny5lY2U",
+   "date": "2026-12-17",
+   "title": "WOFA 2026: experts role of technology and ethical AI in the conference",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/wofa-2026-experts-role-of-technology-and-ethical-ai-in-the-conference/article71827977.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODI3MjczLmVjZQ",
+   "date": "2026-12-17",
+   "title": "Tensions between Milei and Lula cast a shadow over the unity of Mercosur",
+   "summary": "At the Mercosur summit, Brazilian President Lula took an indirect swipe at Argentina, saying that members pursuing separate trade deals ‘violate the spirit of Mercosur’; with a Brazil-U.S. trade deal elusive and Argentina urging other members to sign direct pacts with U.S., the bloc faces a tough time",
+   "link": "https://www.thehindu.com/news/international/tensions-between-milei-and-lula-cast-a-shadow-over-the-unity-of-mercosur/article71827273.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MjczMTAuZWNl",
+   "date": "2026-12-17",
+   "title": "Different tracks: on India’s EU and U.S. trade deals",
+   "summary": "India’s EU and U.S. trade deals highlight both difference and opportunities",
+   "link": "https://www.thehindu.com/opinion/editorial/different-tracks-on-indias-eu-and-us-trade-deals/article71827310.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
