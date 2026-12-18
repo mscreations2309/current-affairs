@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:33:06.613Z",
+ "updated": "2026-12-18T13:50:35.576Z",
  "items": [
   {
    "id": "J0aWNsZTcxODI3MzIxLmVjZQ",
@@ -37,6 +37,43 @@
     "GS-3"
    ],
    "score": 6,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODMwNzA1LmVjZQ",
+   "date": "2026-12-18",
+   "title": "Rajya Sabha member M. Nagaraj urges government to release Social and Educational Survey-2025 report on OBCs",
+   "summary": "Nagaraj has questioned the delay in releasing the report and said that the government should place it before the Cabinet and make it public",
+   "link": "https://www.thehindu.com/news/national/karnataka/rajya-sabha-member-m-nagaraj-urges-government-to-release-social-and-educational-survey-2025-report-on-obcs/article71830705.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTgzMDI1Ny5lY2U",
+   "date": "2026-12-18",
+   "title": "Nepal Foreign Minister to visit Syria, Israel after four peacekeepers killed in strike",
+   "summary": "United Nations Disengagement Observer Force monitors the ceasefire between Israel and Syria in the Golan Heights; its peacekeeping personnel come from several countries, including Nepal, India, Fiji and Uruguay",
+   "link": "https://www.thehindu.com/news/international/nepal-foreign-minister-to-visit-syria-israel-after-four-peacekeepers-killed-in-strike/article71830257.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 5,
    "important": true
   },
   {
@@ -108,6 +145,25 @@
     "Polity & Governance",
     "Environment & Ecology",
     "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMxMzg4LmVjZQ",
+   "date": "2026-12-18",
+   "title": "China guarded on India's trade pacts with U.S., EU, Canada; state media sees supply-chain ambitions",
+   "summary": "Although China has not explicitly commented on India's trade agreements with top economies, observers say Beijing may closely watch their potential impact on its economic interests, particularly if Indian manufacturers gradually diversify their supply chains and reduce dependence on Chinese imports",
+   "link": "https://www.thehindu.com/news/international/china-guarded-on-indias-trade-pacts-with-us-eu-canada-state-media-sees-supply-chain-ambitions/article71831388.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
    ],
    "gs": [
     "GS-2",
@@ -199,6 +255,152 @@
     "International Relations"
    ],
    "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMTM1OS5lY2U",
+   "date": "2026-12-18",
+   "title": "Keralam to build tribal care home in Edamalakkudy for pregnant women, newborns",
+   "summary": "The facility aims to provide observation, primary treatment and in-patient care for pregnant women, newborns and children under age five with health issues. The project will also help ensure timely medical treatment during emergencies.",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-to-build-tribal-care-home-in-edamalakkudy-for-pregnant-women-newborns/article71831359.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzA1ODEuZWNl",
+   "date": "2026-12-18",
+   "title": "Canada has committed to $250 billion FDI in India over 15 years as part of trade deal: Goyal",
+   "summary": "Regarding the deal with the U.S., the Commerce Minister said that India has accepted the proposed 17% tariff rate, adding that any future changes would retain India’s comparative advantage over competitors",
+   "link": "https://www.thehindu.com/news/national/india-had-received-fdi-commitment-of-250-billion-from-canada-piyush-goyal/article71830581.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMwNjc4LmVjZQ",
+   "date": "2026-12-18",
+   "title": "Don’t deny welfare benefits to voters deleted in SIR, Supreme Court tells West Bengal government",
+   "summary": "State welfare essential to right to life and dignity, says Supreme Court, tells Solicitor General to ‘advise’ State government to “revisit their policy decisions”",
+   "link": "https://www.thehindu.com/news/national/west-bengal/supreme-court-asks-bengal-government-to-revisit-policy-on-welfare-benefits-for-voters-deleted-during-sir/article71830678.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMwOTAyLmVjZQ",
+   "date": "2026-12-18",
+   "title": "SC extends tenure of BCCI office-bearers whose terms are expiring",
+   "summary": "The Supreme Court directs office-bearers, including vice-president Rajiv Shukla, to continue in office till further orders and seeks affidavits on the National Sports Governance Act",
+   "link": "https://www.thehindu.com/sport/cricket/sc-extends-tenure-of-bcci-office-bearers-whose-terms-are-expiring/article71830902.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMDUxMS5lY2U",
+   "date": "2026-12-18",
+   "title": "After Manipur unit backs Kuki-Zo groups’ U.T. demand, ABVAP chief distances Adivasi outfit from remarks",
+   "summary": "The ABVAP’s Manipur chapter also warned the Union government that it would “surround Parliament if the Centre continues to ignore the long-standing demands and constitutional concerns of indigenous and Adivasi communities”",
+   "link": "https://www.thehindu.com/news/national/as-abvap-manipur-unit-backs-kuki-zo-groups-ut-demand-chief-faggan-kulaste-distances-adivasi-outfit-from-remarks/article71830511.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyOTY0OC5lY2U",
+   "date": "2026-12-18",
+   "title": "Daily Quiz: On Thirteenth Amendment in the United States",
+   "summary": "Proclaimed on December 18, 1865, the Thirteenth Amendment abolished slavery in the United States, marking a landmark in the country’s constitutional and political history. Test your knowledge of the amendment, the Civil War, Reconstruction and the struggle over emancipation",
+   "link": "https://www.thehindu.com/news/international/daily-quiz-on-thirteenth-amendment-in-the-united-states/article71829648.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMDQ4Ni5lY2U",
+   "date": "2026-12-18",
+   "title": "PSU bank stocks rally up to 3.5% on reports of proposed FDI limit hike to 49%",
+   "summary": "Punjab National Bank was the biggest gainer, rising 2.2%, followed by Canara Bank (2%), Bank of Baroda (1.8%) and State Bank of India (1.1%)",
+   "link": "https://www.thehindu.com/business/psu-bank-stocks-rally-up-to-35-on-reports-of-proposed-fdi-limit-hike-to-49/article71830486.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzAyMDYuZWNl",
+   "date": "2026-12-18",
+   "title": "Infrastructure push for dredgers, but who gains the most?",
+   "summary": "India’s economic think-tank NITI Aayog has pitched for infrastructure status for the dredging sector as New Delhi aims to strengthen nautical cartography",
+   "link": "https://www.thehindu.com/business/Economy/infrastructure-push-for-dredgers-but-who-gains-the-most/article71830206.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
     "GS-2"
    ],
    "score": 3,
@@ -423,6 +625,246 @@
    "important": false
   },
   {
+   "id": "cnRpY2xlNzE4MzEyNzUuZWNl",
+   "date": "2026-12-18",
+   "title": "SIPB clears 19 projects proposed in A.P. with total investment of ₹1,20,826 crore",
+   "summary": "AeroGrid Data Network Pvt. Ltd.’s project involving an investment of ₹1,03,018 crore in Anakapalli district is among major proposals cleared besides Greenjen Renewable Energy’s ₹5,165-crore project in Anantapur and Gentari Renewables India Castor One Private Limited’s ₹4,992-crore project in Kurnool",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/sipb-clears-19-projects-proposed-in-ap-with-total-investment-of-120826-crore/article71831275.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMwODI4LmVjZQ",
+   "date": "2026-12-18",
+   "title": "Tamil Nadu govt. sanctions another batch of urban projects; 11 works sanctioned for Chennai Corporation",
+   "summary": "The Greater Chennai Corporation has been sanctioned 11 projects costing a total of ₹17.735 crore under the Chief Minister’s Integrated Urban Development Mission (CMIUDM) for 2026-27",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/seven-months-into-power-tvk-led-tamil-nadu-govt-sanctions-another-159-crore-for-urban-development-under-cm-mission/article71830828.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMTE3My5lY2U",
+   "date": "2026-12-18",
+   "title": "Karnataka Chief Minister D.K. Shivakumar: 100-bed hospital will be sanctioned for Rattihalli in next Budget",
+   "summary": "Chief Minister launches development works worth over ₹274 crore in Rattihalli of the Hirekerur Assembly constituency",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-100-bed-hospital-will-be-sanctioned-for-rattihalli-in-next-budget/article71831173.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzA1NTguZWNl",
+   "date": "2026-12-18",
+   "title": "Sivankutty demands immediate rollback of ESI fee hike for retirees",
+   "summary": "Sivankutty criticises move as anti-worker, noting that retirees who paid 4% of their salary throughout their service are now being asked to pay five times more for health care — despite the corporation earning crores in interest from its investments alone",
+   "link": "https://www.thehindu.com/news/national/kerala/sivankutty-demands-immediate-rollback-of-esi-fee-hike-for-retirees/article71830558.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMwOTc4LmVjZQ",
+   "date": "2026-12-18",
+   "title": "Civil society concerned over changes in Jammu and Kashmir's urban policy; warns it affects cities' planning",
+   "summary": "Questioning the lack of adequate consultation, the group said it had submitted several representations to the government highlighting shortcomings in the proposed changes",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/civil-society-concerned-over-changes-in-jammu-and-kashmirs-urban-policy-warns-it-affects-cities-planning/article71830978.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMDc5Ny5lY2U",
+   "date": "2026-12-18",
+   "title": "Around 35 persons booked for entering restricted area of historic Kalaburagi fort, offering prayers",
+   "summary": "State Convenor of Bajrang Dal Basavaraj Sugur urged the authorities to withdraw the case, contending that devotees had offered prayers at the ancient Swayambhu Someshwara temple-like structure out of religious faith",
+   "link": "https://www.thehindu.com/news/national/karnataka/around-35-persons-booked-for-entering-restricted-area-of-historic-kalaburagi-fort-offering-prayers/article71830797.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMDcyMi5lY2U",
+   "date": "2026-12-18",
+   "title": "After helping bring down drug cost to ₹2.5 lakh, group urges Centre to adopt four long-term measures for children with AHDS",
+   "summary": "The working group requests domestic manufacturing of tiratricol, early diagnosis among newborns, AHDS inclusion in NPRD and duty-free, streamlined import until domestic supply is established",
+   "link": "https://www.thehindu.com/news/national/telangana/working-group-urges-centre-to-adopt-four-long-term-measures-for-children-with-ahds-rare-genetic-disorder/article71830722.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMDM1MS5lY2U",
+   "date": "2026-12-18",
+   "title": "Kalingarayan farmers seek survey of 70,000 acres in LBP command area",
+   "summary": "They have called for a revision of water allocation based on the actual extent of land under cultivation",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/kalingarayan-farmers-seek-survey-of-70000-acres-in-lbp-command-area/article71830351.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMwNjQ2LmVjZQ",
+   "date": "2026-12-18",
+   "title": "Sribharat asks Bheemunipatnam students to become environmental ambassadors",
+   "summary": "Visakhapatnam MP Sribharat says Net Zero needs more than pledges",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/sribharat-asks-bheemunipatnam-students-to-become-environmental-ambassadors/article71830646.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzA4OTIuZWNl",
+   "date": "2026-12-18",
+   "title": "Japan overhauls defence strategy citing ‘strong sense of crisis’",
+   "summary": "Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda, including a review of three key security documents",
+   "link": "https://www.thehindu.com/news/international/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis/article71830892.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzA1NzguZWNl",
+   "date": "2026-12-18",
+   "title": "14 migrants drown in shipwreck off Italy’s Lampedusa, 32 rescued",
+   "summary": "The rubber dinghy hit rocks as it neared Cala Maluk on the south side of the rocky Mediterranean island",
+   "link": "https://www.thehindu.com/news/international/14-migrants-drown-in-shipwreck-off-italys-lampedusa-32-rescued/article71830578.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Health & Social Issues",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzAwODEuZWNl",
+   "date": "2026-12-18",
+   "title": "Nepalis protest at Israeli embassy against strike that killed peacekeepers",
+   "summary": "Israel has ordered an investigation and its military ⁠has expressed regret over a strike it said was unintended",
+   "link": "https://www.thehindu.com/news/international/nepalis-protest-at-israeli-embassy-against-strike-that-killed-peacekeepers/article71830081.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMDA3OC5lY2U",
+   "date": "2026-12-18",
+   "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+   "summary": "Federal prosecutors are seeking a life sentence for what they called “a heinous act of violence\" and a crime akin to terrorism",
+   "link": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTgyNTc0OS5lY2U",
    "date": "2026-12-17",
    "title": "China hails U.S. ties after G20 talks, despite tensions",
@@ -630,6 +1072,24 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "MtaW1wYWN0LTExMDA5NzMxLw",
+   "date": "2026-12-17",
+   "title": "Chinese satellite fires at Earth-launched missile: Does the test signal a new space arms race?",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-sci-tech/china-first-satellite-weapon-test-space-details-impact-11009731/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 4,
    "important": false
