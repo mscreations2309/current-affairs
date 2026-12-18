@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-18T18:52:25.403Z",
+ "updated": "2026-12-18T22:45:35.303Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTgzMjgwOS5lY2U",
+   "date": "2026-12-19",
+   "title": "CAG flags systemic lapses, unfruitful spending across Assam government departments",
+   "summary": "The CAG's latest report on Social, Economic and General Sectors for the \"period ended March 2025\" was tabled in the assembly on December 18",
+   "link": "https://www.thehindu.com/news/national/assam/cag-flags-systemic-lapses-unfruitful-spending-across-assam-government-departments/article71832809.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
   {
    "id": "cnRpY2xlNzE4Mjc3OTguZWNl",
    "date": "2026-12-19",
@@ -12,6 +33,148 @@
    "topics": [
     "Polity & Governance",
     "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMxNTQ3LmVjZQ",
+   "date": "2026-12-19",
+   "title": "T.N. govt invites applications for Child Welfare Committee posts in three districts",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-invites-applications-for-child-welfare-committee-posts-in-three-districts/article71831547.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMyMDYzLmVjZQ",
+   "date": "2026-12-19",
+   "title": "‘Minority welfare must go beyond protection and distribution of aid’",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/minority-welfare-must-go-beyond-protection-and-distribution-of-aid/article71832063.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMxODI1LmVjZQ",
+   "date": "2026-12-19",
+   "title": "T.N. govt. rolls back offline tender option, mandates online bidding above ₹10 lakh",
+   "summary": "The State govt. withdraws the flexibility granted to departments earlier this month to invite offline quotations for works costing up to ₹50 lakh; it mandates that all procurements exceeding ₹10 lakh, inclusive of taxes and other statutory dues, be carried out only through the TN Tenders portal",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-rolls-back-offline-tender-option-mandates-online-bidding-above-10-lakh/article71831825.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzE5MTUuZWNl",
+   "date": "2026-12-19",
+   "title": "Muttikompan cannot be released into the wild for now, says report before Kerala HC",
+   "summary": "The elephant had repeatedly strayed into human habitations in Wayanad and destroyed crops, triggering panic among residents of Valluvadi, Panayambam, and Vadakkanad",
+   "link": "https://www.thehindu.com/news/national/kerala/muttikomban-cannot-be-released-into-the-wild-for-now-says-report-before-kerala-hc/article71831915.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMTQxMi5lY2U",
+   "date": "2026-12-19",
+   "title": "Karnataka HC upholds Electricity Regulatory Commission’s power to review, revise tariffs to adjust subsidy deficit from State government",
+   "summary": "The court held that the commission was empowered to revisit its earlier tariff determination to balance consumer interests, government subsidy policies and the financial viability of electricity distribution companies",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-hc-upholds-electricity-regulatory-commissions-power-to-review-revise-tariffs-to-adjust-subsidy-deficit-from-state-government/article71831412.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMyNTY3LmVjZQ",
+   "date": "2026-12-19",
+   "title": "Sonal Shah launches CISF welfare association’s website, distributes financial assistance to children with disabilities",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/sonal-shah-launches-cisf-welfare-associations-website-distributes-financial-assistance-to-children-with-disabilities/article71832567.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzI2NjUuZWNl",
+   "date": "2026-12-19",
+   "title": "‘World cannot silently accept’ U.S. blockade against Cuba: Cuban envoy",
+   "summary": "Ambassador Aguillera further said, ‘It is also part of the psychological war against the Cuban people’",
+   "link": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMjk2NS5lY2U",
+   "date": "2026-12-19",
+   "title": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
+   "summary": "‘Hopefully we can work something out. And if we can't, we'll have to leave.’ Donald Trump said",
+   "link": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
    ],
    "gs": [
     "GS-2"
@@ -669,6 +832,25 @@
    "important": false
   },
   {
+   "id": "ydGljbGU3MTgzMTYwMC5lY2U",
+   "date": "2026-12-18",
+   "title": "News Analysis | SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+   "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy",
+   "link": "https://www.thehindu.com/news/national/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "J0aWNsZTcxODI3ODEwLmVjZQ",
    "date": "2026-12-18",
    "title": "‘BioMicroFrontiers 2026’ begins at SPMVV, Tirupati",
@@ -1244,6 +1426,23 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzE1NzYuZWNl",
+   "date": "2026-12-18",
+   "title": "Safety undermined: on the Chinakuri mine disaster",
+   "summary": "The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
+   "link": "https://www.thehindu.com/opinion/editorial/safety-undermined-on-the-chinakuri-mine-disaster/article71831576.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-1"
    ],
    "score": 2,
    "important": false
