@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:11:34.085Z",
+ "updated": "2026-12-18T00:35:01.460Z",
  "items": [
   {
    "id": "J0aWNsZTcxODI4MjQwLmVjZQ",
@@ -84,6 +84,25 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNzczMS5lY2U",
+   "date": "2026-12-18",
+   "title": "Delhi High Court directs removal of encroachments from Zone ‘O’ along Yamuna river",
+   "summary": "The bench also sought proposals to make the ‘active floodplain area’ as Green Zone",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-directs-removal-of-encroachments-from-zone-o-along-yamuna-river/article71827731.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
    ],
    "score": 2,
    "important": false
