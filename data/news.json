@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-18T13:50:35.576Z",
+ "updated": "2026-12-18T18:52:25.403Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE4Mjc3OTguZWNl",
+   "date": "2026-12-19",
+   "title": "Draft policy for rare diseases to be submitted to A.P. govt. in a week",
+   "summary": "The government has plans to prepare a registry on persons with rare diseases and set up a Centre of Excellence at Government General Hospital in Vijayawada to treat patients",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/draft-policy-for-rare-diseases-to-be-submitted-to-ap-govt-in-a-week/article71827798.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "J0aWNsZTcxODI3MzIxLmVjZQ",
    "date": "2026-12-18",
@@ -40,6 +58,26 @@
    "important": true
   },
   {
+   "id": "ydGljbGU3MTgzMTU0MC5lY2U",
+   "date": "2026-12-18",
+   "title": "Govt. to bring Bill to raise FDI limit in public sector banks",
+   "summary": "Congress calls it ‘prelude to privatisation’; party to oppose banking Bill, raise the issue of Chhattisgarh tribal protests, SIR, and inflation during the Winter Session that starts on Monday; govt. to table six other Bills",
+   "link": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
    "id": "J0aWNsZTcxODMwNzA1LmVjZQ",
    "date": "2026-12-18",
    "title": "Rajya Sabha member M. Nagaraj urges government to release Social and Educational Survey-2025 report on OBCs",
@@ -69,6 +107,24 @@
    "section": "International",
    "topics": [
     "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODMxMzgyLmVjZQ",
+   "date": "2026-12-18",
+   "title": "Mothers of Vemula, Tadvi challenge choice of ‘paediatrician’ to head UGC panel in Supreme Court",
+   "summary": "The application questions choice of Dr. Vinod Kumar Paul to head the committee reviewing the UGC (Promotion of Equity in Higher Education Institutions) Regulations; Commission accuses the parents of ‘abusing’ a renowned public health professional",
+   "link": "https://www.thehindu.com/news/national/mothers-of-vemula-tadvi-challenge-choice-of-paediatrician-to-head-ugc-panel-in-supreme-court/article71831382.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Polity & Governance"
    ],
    "gs": [
     "GS-2"
@@ -163,6 +219,44 @@
    "section": "National",
    "topics": [
     "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzIyNDkuZWNl",
+   "date": "2026-12-18",
+   "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+   "summary": "Touring the Gaza border, Mr. Eisenkot hailed the \"impressive achievements\" of the army he once led but said strategic goals had not been met.",
+   "link": "https://www.thehindu.com/news/international/eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future/article71832249.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "MTc5NzU5ODE1NTQ1MS5odG1s",
+   "date": "2026-12-18",
+   "title": "RBI minutes show governor Malhotra made strongest case for sharper rate hike",
+   "summary": "RBI governor Sanjay Malhotra said that the changing balance between growth and inflation warranted not merely continuing the tightening initiated in the previous policy meeting but stepping it up.",
+   "link": "https://www.livemint.com/economy/rbi-minutes-show-governor-malhotra-made-strongest-case-for-sharper-rate-hike-monetary-policy-committee-mpc-11797598155451.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
     "Economy"
    ],
    "gs": [
@@ -402,6 +496,174 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMTc3MC5lY2U",
+   "date": "2026-12-18",
+   "title": "India, U.S. sign pact for mutual submarine rescue support",
+   "summary": "The Navies of both governments have signed the agreement under the Framework for the U.S.–India Major Defence Partnership",
+   "link": "https://www.thehindu.com/news/national/india-us-sign-pact-for-mutual-submarine-rescue-support/article71831770.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMTYxMS5lY2U",
+   "date": "2026-12-18",
+   "title": "Sericulture and dairy farming could provide economic security to farmers, says Karnataka Chief Minister D.K. Shivakumar",
+   "summary": "Chief Minister D.K. Shivakumar on Friday said sericulture and dairy farming could provide economic security to farmers even during droughts.",
+   "link": "https://www.thehindu.com/news/national/karnataka/sericulture-and-dairy-farming-could-provide-economic-security-to-farmers-says-karnataka-chief-minister-dk-shivakumar/article71831611.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMwMDY4LmVjZQ",
+   "date": "2026-12-18",
+   "title": "Supreme Court Collegium recommends ASG K.M. Nataraj as top court judge",
+   "summary": "If his file is cleared by the government, Mr. Nataraj would be one of rare instances of a serving Additional Solicitor General of India becoming Supreme Court judge, and eventually Chief Justice of India",
+   "link": "https://www.thehindu.com/news/national/supreme-court-collegium-recommends-asg-km-nataraj-as-top-court-judge/article71830068.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMjUyOS5lY2U",
+   "date": "2026-12-18",
+   "title": "Israel advances approval for more settler homes in the West Bank",
+   "summary": "Israel’s Defense Ministry has approved plans for thousands of settler homes in the West Bank",
+   "link": "https://www.thehindu.com/news/international/israel-advances-approval-for-more-settler-homes-in-the-west-bank/article71832529.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzI0NTMuZWNl",
+   "date": "2026-12-18",
+   "title": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
+   "summary": "India's Ministry of External Affairs said on Thursday (December 17, 2026) that two of the 12 Indian nationals aboard were feared missing and that the Indian Navy was taking part in the search",
+   "link": "https://www.thehindu.com/news/international/saudi-linked-oil-tanker-still-afloat-but-on-fire-off-djibouti-maritime-monitor-says/article71832453.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzIyMTcuZWNl",
+   "date": "2026-12-18",
+   "title": "At least 35 Thais recruited in Russia's war with Ukraine, Foreign Minister says",
+   "summary": "Investigations have so far found a total of 35 cases, including the ​one fatality and ‌the one missing",
+   "link": "https://www.thehindu.com/news/international/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says/article71832217.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMxOTYzLmVjZQ",
+   "date": "2026-12-18",
+   "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+   "summary": "The attack caused train traffic to be suspended for several hours before Russia's Transport Ministry said it had resumed.",
+   "link": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMjYxNC5lY2U",
+   "date": "2026-12-18",
+   "title": "India to allow 15 EU bank branches over four years under FTA",
+   "summary": "In return, Indian payment firms can enter Europe, building on India's strength in UPI",
+   "link": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMjI4NS5lY2U",
+   "date": "2026-12-18",
+   "title": "India's 'forever chemicals' boom with few safeguards",
+   "summary": "Exposure to some has been linked to health problems including kidney cancer, liver problems, reduced birth weights and impaired vaccine responses in children",
+   "link": "https://www.thehindu.com/sci-tech/health/indias-forever-chemicals-boom-with-few-safeguards/article71832285.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -860,6 +1122,128 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMjIxOS5lY2U",
+   "date": "2026-12-18",
+   "title": "APEDA to launch digital platform to link organic farmers with buyers",
+   "summary": "Platform expected to help small organic grower groups, which often struggle to find buyers despite having certified organic produce, access a wider network of processors and traders: APEDA, chairman, Abhishek Dev",
+   "link": "https://www.thehindu.com/news/national/karnataka/apeda-to-launch-digital-platform-to-link-organic-farmers-with-buyers/article71832219.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMTY4MS5lY2U",
+   "date": "2026-12-18",
+   "title": "Farmers to showcase innovative practices on Agriculture Day in Bidar",
+   "summary": "Ten progressive farmers will share their experiences and expertise in different areas of agriculture and allied activities",
+   "link": "https://www.thehindu.com/news/national/karnataka/farmers-to-showcase-innovative-practices-on-agriculture-day-in-bidar/article71831681.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzE4MDAuZWNl",
+   "date": "2026-12-18",
+   "title": "Finance Ministry issues taxonomy to define what counts as climate finance",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/finance-ministry-issues-taxonomy-to-define-what-counts-as-climate-finance/article71831800.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMTg1Mi5lY2U",
+   "date": "2026-12-18",
+   "title": "Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/karnataka/prevalence-of-anaemiaamong-anganwadi-children-declines-to-356-in-karnataka-says-health-minister/article71831852.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMTUyMS5lY2U",
+   "date": "2026-12-18",
+   "title": "Forest Department will study ‘unusual’ elephant behaviour before deciding on action, says Karnataka Chief Minister D.K. Shivakumar",
+   "summary": "A total of 34 deaths due to man-animal conflict have been reported this year, of which nearly 80% were owing to elephant attacks: Reddy",
+   "link": "https://www.thehindu.com/news/national/karnataka/forest-department-will-study-unusual-elephant-behaviour-before-deciding-on-action-says-karnataka-chief-minister-dk-shivakumar/article71831521.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMjExNi5lY2U",
+   "date": "2026-12-18",
+   "title": "Trump-led 'Board of Peace' says Egypt to help train Gaza police",
+   "summary": "Hamas announced in July that it was disbanding its governing body to facilitate the transfer of Gaza's administration to a nascent technocratic Palestinian committee called the National Committee for the Administration of Gaza (NCAG).",
+   "link": "https://www.thehindu.com/news/international/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police/article71832116.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzE0OTYuZWNl",
+   "date": "2026-12-18",
+   "title": "Sri Lanka, China agree to strengthen maritime cooperation",
+   "summary": "Both sides agreed to “enhance communication and coordination between the maritime departments of the two countries and actively promote cooperation and exchanges in relevant areas”, the statement said",
+   "link": "https://www.thehindu.com/news/international/sri-lanka-china-agree-to-strengthen-maritime-cooperation/article71831496.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
