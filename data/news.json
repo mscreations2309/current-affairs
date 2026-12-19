@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-18T22:45:35.303Z",
+ "updated": "2026-12-19T02:07:30.660Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTgzMzkyMS5lY2U",
+   "date": "2026-12-19",
+   "title": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
+   "summary": "U.S. sanctions Tuticorin-based Aacen Shipping Agencies and Mumbai-based customs broker U.M. Khona and Co. for facilitating Iranian petroleum product trade under Operation Economic Outcast",
+   "link": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "kZW1lbnRpYS0xMTAxMTgyNC8",
+   "date": "2026-12-19",
+   "title": "Lung cancer in non-smokers, heart disease, dementia: What air pollution may be doing to your body",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-health/air-pollution-health-effects-lung-cancer-heart-disease-dementia-11011824/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Health & Social Issues",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTgzMjgwOS5lY2U",
    "date": "2026-12-19",
@@ -18,6 +56,42 @@
     "GS-2",
     "GS-3",
     "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMTYwMC5lY2U",
+   "date": "2026-12-19",
+   "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+   "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy",
+   "link": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzE3ODkuZWNl",
+   "date": "2026-12-19",
+   "title": "Human-elephant conflicts have affected 9.9% of Wayanad, says study",
+   "summary": "The study found that elephant-related risks were concentrated mainly in eastern Wayanad, while wild boar conflict was spread across several parts of the district. Monkey-related conflict was more likely in the north-western region, while the risk of encounters with tigers and leopards was higher along the eastern forest fringes",
+   "link": "https://www.thehindu.com/news/national/kerala/human-elephant-conflicts-have-affected-99-of-wayanad-says-study/article71831789.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -178,6 +252,25 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzMTMwMC5lY2U",
+   "date": "2026-12-19",
+   "title": "Ethical responsibility of written word assumes greater significance in age of AI and competing narratives: President Droupadi Murmu",
+   "summary": "The President said that one of the many salient features of this festival is its four-language format, bringing Sanskrit, Tamil, English, and French together",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/ethical-responsibility-of-written-word-assumes-greater-significance-in-age-of-ai-and-competing-narratives-president-droupadi-murmu/article71831300.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
    ],
    "score": 2,
    "important": false
