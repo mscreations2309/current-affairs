@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-19T07:52:07.976Z",
+ "updated": "2026-12-19T14:08:06.358Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE4MzQ0NzAuZWNl",
+   "date": "2026-12-19",
+   "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+   "summary": "In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance",
+   "link": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
   {
    "id": "ydGljbGU3MTgzMzkyMS5lY2U",
    "date": "2026-12-19",
@@ -71,6 +90,25 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM1MDM1LmVjZQ",
+   "date": "2026-12-19",
+   "title": "Swadeshi Jagran Manch welcomes India’s trade deals with EU, Canada and U.S.",
+   "summary": "The deals will create new opportunities for exports, investment and employment, says Ashwani Mahajan, national co-convenor of the RSS-affiliated organisation. India’s concerns over agricultural and dairy sectors have been adequately addressed, he says",
+   "link": "https://www.thehindu.com/news/national/swadeshi-jagran-manch-welcomes-indias-trade-deals-with-eu-canada-and-us/article71835035.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 4,
    "important": false
@@ -197,6 +235,25 @@
     "Polity & Governance"
    ],
    "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzQ5NDkuZWNl",
+   "date": "2026-12-19",
+   "title": "Pakistan condemns killing of 'civilian' by BSF",
+   "summary": "On December 17, the Border Security Force killed an armed Pakistani intruder along the International Border in Punjab's Ferozepur district",
+   "link": "https://www.thehindu.com/news/international/pakistan-condemns-killing-of-civilian-by-bsf/article71834949.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
     "GS-2"
    ],
    "score": 3,
@@ -558,6 +615,181 @@
    ],
    "gs": [
     "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzQ5MTcuZWNl",
+   "date": "2026-12-19",
+   "title": "Kodagu tragedy: Pellet injuries raise suspicion of human provocation behind tusker’s aggression",
+   "summary": "Forest officials say it is yet to be established whether the elephant sustained the injuries on Friday or had been carrying them for some time",
+   "link": "https://www.thehindu.com/news/national/karnataka/kodagu-tragedy-pellet-injuries-raise-suspicion-of-human-provocation-behind-tuskers-aggression/article71834917.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzQ4NDYuZWNl",
+   "date": "2026-12-19",
+   "title": "Bihar Youth Congress targets Tejashwi, sends ₹101 money orders over RJD's stand on delimitation Bill",
+   "summary": "The youth Congress leader alleged that Independent MP Pappu Yadav also received ₹150 crore to vote in favour of the delimitation Bill",
+   "link": "https://www.thehindu.com/news/national/bihar/bihar-youth-congress-targets-tejashwi-sends-101-money-orders-over-rjds-stand-on-delimitation-bill/article71834846.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNTA5NS5lY2U",
+   "date": "2026-12-19",
+   "title": "Andhra Pradesh govt. working out a plan to set up Social Stock Exchange, says Chief Minister Chandrababu Naidu",
+   "summary": "It proposes to bring the entity under the supervision of the Securities and Exchange Board of India, says the Chief Minister, while asserting that due priority is being accorded to delivering good governance and achieving economic development",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-govt-working-out-a-plan-to-set-up-social-stock-exchange-says-chief-minister-chandrababu-naidu/article71835095.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNTA5MC5lY2U",
+   "date": "2026-12-19",
+   "title": "Regulation, not ban needed to safeguard children on social media: NCPCR",
+   "summary": "On how the NCPCR will ensure compliance, its chairperson Valeti Premchand, in a press conference, said it expects full cooperation from the technology companies",
+   "link": "https://www.thehindu.com/news/national/regulation-not-ban-needed-to-safeguard-children-on-social-media-ncpcr/article71835090.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM1MDUyLmVjZQ",
+   "date": "2026-12-19",
+   "title": "ED’s money laundering probe leads to discovery of food ancillary units adulterating ghee with palmolein oil",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/eds-money-laundering-probe-leads-to-discovery-of-food-ancillary-units-adulterating-ghee-with-palmolein-oil/article71835052.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNDkzMC5lY2U",
+   "date": "2026-12-19",
+   "title": "Northwest India will be ‘the worst sufferer’ of delimitation: Manish Tewari",
+   "summary": "There will be increase of only 22 seats in northwest India, including J&K, Himachal Pradesh, Punjab, Haryana, Delhi, and Chandigarh, if the Act is implemented, Congress MP from Chandigarh says",
+   "link": "https://www.thehindu.com/news/national/northwest-india-will-be-the-worst-sufferer-of-delimitation-manish-tewari/article71834930.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM0ODg4LmVjZQ",
+   "date": "2026-12-19",
+   "title": "AAP did not deliver on its promises after coming to power in Punjab: Nayab Singh Saini",
+   "summary": "Poll promises, including 25 lakh jobs for youth, procurement of farmers’ entire crop at the MSP, and an eradication of the drug menace within three to six months remain unfulfilled, says Haryana Chief Minister",
+   "link": "https://www.thehindu.com/news/national/punjab/aap-did-not-deliver-on-its-promises-after-coming-to-power-in-punjab-nayab-singh-saini/article71834888.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM0Njg4LmVjZQ",
+   "date": "2026-12-19",
+   "title": "Chalapathi University showcases 245 innovations at Innoverse 2026",
+   "summary": "Photo being uploaded The exhibits, spread across three blocks, have been presented by the Schools of Computing Sciences, Engineering, Pharmaceutical Sciences, and Business and Management. Students from 25 educational institutions in Guntur district are participating, and entry is free, says Registrar Rama Rao Nadendla",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/chalapathi-university-showcases-245-innovations-at-innoverse-2026/article71834688.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM0ODM3LmVjZQ",
+   "date": "2026-12-19",
+   "title": "Telangana HC order rejects Vijaya Reddy’s contention, clears path for Khairatabad by-poll",
+   "summary": "In the backdrop of Telangana High Court pronounced on Saturday, the Election Commission of India has to take a call on conducting by-election in Khairatabad",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-hc-order-rejects-vijaya-reddys-contention-clears-path-to-conduct-by-poll-in-khairatabad/article71834837.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODMwMzI1LmVjZQ",
+   "date": "2026-12-19",
+   "title": "Why extreme heat hits India’s women harder",
+   "summary": "Rising temperatures are making women angrier, yet the psychological toll remains overlooked in public health",
+   "link": "https://www.thehindu.com/sci-tech/health/extreme-heat-and-womens-health/article71830325.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
