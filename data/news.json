@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-19T18:23:53.180Z",
+ "updated": "2026-12-19T22:05:40.289Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTgzNTU0NC5lY2U",
+   "date": "2026-12-20",
+   "title": "‘Just a brief pause’: Rohit Pawar hospitalised after Nagpur farmers’ protest",
+   "summary": "He was agitating in Nagpur during the Winter Session of the Maharashtra Legislature, urging immediate financial and policy action for drought-affected farmers, agricultural labourers and rural women.",
+   "link": "https://www.thehindu.com/news/national/maharashtra/just-a-brief-pause-rohit-pawar-hospitalised-after-sustained-agitation-for-farmers/article71835544.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNjI3Ni5lY2U",
+   "date": "2026-12-20",
+   "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
+   "summary": "The fraudsters exploited vulnerabilities in the bank's portal to compromise its system",
+   "link": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM2MzM3LmVjZQ",
+   "date": "2026-12-20",
+   "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+   "summary": "U.S. President Donald Trump’s reluctance to release more documents related to the disgraced financier and sex offender Epstein has stoked speculation about what is in the files",
+   "link": "https://www.thehindu.com/news/international/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/article71836337.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "cnRpY2xlNzE4MzQ0NzAuZWNl",
    "date": "2026-12-19",
@@ -330,6 +387,44 @@
    "topics": [
     "International Relations",
     "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM2MTEzLmVjZQ",
+   "date": "2026-12-19",
+   "title": "Doral Declaration | No consensus",
+   "summary": "The Miami G20 summit’s final document calls for regulatory modernisation and innovation but omits references to climate change and major global conflicts",
+   "link": "https://www.thehindu.com/news/international/doral-declaration-no-consensus/article71836113.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNjEwMi5lY2U",
+   "date": "2026-12-19",
+   "title": "Mark Carney | The search for a liberal ‘third way’",
+   "summary": "The Canadian Prime Minister is seeking a third path in domestic and foreign policy, keeping clear of global rivalries, deepening cooperation among middle powers and balancing regulation with economic growth",
+   "link": "https://www.thehindu.com/news/international/mark-carney-the-search-for-a-liberal-third-way/article71836102.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
    ],
    "gs": [
     "GS-2",
