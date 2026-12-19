@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:08:06.358Z",
+ "updated": "2026-12-19T18:23:53.180Z",
  "items": [
   {
    "id": "cnRpY2xlNzE4MzQ0NzAuZWNl",
@@ -255,6 +255,85 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNTUxMy5lY2U",
+   "date": "2026-12-19",
+   "title": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
+   "summary": "UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation",
+   "link": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM1MTQ0LmVjZQ",
+   "date": "2026-12-19",
+   "title": "Rural employment scheme provided only 25 days of work against 125-day guarantee: Report",
+   "summary": "Of the 3.8 crore households that demanded work, only 2.7 crore received it, a report released by the NREGA Sangharsh Morcha (NSM), a national collective of workers’ organisations and unions from over 15 States, on December 19 revealed",
+   "link": "https://www.thehindu.com/news/national/rural-employment-scheme-provided-only-25-days-of-work-against-125-day-guarantee-report/article71835144.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNjA3MC5lY2U",
+   "date": "2026-12-19",
+   "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+   "summary": "The President’s remarks also came days after the Defense Ministry said a string of sabotage attempts allegedly coordinated by Russia had been foiled in recent months",
+   "link": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM1ODI3LmVjZQ",
+   "date": "2026-12-19",
+   "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+   "summary": "The killings ​were the deadliest incident for the UN Disengagement ⁠Observer Force in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the UN-maintained buffer zone",
+   "link": "https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -790,6 +869,147 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNjEzMi5lY2U",
+   "date": "2026-12-19",
+   "title": "Avakai-2 festival concludes, evokes good response from public",
+   "summary": "Thanking the people of Vijayawada, Tourism Minister announces that the third edition of the festival will be held in city in December 2027; says State working towards strengthening the tourism and cultural sectors",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/avakai-2-festival-concludes-evokes-good-response-from-public/article71836132.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNDM0Mi5lY2U",
+   "date": "2026-12-19",
+   "title": "Poor public toilets, inadequate charging infrastructure pose challenges for Bengaluru’s women auto drivers",
+   "summary": "Several women auto drivers said they were often denied access to toilets inside malls and restaurants, while poorly maintained public facilities forced them to restrict water consumption or return home to use the toilet, disrupting their work.",
+   "link": "https://www.thehindu.com/news/national/karnataka/poor-public-toilets-inadequate-charging-infrastructure-pose-challenges-for-bengalurus-women-auto-drivers/article71814342.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM1NTkyLmVjZQ",
+   "date": "2026-12-19",
+   "title": "Man held over AI-generated tiger image triggering panic in Nellore village",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/man-held-over-ai-generated-tiger-image-triggering-panic-in-nellore-village/article71835592.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzU0MTguZWNl",
+   "date": "2026-12-19",
+   "title": "RTI online portal operational across Keralam, State govt. tells High Court",
+   "summary": "Citizens can file RTI applications through the portal and make payments online using the e-Treasury facility, the State govt. tells the court",
+   "link": "https://www.thehindu.com/news/national/kerala/rti-online-portal-operational-across-keralam-state-govt-tells-high-court/article71835418.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNjA2NS5lY2U",
+   "date": "2026-12-19",
+   "title": "UN extends peacekeeping mission in Congo for year",
+   "summary": "The resolution extending the mandate of the UN peacekeeping force sets a troop ceiling of 11,500 military personnel, 600 military observers and 1,713 international police",
+   "link": "https://www.thehindu.com/news/international/un-extends-peacekeeping-mission-in-congo-for-year/article71836065.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Health & Social Issues",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzUzMTQuZWNl",
+   "date": "2026-12-19",
+   "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+   "summary": "Hamas political bureau member Bassem Naim called the premier’s comments the day before ‘a blatant disregard for everything agreed upon with the Board of Peace’",
+   "link": "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzU3MDYuZWNl",
+   "date": "2026-12-19",
+   "title": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study",
+   "summary": "Researchers at the University of Glasgow investigated the long-term impact of taking preventive statin treatment, comparing data from both arms of the original study: those originally given statin treatment and those given a placebo for five years",
+   "link": "https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTc2OTM1MDU4MjguaHRtbA",
+   "date": "2026-12-19",
+   "title": "Apples, soya oil and animal feed: India offers tariff cuts on US farm products it already imports. What does it mean?",
+   "summary": "India is offering limited tariff concessions on US apples, soybean oil and animal feed through quotas, while keeping sensitive farm sectors such as dairy and cereals protected.",
+   "link": "https://www.livemint.com/economy/apples-soya-oil-and-animal-feed-india-offers-tariff-cuts-on-us-farm-products-it-already-imports-what-does-it-mean-11797693505828.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
