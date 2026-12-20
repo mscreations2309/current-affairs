@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:55:06.299Z",
+ "updated": "2026-12-20T06:16:52.523Z",
  "items": [
   {
    "id": "ydGljbGU3MTgzNTU0NC5lY2U",
@@ -61,6 +61,85 @@
    "important": false
   },
   {
+   "id": "J0aWNsZTcxODM3NTA2LmVjZQ",
+   "date": "2026-12-20",
+   "title": "Delhi’s air quality remains ‘poor’ as temperature dips to 7.4°C",
+   "summary": "The Air Quality Index (AQI) stood at 288 at 9 a.m., according to the Sameer app",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhis-air-quality-remains-poor-as-temperature-dips-to-74c/article71837506.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNTQ5OS5lY2U",
+   "date": "2026-12-20",
+   "title": "India’s ignominious top three: Chennai ranked third in road accident deaths; Delhi holds the top slot; Bengaluru just shy of the pinnacle",
+   "summary": "According to a report released by the Ministry of Road Transport and Highways, in 2025, Chennai recorded 503 deaths due to accidents on its roads. Though a small reduction from last year, this number places the city in the number three slot on the list of metros recording alarming road accident statistics",
+   "link": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNzQ3Ny5lY2U",
+   "date": "2026-12-20",
+   "title": "All-party meeting underway ahead of Winter Session; Opposition likely to raise SIR, tribal rights, banking reforms",
+   "summary": "The meeting is being chaired by Defence Minister Rajnath Singh and was convened by Parliamentary Affairs Minister Kiren Rijiju",
+   "link": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNzMzOC5lY2U",
+   "date": "2026-12-20",
+   "title": "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments",
+   "summary": "Miguel Diaz-Canel’s comments came amid speculation that the United States could take military action in Cuba, potentially by the end of the year",
+   "link": "https://www.thehindu.com/news/international/cuban-president-vows-hell-on-earth-if-attacked-after-trump-comments/article71837338.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTgzNjI3Ni5lY2U",
    "date": "2026-12-20",
    "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
@@ -110,6 +189,150 @@
    ],
    "gs": [
     "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Mzc1MDAuZWNl",
+   "date": "2026-12-20",
+   "title": "India-EU FTA to open fresh opportunities for Swedish firms: Trade envoy",
+   "summary": "Swedish Trade Commissioner Erik Odar says the agreement will improve market access, strengthen supply chains and encourage local investment",
+   "link": "https://www.thehindu.com/news/national/india-eu-fta-to-open-fresh-opportunities-for-swedish-firms-trade-envoy/article71837500.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Mzc0MjYuZWNl",
+   "date": "2026-12-20",
+   "title": "CPI(M) demands permanent school building for Piribanda tribal village",
+   "summary": "The mud walls and tin shed, put up with the villagers’ help, could collapse in rain or strong wind, says Party district secretariat member",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-demands-permanent-school-building-for-piribanda/article71837426.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM3NDY3LmVjZQ",
+   "date": "2026-12-20",
+   "title": "Medical equipment irregularities case: Allahabad High Court directs Registrar General to keep BHU enquiry reports in custody",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/medical-equipment-irregularities-case-allahabad-high-court-directs-registrar-general-to-keep-bhu-enquiry-reports-in-custody/article71837467.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Mzc0MzQuZWNl",
+   "date": "2026-12-20",
+   "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+   "summary": "The mission is in touch with the shipping company’s agent and is “in the process of issuing the necessary travel documents” to facilitate the seafarers’ return to India “at the earliest”",
+   "link": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM1NTE0LmVjZQ",
+   "date": "2026-12-20",
+   "title": "Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore",
+   "summary": "GVMC Commissioner Ketan Garg urged households to cut plastic use, segregate waste at the source, compost wet waste and install rooftop solar panels",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-civic-body-unveils-24-sanitation-vehicles-worth-425-crore/article71835514.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM0MTk4LmVjZQ",
+   "date": "2026-12-20",
+   "title": "Delta force: When community steps up to secure water",
+   "summary": "Sinking groundwater level in the Cauvery delta is uniting communities that have embarked on a movement to save neighbourhood lakes and tanks with the help of several organisations. Above and beyond these local initiatives, the question is what the government will do to shield the farmers from water crisis in the future",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/delta-force-when-community-steps-up-to-secure-water/article71834198.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNzQwNC5lY2U",
+   "date": "2026-12-20",
+   "title": "SpaceX aims again for double catch on Starship rocket launch",
+   "summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
+   "link": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "dmF6VTFkV1EzUWswND9vYz01",
+   "date": "2026-12-20",
+   "title": "AI is threatening Indian IT companies’ revenues. Could the cybersecurity boom offer relief?",
+   "summary": "AI is threatening Indian IT companies’ revenues. Could the cybersecurity boom offer relief? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0wxRWtkdW13WHNDbk85Nm5BaWMyWnI1UWI0QXZFTEloMWxQWnV3SG5KTGtTYmc2NXlsc0MzZzJ4OEJ6V1NVWGcyc0JYei1qSUVNUllaenoteDFDTmZfMk9QSm1PY1lkT3VYOE1TVkpJb2NwZTE4dmlrLXZpX0dJSjNaNFBtNDJ5RDFQUm9YUWlpaVI2N3owU2VXbFlGdjd5QjVGNU1ycmFWM3BiX0I0YXpwMC15RTc5MXfSAcABQVVfeXFMTmRrUmdlcjh0bjZpYTdpbWc5emJFSHo0RmhKQ2lFZzJKTE9MZ2xDb0FxM1M5V1V3WTNqLTRMbG5lR0VDVjgxOS1YdElDcVdoc1E2WFcwbEFRZmJCeGVTTWVwSE1oYlNRVkVJSHR2bVltWDl3bE05TGROekZ5LWdrOGo1Q1hVOTdEaVFWNVF5TzMxMENWTW84NlBPUUF2YjdXRjRsNjlIUEhSb2p3UGo4US1pRWVNWGZvazU1dWQ3Qk04?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
     "GS-3"
    ],
    "score": 2,
