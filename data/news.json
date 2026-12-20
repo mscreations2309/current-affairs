@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:05:40.289Z",
+ "updated": "2026-12-20T00:55:06.299Z",
  "items": [
   {
    "id": "ydGljbGU3MTgzNTU0NC5lY2U",
@@ -20,6 +20,44 @@
     "GS-1"
    ],
    "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM2MzYzLmVjZQ",
+   "date": "2026-12-20",
+   "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+   "summary": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
+   "link": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM2MzYxLmVjZQ",
+   "date": "2026-12-20",
+   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "summary": "Benjamin Netanyahu has accused Mr. Eisenkot, a former military chief, of aligning with ‘terror supporters’",
+   "link": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
    "important": false
   },
   {
@@ -54,6 +92,25 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzYzNjAuZWNl",
+   "date": "2026-12-20",
+   "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
+   "summary": "Confirmed ‌intelligence ⁠revealed the vessel’s active involvement in ⁠narco-trafficking, according to Southern Command.",
+   "link": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -429,6 +486,23 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzU2MTMuZWNl",
+   "date": "2026-12-19",
+   "title": "When Madras High Court toyed with the idea of having ‘financial emergency’ declared in Tamil Nadu",
+   "summary": "On November 11, 2016, a three-judge Bench of the Court — Chief Justice S.K. Kaul and Justices T.S. Sivagnanam and R. Mahadevan — castigated the T.N. government for failing to allocate adequate funds for the judiciary and questioned whether the State was facing a ‘financial emergency’",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/when-madras-high-court-toyed-with-the-idea-of-having-financial-emergency-declared-in-tamil-nadu/article71835613.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -1105,6 +1179,25 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzNjExNS5lY2U",
+   "date": "2026-12-19",
+   "title": "Geoff Dyer, Tishani Doshi explore intersections of music, literature, and physicality",
+   "summary": "They draw parallels between Indian classical music and creative writing during a conversation on ‘Writing Across Borders’, organised as part of The Hindu Lit for Life.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/geoff-dyer-tishani-doshi-explore-intersections-of-music-literature-and-physicality/article71836115.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
    ],
    "score": 2,
    "important": false
