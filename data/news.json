@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-20T18:20:03.582Z",
+ "updated": "2026-12-20T22:20:39.555Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTgzODcyOS5lY2U",
+   "date": "2026-12-21",
+   "title": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
+   "summary": "The government is also expected to reiterate its support for women’s reservation while articulating its concerns about the delimitation exercise and its possible impact on southern States.",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzgxNDcuZWNl",
+   "date": "2026-12-21",
+   "title": "Haryana Congress holds women’s empowerment, leadership training camp",
+   "summary": "The Haryana Pradesh Congress has become the first State Congress Committee in the country to launch the women’s empowerment and leadership campaign",
+   "link": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgzOTE2Ni5lY2U",
+   "date": "2026-12-21",
+   "title": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
+   "summary": "The police are examining the technical aspects of the cyber intrusion, including its source, with the assistance of ethical hackers and technical experts.",
+   "link": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM4NzU3LmVjZQ",
+   "date": "2026-12-21",
+   "title": "Agriculture success in India but challenges remain",
+   "summary": "Technology and regional cooperation, and support by institutions can help build resilient agricultural futures",
+   "link": "https://www.thehindu.com/opinion/op-ed/agriculture-success-in-india-but-challenges-remain/article71838757.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzkwMjguZWNl",
+   "date": "2026-12-21",
+   "title": "Measure the brain, don’t judge the mind",
+   "summary": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
+   "link": "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "J0aWNsZTcxODM1MjU5LmVjZQ",
    "date": "2026-12-20",
@@ -935,6 +1029,25 @@
    "link": "https://www.thehindu.com/sci-tech/health/economic-crisis-rather-than-social-media-use-influenced-adolescents-eating-habits-in-developing-countries-during-the-pandemic/article71839014.ece",
    "source": "The Hindu",
    "section": "Health",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTc3ODg3MzgyMjIuaHRtbA",
+   "date": "2026-12-20",
+   "title": "US witnesses first net migration loss in over 70 years: What are the possible economic consequences?",
+   "summary": "The US recorded net migration loss for the first time in 72 years, with 28,344 more people leaving than arriving between mid-2025 and mid-2026. Experts warn that immigration restrictions, low birthrates and an aging population could slow economic growth and strain retirement and healthcare schemes.",
+   "link": "https://www.livemint.com/economy/us-witnesses-first-net-migration-loss-in-over-70-years-what-are-the-possible-economic-consequences-11797788738222.html",
+   "source": "Mint",
+   "section": "Economy",
    "topics": [
     "Economy",
     "Health & Social Issues"
