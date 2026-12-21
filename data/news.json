@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-21T02:01:26.966Z",
+ "updated": "2026-12-21T08:51:36.197Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTgxNzMyNC5lY2U",
+   "date": "2026-12-21",
+   "title": "A flyover for animals is not a wild idea; check out the wildlife crossings in Canada, Singapore, U.S.",
+   "summary": "As people push the boundaries of forests seeking land for agriculture and urbanisation, they are increasingly shrinking the space for animals, leading to conflict with wildlife, at times, with fatal consequences on both sides",
+   "link": "https://www.thehindu.com/news/national/karnataka/human-animal-elephant-conflictin-karnataka-wallis-annenberg-wildlife-crossing-flyover-solutions/article71817324.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODQwMDM4LmVjZQ",
+   "date": "2026-12-21",
+   "title": "Yogi Adityanath invokes Charan Singh, Vajpayee on farmer welfare, highlights Govt schemes",
+   "summary": "Referring to their birth anniversaries later this week, he said December 23 is observed as National Farmers' Day in honour of Charan Singh, while December 25 is celebrated as Good Governance Day to mark Vajpayee's birth anniversary",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-invokes-charan-singh-vajpayee-on-farmer-welfare-highlights-govt-schemes/article71840038.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODQwMDM0LmVjZQ",
+   "date": "2026-12-21",
+   "title": "Bangladesh unrest: Army officers serving with paramilitary BGB granted sweeping magistracy powers",
+   "summary": "Commissioned army officers of captain rank and above serving on deputation with the Border Guard Bangladesh (BGB) would be able to exercise these powers, says order issued by the Ministry of Public Administration",
+   "link": "https://www.thehindu.com/news/international/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers/article71840034.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
   {
    "id": "ydGljbGU3MTgzODcyOS5lY2U",
    "date": "2026-12-21",
@@ -33,6 +94,43 @@
     "Economy"
    ],
    "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Mzk5NzEuZWNl",
+   "date": "2026-12-21",
+   "title": "Parliament Winter Session LIVE: Rajya Sabha adjourned again; sloganeering continues in Lok Sabha",
+   "summary": "Rajya Sabha is briefly adjourned as soon as it reassembles; Lok Sabha continues with its business even as Opposition raises slogans",
+   "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM5OTY1LmVjZQ",
+   "date": "2026-12-21",
+   "title": "South Korea says it held no talks with U.S. on troop withdrawal or cuts",
+   "summary": "A Ministry spokesperson told a ⁠regular briefing the issue had not been raised ‌in consultations between their defence authorities, such as a meeting of Defence Ministers last week",
+   "link": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
     "GS-3"
    ],
    "score": 3,
@@ -125,6 +223,120 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDA0MDguZWNl",
+   "date": "2026-12-21",
+   "title": "Raid on Vijayan’s house: HC seeks report as probe into attack on ED personnel ‘falters’",
+   "summary": "The HC issued notice to the State Government, the State Police Chief, the CBI, the SHO of Museum Police Station, and the Centre",
+   "link": "https://www.thehindu.com/news/cities/Kochi/the-hc-issued-notice-to-the-state-government-the-state-police-chief-the-cbi-the-sho-of-museum-police-station-and-the-centre/article71840408.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQwMjY5LmVjZQ",
+   "date": "2026-12-21",
+   "title": "Protest a democratic right, but Assembly vandalism unacceptable: Chhattisgarh CM Sai",
+   "summary": "‘Everyone has the right to express their views and stage protests in a democracy, but entering the temple of democracy and vandalising property is not the way. Such an act is completely unjustified and is being condemned.’ says CM sai",
+   "link": "https://www.thehindu.com/news/national/chhattisgarh/protest-a-democratic-right-but-assembly-vandalism-unacceptable-chhattisgarh-cm-sai/article71840269.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Mzc5ODEuZWNl",
+   "date": "2026-12-21",
+   "title": "What does the Chinakuri tragedy reveal about the state of mine safety in India? | Explained",
+   "summary": "What is a gassy mine? What happened at the same colliery in 1958? Why does no one know how many miners were underground when the blast occurred? What caused the miners’ deaths? What risks do rescuers face underground? What do past mine disasters and rising death figures reveal?",
+   "link": "https://www.thehindu.com/news/national/what-does-the-chinakuri-tragedy-reveal-about-the-state-of-mine-safety-in-india-explained/article71837981.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Mzc5NDEuZWNl",
+   "date": "2026-12-21",
+   "title": "Training programme on scientific groundwater management in Kalaburagi",
+   "summary": "The participants stressed on the need for greater institutional awareness, effective co-ordination among government departments, and collaboration between scientists, academicians and other stakeholders to ensure sustainable groundwater management",
+   "link": "https://www.thehindu.com/news/national/karnataka/training-programme-on-scientific-groundwater-management-in-kalaburagi/article71837941.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM5OTc0LmVjZQ",
+   "date": "2026-12-21",
+   "title": "Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq",
+   "summary": "Shipping Ministry said it is in regular contact with the ship management company and the concerned authorities to ensure the ongoing security and well-being of the seafarers",
+   "link": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MDM2Ni5lY2U",
+   "date": "2026-12-21",
+   "title": "Earthquake of magnitude 3.9 strikes Afghanistan",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/international/earthquake-of-magnitude-39-strikes-afghanistan/article71840366.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
    ],
    "score": 2,
    "important": false
@@ -1500,6 +1712,23 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MzQ5OTIuZWNl",
+   "date": "2026-12-19",
+   "title": "AI spots flaws peer-reviewers miss, yet only humans can size up studies",
+   "summary": "Scientists generally review papers alongside their own research and other professional duties, and usually without pay. Reviewing even minor shortcomings can consume much of that time; by taking over some routine checks, AI can help human reviewers devote more time to assessing the scientific merit and clinical relevance of research",
+   "link": "https://www.thehindu.com/sci-tech/science/ai-spots-flaws-peer-reviewers-miss-yet-only-humans-can-size-up-studies/article71834992.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
