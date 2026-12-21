@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:20:39.555Z",
+ "updated": "2026-12-21T02:01:26.966Z",
  "items": [
   {
    "id": "ydGljbGU3MTgzODcyOS5lY2U",
@@ -19,6 +19,23 @@
     "GS-3"
    ],
    "score": 4,
+   "important": false
+  },
+  {
+   "id": "MTc5Nzc1MzY5MDc0Ni5odG1s",
+   "date": "2026-12-21",
+   "title": "The customs thicket is next on India's chopping block",
+   "summary": "The budget may simplify customs duties by grouping imports into inputs, intermediate goods and finished products, with the lowest rates for inputs and highest for finished goods. The proposal aims to reduce manufacturing costs, encourage domestic value addition and simplify compliance",
+   "link": "https://www.livemint.com/economy/india-customs-duty-rationalization-union-budget-slabs-manufacturing-11797753690746.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
    "important": false
   },
   {
@@ -91,6 +108,23 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "WnZZV1k1VnpaMWVGRT9vYz01",
+   "date": "2026-12-21",
+   "title": "Why Chhattisgarh’s tribals stormed the Assembly: The 15 demands behind the protest",
+   "summary": "Why Chhattisgarh’s tribals stormed the Assembly: The 15 demands behind the protest The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd1gyLUg5Nnk0NWQwZTk5SnFUd2ZWdDVFVVYybHdLZmthdHFoNUl4UDR2YmIxYk1IdnJDSDBtOEZtNWJHbUhjcFN1a3RiQ0pwTktka2FSM3Rkb1pYSC0yNGVsaHh3bmdiQjlVQUJIQW5iaE5DYlNYdTdrRHBDR21ZYWk3a1hEdTI4bmRzeHRqX05aMGExLW1XYnkzcXpuOWc2dENoUlFZNElrNkx6TUZ4U0ZGVmo3X3psa1JrTUNHTdIBxgFBVV95cUxPS2p2RlFtbnZUcWZ6VGpPT3VOMURTMThBSVNtSzBMSktiZm1EbWFKdnFVVTFWaDR2SzBheGRSQlNQbFVsRUNsbGY3Wmpuc2FDMGtJM2VTS0txU0E5aFBTbHZ1SUVkSS1nU2RxTDBjLVk2UHNLYk8xamJERXRrV3UyR0YzWDJxM3BKdkpUV3MzZU9sRkJ0WXozTDZXTWdVdnowWnFwMUQyTl92SDdpZnc4dmJ4U3lHSDFkM0hsSXZvYWY5VzZ1eFE?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
@@ -1055,6 +1089,25 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODM4OTExLmVjZQ",
+   "date": "2026-12-20",
+   "title": "Demographic fears shared priority of Hindu, Christian nationalists in India, U.S.",
+   "summary": "While at Mumbai conference, Amit Shah called for three Ds, Detect, Delete, Deport, at the TPUSA Phoenix conference, U.S. Secretary of War Pete Hegseth suggested a four-B prescription: Bible, Babies, Border, Bullet",
+   "link": "https://www.thehindu.com/news/national/demographic-fears-shared-priority-of-hindu-christian-nationalists-in-india-us/article71838911.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 2,
    "important": false
