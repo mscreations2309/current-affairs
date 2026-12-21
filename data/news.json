@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-21T08:51:36.197Z",
+ "updated": "2026-12-21T18:55:10.174Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTg0MjUyNi5lY2U",
+   "date": "2026-12-22",
+   "title": "Madras High Court launches e-services through Arattai mobile app",
+   "summary": "Chief Justice Sushrut Arvind Dharmadhikari launches the new citizen centric service through an app developed in India",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-launches-e-services-through-arattai-mobile-app/article71842526.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDE1ODIuZWNl",
+   "date": "2026-12-22",
+   "title": "Selection bias: J&K Assembly and Lieutenant Governor’s nominations",
+   "summary": "Nominated members should not be allowed to subvert popular mandate",
+   "link": "https://www.thehindu.com/opinion/editorial/selection-bias-jk-assembly-and-lieutenant-governors-nominations/article71841582.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MTUzMC5lY2U",
+   "date": "2026-12-22",
+   "title": "Not a molehill: on what constitutes the Aravalli",
+   "summary": "What constitutes the Aravalli has implications for the environment",
+   "link": "https://www.thehindu.com/opinion/editorial/not-a-molehill-on-what-constitutes-the-aravalli/article71841530.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTgxNzMyNC5lY2U",
    "date": "2026-12-21",
@@ -63,6 +116,45 @@
    "important": true
   },
   {
+   "id": "cnRpY2xlNzE4NDExNDYuZWNl",
+   "date": "2026-12-21",
+   "title": "Government seeks Lok Sabha nod to spend additional ₹1.1 lakh crore, mostly on subsidies",
+   "summary": "The first Supplementary Demand for Grants for 2026-27 involves an outgo of ₹1.1 lakh crore; a major chunk of it is for footing the ballooning subsidy bill on LPG, food, urea, and the government’s rooftop solar scheme",
+   "link": "https://www.thehindu.com/business/government-seeks-lok-sabha-nod-to-spend-additional-11-lakh-crore-mostly-on-subsidies/article71841146.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "E3OTc4NzQ0Mzg4MjkuaHRtbA",
+   "date": "2026-12-21",
+   "title": "GST bills introduced in Lok Sabha: What are the three proposed laws and what do they seek to change?",
+   "summary": "The proposed amendments will come into effect from April 1, 2027, after Parliament passes the bills and the necessary implementation steps are completed. States will also have to pass corresponding amendments in their respective legislatures to give effect to the changes under the state GST laws.",
+   "link": "https://www.livemint.com/economy/gst-bills-introduced-in-lok-sabha-what-are-the-three-proposed-laws-and-what-do-they-seek-to-change-11797874438829.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
    "id": "ydGljbGU3MTgzODcyOS5lY2U",
    "date": "2026-12-21",
    "title": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
@@ -78,6 +170,64 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDA2ODMuZWNl",
+   "date": "2026-12-21",
+   "title": "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
+   "summary": "The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000",
+   "link": "https://www.thehindu.com/business/Economy/winter-session-of-parliament-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha/article71840683.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQwNDY3LmVjZQ",
+   "date": "2026-12-21",
+   "title": "Indian healthcare in 2026: a year of expansion, prevention, and a push for medical innovation",
+   "summary": "From a nationwide HPV vaccination campaign and wider Ayushman Bharat coverage to investments in biopharmaceuticals, new AIIMS facilities and the growing use of artificial intelligence in healthcare, 2026 saw the government widen its health agenda",
+   "link": "https://www.thehindu.com/sci-tech/health/indian-healthcare-in-2026-a-year-of-expansion-prevention-and-a-push-for-medical-innovation/article71840467.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues",
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "E3OTc4NTc2OTgwMDIuaHRtbA",
+   "date": "2026-12-21",
+   "title": "Govt seeks Parliament nod for extra net spending of ₹1.10 trillion in FY27",
+   "summary": "The higher subsidy requirement follows the West Asia crisis, which erupted on 28 February after the FY27 Budget was presented, pushing up global energy prices and raising India's crude oil and fertiliser import costs.",
+   "link": "https://www.livemint.com/economy/supplementary-demands-grants-govt-seeks-parliament-nod-extra-net-spending-1-10-trillion-fy27-11797857698002.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 4,
    "important": false
@@ -132,6 +282,134 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQwMjI4LmVjZQ",
+   "date": "2026-12-21",
+   "title": "T.N. Ministerial team conducts crop damage assessment in Cuddalore, to submit report to CM",
+   "summary": "Official sources said Cuddalore district had so far received only 292.92 mm of rainfall against the normal average of 698 mm due to the El Niño impact.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-conducts-crop-damage-assessment-in-cuddalore-to-submit-report-to-cm/article71840228.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Reports & Indices",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "Prelims",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQxMjk2LmVjZQ",
+   "date": "2026-12-21",
+   "title": "President appoints J. Mishra, Nataraj as Supreme Court judges",
+   "summary": "Chief Justice of India Surya Kant is scheduled to swear them in at a ceremony in the Supreme Court, bringing the court to its full sanctioned judicial strength of 38 judges",
+   "link": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDA3MTQuZWNl",
+   "date": "2026-12-21",
+   "title": "Opposition protests on tribal rights disrupt both Houses on the first day of the Winter Session",
+   "summary": "Lok Sabha adjourned twice, Rajya Sabha thrice; Congress says Centre denied request for a debate on Adivasis’ ‘jal, jangal, zameen’ rights; Parliamentary Affairs Minister accuses Opposition of raising tribal issues for political gains",
+   "link": "https://www.thehindu.com/news/national/lok-sabha-adjourned-for-day-amid-opposition-protest-over-tribal-rights-issue/article71840714.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDIwMDAuZWNl",
+   "date": "2026-12-21",
+   "title": "Governor expresses concern over declining education quality due to delay in V-C appointments",
+   "summary": "All 20 State-run universities in Tamil Nadu are facing serious administrative uncertainty with V-C posts remaining vacant, he tells High Court",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/governor-expresses-concern-over-declining-education-quality-due-to-delay-in-v-c-appointments/article71842000.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MjQwNS5lY2U",
+   "date": "2026-12-21",
+   "title": "Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast",
+   "summary": "No one has yet been punished for the disaster, which authorities say was sparked by a fire in a warehouse where tonnes of ammonium nitrate fertiliser had been stored haphazardly for years, despite warnings to senior official",
+   "link": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQwMDY1LmVjZQ",
+   "date": "2026-12-21",
+   "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters",
+   "summary": "The ISRO has developed the Crew Module Uprighting System to ensure the upright position of the Crew Module after its splashdown in sea waters, which is one of the important crew safety requirements for the Gaganyaan mission",
+   "link": "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "dWbmxxVG5vMWIwUkI_b2M9NQ",
+   "date": "2026-12-21",
+   "title": "Pakistan-Russia relations growing closer? What Shehbaz Sharif’s visit means for India",
+   "summary": "Pakistan-Russia relations growing closer? What Shehbaz Sharif’s visit means for India The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkI3VWtzNVlrbWI1SWozMUY3TnI0NzJ1cVZfZ0lmWG15akFPRjN1WHNFc1NJY3dVeEswYVh5R3lYZEFaemw0eXRNbDhmbW9UNE85MHlBMUlZdGdPRVItOGU5akVDNnBBTlV5ZVZtaUtWcGlja1lHNGxkVVkzZklBX2tsTTRVX0s2NW96N1RZMjAzZ1FfQXZGWmtnYm9xaHV4RXZwRnl6aHpIdkt1LW50QW9QVTlFZ1pydDktd183ZlQ5X1JVdEJnckhqanFoeFFzeUHSAdgBQVVfeXFMT200UjVvcFlEXzV1eFIweWpHMUNXTjJ0OWJjbDQxOXpqTjh4LXpVQVhwRFllc2R6VWhON1VCMC1sUS1tMmJhd1JpRXNfY3Z2cXQtV0kwdnJEZTVUM0t2OXJBSGdTTHc1aGFqSjVaUWppWnAzbTJkS3JlRHlPTWpmMVdtaXVDQl9wSVZpMHhoeElMc19tSnZ2bnJFR090eWluaWNQZ1BtWDdCaml6RmJ3MW10cWp1dURCamMwMkRDQzZlMWExWEZ0SlRDM1pGN1AwVnlqTno1b0RB?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -337,6 +615,221 @@
    "gs": [
     "GS-2",
     "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDIxNDEuZWNl",
+   "date": "2026-12-21",
+   "title": "Encroachers must not be provided with alternative accommodation unless they hand over public property voluntarily: Madras High Court",
+   "summary": "Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan issue the direction while ordering removal of 2,550 encroachments at the TNUHDB tenements in VOC Nagar, Tondiarpet",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/encroachers-must-not-be-provided-with-alternative-accommodation-unless-they-hand-over-public-property-voluntarily-madras-high-court/article71842141.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDE4ODUuZWNl",
+   "date": "2026-12-21",
+   "title": "Bombay High Court restrains AI platforms from using Shreya Ghoshal’s voice",
+   "summary": "The order states the content reduces a performer to an object, takes away control over her face, voice, and body, and exposes her to ridicule and humiliation for what she has never said, sung, or done",
+   "link": "https://www.thehindu.com/news/national/bombay-high-court-restrains-ai-platforms-from-using-shreya-ghoshals-voice/article71841885.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MjM3NS5lY2U",
+   "date": "2026-12-21",
+   "title": "SC Corporation opens online window for 34 welfare schemes",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/sc-corporation-opens-online-window-for-34-welfare-schemes/article71842375.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MjMwMi5lY2U",
+   "date": "2026-12-21",
+   "title": "Mental health screening in focus at Mega PTM 5.0 in Visakhapatnam schools",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/mental-health-screening-in-focus-at-mega-ptm-50-in-visakhapatnam-schools/article71842302.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MTAwNC5lY2U",
+   "date": "2026-12-21",
+   "title": "Karnataka gives statutory recognition to official State flag and emblem",
+   "summary": "Assembly unanimously clears State Symbols Bill; misuse of flag to attract jail term; the legislation will come into force on a date notified by the State government in the Official Gazette",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-gives-statutory-recognition-to-official-state-flag-and-emblem/article71841004.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQyNDAxLmVjZQ",
+   "date": "2026-12-21",
+   "title": "Post teachers on daily wages to prevent academic disruption due to Census duty: teachers’ forums",
+   "summary": "The All Kerala School Teachers’ Association says if replacements could not be appointed, the Census operations should be rescheduled to the vacations",
+   "link": "https://www.thehindu.com/news/national/kerala/post-teachers-on-daily-wages-to-prevent-academic-disruption-due-to-census-duty-teachers-forums/article71842401.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDIyMzAuZWNl",
+   "date": "2026-12-21",
+   "title": "India, Egypt explore joint defence production and supply chain integration",
+   "summary": "Defence Minister Rajnath Singh held bilateral talks with his Egyptian counterpart, Lieutenant General Ashraf Salem Zaher, in New Delhi on Monday",
+   "link": "https://www.thehindu.com/news/national/india-egypt-explore-joint-defence-production-and-supply-chain-integration/article71842230.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQyMTg4LmVjZQ",
+   "date": "2026-12-21",
+   "title": "Kannada teaching to be made mandatory in all schools, including international schools in Karnataka",
+   "summary": "Chief Minister says government has constituted a committee comprising officials of the Industries and Labour Department to study the demand for providing employment opportunities for Kannadigas",
+   "link": "https://www.thehindu.com/news/national/karnataka/kannada-teaching-to-be-made-mandatory-in-all-schools-including-international-schools-in-karnataka/article71842188.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MjIzMS5lY2U",
+   "date": "2026-12-21",
+   "title": "Legislators ask govt. to act tough against drug menace",
+   "summary": "BJP members say one-sixth of budget outlay contributed by revenue from liquor sales",
+   "link": "https://www.thehindu.com/news/national/telangana/legislators-ask-govt-to-act-tough-against-drug-menace/article71842231.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MTExNi5lY2U",
+   "date": "2026-12-21",
+   "title": "Karnataka seeks financial assistance from Centre to address human-elephant conflict",
+   "summary": "Forest Minister Ramalinga Reddy seeks financial support for installing steel rope boundaries, regularising forest land encroachments prior to April 27, 1978, among others",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-seeks-financial-assistance-from-centre-to-address-human-elephant-conflict/article71841116.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "xNzk3ODU0OTEwMjU3Lmh0bWw",
+   "date": "2026-12-21",
+   "title": "India’s US, EU and Canada trade deals open $1 trillion market for exporters, says Piyush Goyal",
+   "summary": "The agreements offer preferential access for labour-intensive sectors, including textiles, leather, footwear and marine products, while targeting higher exports, investment and job creation.",
+   "link": "https://www.livemint.com/economy/indias-us-eu-and-canada-trade-deals-open-1-trillion-market-for-exporters-says-piyush-goyal-11797854910257.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTc4NTQ2NDczNTQuaHRtbA",
+   "date": "2026-12-21",
+   "title": "Core sector growth slows to 4.5% in November as output of fertilizer and cement contracts",
+   "summary": "The index of core industries, which tracks output across nine infrastructure sectors, had recorded growth of 3.5% in November 2025",
+   "link": "https://www.livemint.com/economy/core-sector-growth-slows-in-november-fertilizer-cement-output-crude-oil-11797854647354.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
    ],
    "score": 2,
    "important": false
