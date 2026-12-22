@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:51:17.494Z",
+ "updated": "2026-12-22T16:43:44.578Z",
  "items": [
   {
    "id": "ydGljbGU3MTg0MTYyNS5lY2U",
@@ -114,6 +114,24 @@
    "important": false
   },
   {
+   "id": "J0aWNsZTcxODQ0Nzk0LmVjZQ",
+   "date": "2026-12-22",
+   "title": "Congress supports women’s reservation, says Yathindra Siddaramaiah",
+   "summary": "Leader of the House questions BJP’s commitment to women’s representation; criticises Centre for rushing Bills through Parliament",
+   "link": "https://www.thehindu.com/news/national/karnataka/congress-supports-womens-reservation-says-yathindra-siddaramaiah/article71844794.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTg0MjUyNi5lY2U",
    "date": "2026-12-22",
    "title": "Madras High Court launches e-services through Arattai mobile app",
@@ -202,6 +220,140 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDU2NDcuZWNl",
+   "date": "2026-12-22",
+   "title": "Cancer care centre at Thengilakkadavu in Kozhikode in a state of neglect",
+   "summary": "The Kozhikode district panchayat is planning to take over the property under its Cancer Care Society",
+   "link": "https://www.thehindu.com/news/national/kerala/cancer-care-centre-at-thengilakkadavu-in-kozhikode-in-a-state-of-neglect/article71845647.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ0MDM2LmVjZQ",
+   "date": "2026-12-22",
+   "title": "Wilting crop pushes farmer to take extreme step in Thanjavur district",
+   "summary": "Shanmugam’s death has triggered concern among farmers and in political circles over the deepening crisis in the Cauvery delta as the samba and thaladi paddy crops are withering owing to the scanty rainfall under the Northeast monsoon and the lack of water from the Stanley Reservoir at Mettur.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/crop-failure-pushes-farmer-to-end-life-in-thanjavur-district/article71844036.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Economy"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ1NDcyLmVjZQ",
+   "date": "2026-12-22",
+   "title": "Army chief visits Morocco to strengthen bilateral defence ties",
+   "summary": "The Army chief will be accorded a ceremonial Guard of Honour by the Royal Armed Forces and lay a wreath at the Mausoleum of Mohammed V in Rabat",
+   "link": "https://www.thehindu.com/news/national/army-chief-visits-morocco-to-strengthen-bilateral-defence-ties/article71845472.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDU2OTYuZWNl",
+   "date": "2026-12-22",
+   "title": "Forest officers warn against wild elephant movement in Khanapur",
+   "summary": "Farmers asked to inform officers if they spot the animals",
+   "link": "https://www.thehindu.com/news/national/karnataka/forest-officers-warn-against-wild-elephant-movement-in-khanapur/article71845696.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NTY1OC5lY2U",
+   "date": "2026-12-22",
+   "title": "UDF’s liquor policy caters to liquor lobby, including other State distilleries, by disallowing liquor manufacturing units in Keralam: CPI(M)",
+   "summary": "Imports from liquor manufacturers in other States have caused huge revenue outflows, whittling down the State’s Gross Domestic Product",
+   "link": "https://www.thehindu.com/news/national/kerala/udfs-liquor-policy-caters-to-liquor-lobby-including-other-state-distilleries-by-disallowing-liquor-manufacturing-units-in-keralam-cpim/article71845658.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ2MTQyLmVjZQ",
+   "date": "2026-12-22",
+   "title": "U.S. approves possible defence package sale to Saudi Arabia",
+   "summary": "The move comes as tensions with Iran rise, and the Arabian Peninsula sees a surge in fighting between the kingdom of Crown Prince Mohammed bin Salman and Iran-allied Houthis, who control vast swaths of Yemen",
+   "link": "https://www.thehindu.com/news/international/us-approves-possible-defence-package-sale-to-saudi-arabia/article71846142.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NjM4Ni5lY2U",
+   "date": "2026-12-22",
+   "title": "Crude oil imports fall 6.2%, but import bill surges 54%",
+   "summary": "The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts.",
+   "link": "https://www.thehindu.com/business/Economy/crude-oil-imports-fall-62-but-import-bill-surges-54/article71846386.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -554,6 +706,288 @@
     "Internal Security & Defence"
    ],
    "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NjAzNS5lY2U",
+   "date": "2026-12-22",
+   "title": "Rajya Sabha clears Bill that extends amnesty for unauthorised Delhi constructions",
+   "summary": "The Bill states that there is a need for continuing the protection from punitive action granted to certain forms of unauthorised developments in the National Capital Territory of Delhi",
+   "link": "https://www.thehindu.com/news/national/rajya-sabha-clears-bill-that-extends-amnesty-for-unauthorised-delhi-constructions/article71846035.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ1NTAyLmVjZQ",
+   "date": "2026-12-22",
+   "title": "Tamil Nadu government has succumbed to pressure from Governor, says Anbumani",
+   "summary": "He demands that the Tamil Nadu government withdraw its decision to include a UGC representative in the V-C search committees for State universities",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-has-succumbed-to-pressure-from-governor-says-anbumani/article71845502.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDUyOTQuZWNl",
+   "date": "2026-12-22",
+   "title": "Forest dept. opposes Kumily panchayat move to give facilities for Sabarimala pilgrims",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/kerala/forest-dept-opposes-kumily-panchayat-move-to-give-facilities-for-sabarimala-pilgrims/article71845294.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDU5MTIuZWNl",
+   "date": "2026-12-22",
+   "title": "Health Minister urges Centre to set up AYUSH units at wellness centres in Vijayawada, Guntur",
+   "summary": "vijaHanding over a letter to Minister of State for Health and Family Welfare Prataprao Jadhav, Satya there is a need to make ayurveda and homeopathy medical services available to Central government employees, retired employees and their family members residing in the area",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/health-minister-urges-centre-to-set-up-ayush-units-at-wellness-centres-in-vijayawada-guntur/article71845912.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ1Njc2LmVjZQ",
+   "date": "2026-12-22",
+   "title": "₹2.3 crore wiped out from bank account of agriculture college in Karaikal",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/cities/puducherry/23-crore-wiped-out-from-bank-account-of-agriculture-college-in-karaikal/article71845676.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NTk5NC5lY2U",
+   "date": "2026-12-22",
+   "title": "Yaduveer takes up human-elephant conflict with Centre",
+   "summary": "Calls for urgent action to protect lives and livelihoods in forest-fringe areas",
+   "link": "https://www.thehindu.com/news/national/karnataka/yaduveer-takes-up-human-elephant-conflict-with-centre/article71845994.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDU1ODQuZWNl",
+   "date": "2026-12-22",
+   "title": "Minister orders action over poor mid-day meals at B-Camp Girls High School in Kurnool",
+   "summary": "Bharath Gupta directs Education Department officials to take action against those responsible for preparing mid-day meals at the school, emphasizing that students must be provided with quality and tasty food",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/minister-orders-action-over-poor-mid-day-meals-at-b-camp-girls-high-school-in-kurnool/article71845584.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDU4NTAuZWNl",
+   "date": "2026-12-22",
+   "title": "Ensure all eligible tribals get welfare benefits, Minister tells officials",
+   "summary": "Sandhya Rani seeks time-bound action plans to improve utilisation of ST Component funds",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/ensure-all-eligible-tribals-get-welfare-benefits-minister-tells-officials/article71845850.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NTkyMC5lY2U",
+   "date": "2026-12-22",
+   "title": "Ramakrishna Mission spends ₹713 crore on education, benefiting 2.9 lakh students in 2025-26",
+   "summary": "",
+   "link": "https://www.thehindu.com/education/ramakrishna-mission-spends-713-crore-on-education-benefiting-29-lakh-students-in-2025-26/article71845920.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDU0MTEuZWNl",
+   "date": "2026-12-22",
+   "title": "Education is key to eradicate poverty: Minister tells students",
+   "summary": "Ponguru Narayana urges students not to feel disheartened by their current circumstances, instead set high goals, study diligently, and fulfil parents’ aspirations",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/education-is-key-to-eradicate-poverty-minister-tells-students/article71845411.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDUzNDcuZWNl",
+   "date": "2026-12-22",
+   "title": "Over 69,000 child cancer admissions worth Rs 275.40 cr authorised under AB-PMJAY: Govt in RS",
+   "summary": "The reply, however, did not directly address whether the government is considering a separate vertical for childhood cancer within the country's National Cancer Control Planning",
+   "link": "https://www.thehindu.com/sci-tech/health/over-69000-child-cancer-admissions-worth-rs-27540-cr-authorised-under-ab-pmjay-govt-in-rs/article71845347.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDUwMTEuZWNl",
+   "date": "2026-12-22",
+   "title": "Patient groups flag threat to affordable medicine access in proposed patent reforms",
+   "summary": "Civil society groups oppose NITI Aayog panel proposals to restrict pre-grant patent opposition and extend patent terms; say MNC pharma firms will benefit at the cost of patients; seek full disclosure of report, consultations",
+   "link": "https://www.thehindu.com/sci-tech/health/patient-groups-flag-threat-to-affordable-medicine-access-in-proposed-patent-reforms/article71845011.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDUzNTIuZWNl",
+   "date": "2026-12-22",
+   "title": "Women living downwind of coal plant showed signs of faster ageing than men: study",
+   "summary": "The study is among the first to look at air pollution from coal-fired power plants and accelerated ageing in people living nearby",
+   "link": "https://www.thehindu.com/sci-tech/health/women-living-downwind-of-coal-plant-showed-signs-of-faster-ageing-than-men-study/article71845352.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDUwMTQuZWNl",
+   "date": "2026-12-22",
+   "title": "Five more conditions brought under National Policy for Rare Diseases",
+   "summary": "The NPRD is expanded to cover 68 diseases; eligible patients will receive financial assistance of up to ₹50 lakh at 16 notified Centres of Excellence across the country",
+   "link": "https://www.thehindu.com/sci-tech/health/five-more-conditions-brought-under-national-policy-for-rare-diseases/article71845014.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cFdRakpoZFUxS1VYYz9vYz01",
+   "date": "2026-12-22",
+   "title": "China cancels ‘Dune 3’ premiere, amid changing relationship with Hollywood",
+   "summary": "China cancels ‘Dune 3’ premiere, amid changing relationship with Hollywood The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV0wwODQ0cFdEdUhWMl9rd1lrbENnN0tnT09kZUh0aVA3SmVNUk9fTWRNTF9LNDk3REdyZEUwT0R5U1N6d3B0SGx3cVpCdGVMRlJwc1Q4R0hrMW9kQTFyZmFoRVp2VW1HbndtSC1hTExxelFORTlHNHdTSFFLRkFXc1BSSXBNN01KMUFMb0dJU1FFOVBKdUdqMjF2MjZaQ1ZZWXV3SmJZRl9ZQ0NFYkk0X0hQaWhqVDBKcHpiQzhVb9IBxgFBVV95cUxOWVNmTE5tV0RoakcteWhUTVRTQ3VoSjZFV210ajJ6bi03bFlWWTU3RVo2dVpHQUlhVFJKTGtKaHlPUlZPa3F5bDFRaG1xNWxPa1dMNmVvSUxXNURSZ1BOMUYtZzl6X2QxLVNVVWItWHVfNHdGbmQxT290bHU2T2dBYXd6MVN6OVVOLW1pbzFWblBtZ2YydHI5TDdTVVlBWmJOakRobHNDWG5kRXE1LWR6Q0VPRWZMb09JVllZNHpWQjJhdU1KUXc?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "xNzk3OTM4OTgwODM0Lmh0bWw",
+   "date": "2026-12-22",
+   "title": "GST evasion cases hit five-year high in FY26 at 5,266, involving ₹40,449 crore; Infosys, NHAI among companies named",
+   "summary": "In a written reply to a question in the Rajya Sabha, Minister of State for Finance Pankaj Chaudhary provided details of GST evasion cases booked against corporate entities over the five financial years from FY22 to FY26, along with the names of the top 10 corporates linked to the irregularities.",
+   "link": "https://www.livemint.com/economy/gst-evasion-cases-hit-five-year-high-in-fy26-at-5-266-involving-rs-40-449-crore-infosys-nhai-among-companies-named-11797938980834.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
     "GS-3"
    ],
    "score": 2,
