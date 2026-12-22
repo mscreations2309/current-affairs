@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-21T18:55:10.174Z",
+ "updated": "2026-12-22T01:22:30.976Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTg0MTYyNS5lY2U",
+   "date": "2026-12-22",
+   "title": "Tussle for UNSG take a new turn with interim chief, experts blame U.S., Russia for logjam | Analysis",
+   "summary": "New Delhi, which is running for an elected, non-permanent two-year term in June 2027, is watching the developments closely, officials said, but the Ministry of External Affairs has made no comment",
+   "link": "https://www.thehindu.com/news/international/tussle-for-unsg-take-a-new-turn-with-interim-chief-experts-blame-us-russia-for-logjam-analysis/article71841625.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTg0MjUyNi5lY2U",
    "date": "2026-12-22",
@@ -50,6 +68,76 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MTg4NC5lY2U",
+   "date": "2026-12-22",
+   "title": "Congress flays attempts to diminish Mahatma Gandhi’s stature in Rajasthan school textbooks",
+   "summary": "The new history textbook of class XI, published by the Rajasthan Board of Secondary Education, has confined Mahatma Gandhi to a few references in different sections",
+   "link": "https://www.thehindu.com/news/national/rajasthan/congress-flays-attempts-to-diminish-mahatma-gandhis-stature-in-rajasthan-school-textbooks/article71841884.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0Mjk4Mi5lY2U",
+   "date": "2026-12-22",
+   "title": "NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand",
+   "summary": "Three personnel of the Jharkhand Jaguar were killed and three others, including one Assistant Sub-Inspector/Radio Operator of the CRPF, were grievously injured.",
+   "link": "https://www.thehindu.com/news/national/bihar/nia-recovers-ammunition-in-2021-lanjhi-ied-blast-case-of-jharkhand/article71842982.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MTQ3OC5lY2U",
+   "date": "2026-12-22",
+   "title": "Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC",
+   "summary": "The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-thai-vazhthu-must-be-played-first-during-convocations-of-state-run-universities-justice-n-anand-venkatesh-of-madras-hc/article71841478.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0Mjc4NS5lY2U",
+   "date": "2026-12-22",
+   "title": "Home Ministry bars foreigners/OCIs from taking part in anti-government protests",
+   "summary": "The Ministry also introduces stringent provisions prohibiting individuals from knowingly employing or providing accommodation to illegal migrants",
+   "link": "https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
