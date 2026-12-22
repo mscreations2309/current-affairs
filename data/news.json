@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-22T16:43:44.578Z",
+ "updated": "2026-12-22T21:56:23.145Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTg0NDU1MC5lY2U",
+   "date": "2026-12-23",
+   "title": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
+   "summary": "The resolution welcomed the reservation of 33% of seats for women in the Lok Sabha and State Assemblies, but rejected the 132nd Constitution Amendment Bill, 2026",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 7,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4NDYyMTcuZWNl",
+   "date": "2026-12-23",
+   "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
+   "summary": "Speaking in the house, Chief Minister Hemant Soren asked BJP to give clarity that what would be the number of seats in Jharkhand and how many seat tribals and dalits will be getting.",
+   "link": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-rejects-constitution-132nd-amendment-bill/article71846217.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDU4ODYuZWNl",
+   "date": "2026-12-23",
+   "title": "Bombay High Court sets aside Maharashtra’s 2014 law for homeopaths",
+   "summary": "Bench orders the State and the Maharashtra Medical Council to cease implementation of the Certificate Course in Modern Pharmacology registration scheme, to record that the CCMP gives no authority to practise allopathy",
+   "link": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-sets-aside-maharashtra-law-linking-pharmacology-certificate-to-the-practice-of-allopathy/article71845886.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NjE5MS5lY2U",
+   "date": "2026-12-23",
+   "title": "Centre and Wildlife Board gives green signal to 2,000 MW Sharavathi Pumped Storage Project",
+   "summary": "Officials in the department said that the project is expected to play a crucial role in meeting the State’s growing demand of electricity and Centre’s target of renewable energy sources.",
+   "link": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-pumped-storage-project/article71846191.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ2NDg3LmVjZQ",
+   "date": "2026-12-23",
+   "title": "Investment in sports is an effort towards nation-building: President Murmu",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NjU4NC5lY2U",
+   "date": "2026-12-23",
+   "title": "Former MEA spokesperson, India’s envoy to UN in Geneva Arindam Bagchi named next High Commissioner to Sri Lanka",
+   "summary": "Appointment follows pattern of sending senior level officers to neighbouring capitals, including Dhaka and Nepal",
+   "link": "https://www.thehindu.com/news/national/former-mea-spokesperson-permanent-representative-of-india-in-un-arindam-bagchi-named-next-high-commissioner-to-sri-lanka/article71846584.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDYyMzguZWNl",
+   "date": "2026-12-22",
+   "title": "Farmers’ outfits to consult Opposition parties on joint protests against FTAs",
+   "summary": "Terming the FTAs and India-United States Interim Bilateral Trade Agreement anti-national, SKM leaders say the Union government must not sign them without discussions in Parliament and State Assemblies",
+   "link": "https://www.thehindu.com/news/national/farmers-outfits-to-consult-opposition-parties-on-joint-protests-against-ftas/article71846238.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODQ2NDA0LmVjZQ",
+   "date": "2026-12-22",
+   "title": "Sri Lanka to crack down on visa overstays, illegal tourism business",
+   "summary": "Tourism attracted 2.3 million visitors and earned $3.2 billion last year ‌for the island nation famous for its pristine beaches, ancient temples and ‌sprawling tea plantations",
+   "link": "https://www.thehindu.com/news/international/sri-lanka-to-crack-down-on-visa-overstays-illegal-tourism-business/article71846404.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "History, Art & Culture",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 5,
+   "important": true
+  },
   {
    "id": "ydGljbGU3MTg0MTYyNS5lY2U",
    "date": "2026-12-22",
@@ -127,6 +274,82 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDY0MDIuZWNl",
+   "date": "2026-12-22",
+   "title": "FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States",
+   "summary": "The government has placed before the Lok Sabha its first Supplementary Demand for Grants for 2026-27, involving an additional cash outgo of ₹1.1 lakh crore",
+   "link": "https://www.thehindu.com/news/national/fm-sitharaman-takes-on-opposition-on-budget-planning-rupee-inflation-and-measures-for-poll-bound-states/article71846402.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDU5MjMuZWNl",
+   "date": "2026-12-22",
+   "title": "Defence Ministry signs contract with BEL for two Shakti electronic warfare systems for Navy",
+   "summary": "According to the Ministry, the Shakti systems, designed, developed and manufactured indigenously, will enhance the electronic warfare capabilities and combat effectiveness of Navy warships",
+   "link": "https://www.thehindu.com/news/national/defence-ministry-signs-contract-with-bel-for-two-shakti-electronic-warfare-systems-for-navy/article71845923.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ0NDk1LmVjZQ",
+   "date": "2026-12-22",
+   "title": "Government agrees to debate on tribal protests in Parliament",
+   "summary": "Lok Sabha likely to take up the issue on December 28, Rajya Sabha on December 29; Opposition’s demands for discussions on SIR and Asansol coal mine tragedy not accepted",
+   "link": "https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NjQ2Mi5lY2U",
+   "date": "2026-12-22",
+   "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+   "summary": "The U.S. has not claimed responsibility for the strike, which hit a car on Monday in southern Iraq's Dhi Qar province on the highway linking the southern city of Basra with Baghdad",
+   "link": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 4,
    "important": false
@@ -350,6 +573,25 @@
     "Polity & Governance",
     "International Relations",
     "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ2NDI0LmVjZQ",
+   "date": "2026-12-22",
+   "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+   "summary": "Ukraine has raced to develop its capabilities since Russia's full-scale invasion nearly five years ago",
+   "link": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
    ],
    "gs": [
     "GS-2",
@@ -984,6 +1226,42 @@
    "section": "Economy",
    "topics": [
     "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ2MjMwLmVjZQ",
+   "date": "2026-12-22",
+   "title": "Madras High Court strikes down BC reservation for Christian converts",
+   "summary": "A Division Bench of Justices G.R. Swaminathan and M.D. Sumathi struck down as unconstitutional a 2016 Tamil Nadu provision granting them the benefit of reservation in State government services",
+   "link": "https://www.thehindu.com/news/cities/Madurai/madras-high-court-strikes-down-bc-reservation-for-christian-converts/article71846230.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDY0NzYuZWNl",
+   "date": "2026-12-22",
+   "title": "Israel raids West Bank refugee camp, dismantles settler outpost",
+   "summary": "The twin operations come days into the government of Prime Minister Gadi Eisenkot, who has vowed no let-up against Palestinian militants but also pledged to crack down on extremist settlers",
+   "link": "https://www.thehindu.com/news/international/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost/article71846476.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
     "Economy"
    ],
    "gs": [
