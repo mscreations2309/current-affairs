@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:22:30.976Z",
+ "updated": "2026-12-22T08:51:17.494Z",
  "items": [
   {
    "id": "ydGljbGU3MTg0MTYyNS5lY2U",
@@ -20,6 +20,100 @@
    "important": false
   },
   {
+   "id": "cnRpY2xlNzE4NDM3NDMuZWNl",
+   "date": "2026-12-22",
+   "title": "Parliament Winter Session LIVE: Rijiju says Opposition 'trying to run away from discussion', as members protest over tribal rights issues",
+   "summary": "Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha; Lok Sabha Speaker chairs meeting between Govt, Oppn to break deadlock",
+   "link": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ0MTE3LmVjZQ",
+   "date": "2026-12-22",
+   "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+   "summary": "The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans",
+   "link": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDQwOTQuZWNl",
+   "date": "2026-12-22",
+   "title": "China calls new U.S. chip export restrictions ‘egregious’",
+   "summary": "U.S. lawmakers unanimously passed legislation on Monday (December 21, 2026) aimed at tightening restrictions on semiconductor chips",
+   "link": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ0MDA4LmVjZQ",
+   "date": "2026-12-22",
+   "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+   "summary": "The Israeli Prime Minister has signalled a less hard-line tone than Mr. Netanyahu, a longtime ally of Mr. Trump, who nevertheless at times frustrated the Republican President",
+   "link": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0Mzc0Ni5lY2U",
+   "date": "2026-12-22",
+   "title": "Kuwait intercepts missile attack as Iran’s Guards say targeted U.S. Patriot system",
+   "summary": "The conflict, which began with U.S.-Israeli strikes on Iran in late February, has seen the Gulf states caught in the crossfire, with American military facilities and energy installations on their territory targeted",
+   "link": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTg0MjUyNi5lY2U",
    "date": "2026-12-22",
    "title": "Madras High Court launches e-services through Arattai mobile app",
@@ -34,6 +128,80 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDQxMjUuZWNl",
+   "date": "2026-12-22",
+   "title": "J&K Assembly: Why are LG’s 5 nominations controversial? | The Hindu Editorial",
+   "summary": "The nomination of five members to the Jammu and Kashmir Legislative Assembly by Lieutenant Governor Manoj Sinha has triggered a political controversy. The nominations, made under the Jammu and Kashmir Reorganisation Act, 2019, increase the Assembly’s strength from 90 to 95 members, raising the majority mark to 48.",
+   "link": "https://www.thehindu.com/videos/jk-assembly-why-are-lgs-5-nominations-controversial-the-hindu-editorial/article71844125.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc2OTEyNy5lY2U",
+   "date": "2026-12-22",
+   "title": "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills",
+   "summary": "An increase in the number of lawmakers ‘would mean more work being done for the people’, the five-term Mokama MLA says",
+   "link": "https://www.thehindu.com/news/national/bihar/its-good-expelled-jdu-mla-anant-singh-on-lok-sabha-clearing-delimitation-bills/article71769127.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDM2MzkuZWNl",
+   "date": "2026-12-22",
+   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+   "summary": "Mr. Kim said North Korea's military capabilities had “almost reached our ultimate goal” but argued that the current geopolitical situation underscored the need to further strengthen its nuclear forces",
+   "link": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDE3OTkuZWNl",
+   "date": "2026-12-22",
+   "title": "SC refuses to interfere with Karnataka HC order denying termination of 32-week pregnancy",
+   "summary": "The Bench relies on the reasoning of the High Court’s December 18 order, which said medical experts had estimated a 99% chance the foetus would survive, and warned of health complications for the child",
+   "link": "https://www.thehindu.com/news/national/sc-refuses-to-interfere-with-karnataka-hc-order-denying-termination-of-32-week-pregnancy/article71841799.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -138,6 +306,255 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NDA1MS5lY2U",
+   "date": "2026-12-22",
+   "title": "Supreme Court gets two new judges, reaches full sanctioned strength of 38",
+   "summary": "Justices Ashwani Kumar Mishra and K.M. Nataraj take oath; both are in line to become Chief Justices of India",
+   "link": "https://www.thehindu.com/news/national/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38/article71844051.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NDA2My5lY2U",
+   "date": "2026-12-22",
+   "title": "CM Vijay’s shopping mall case: Madras High Court refuses to stay single judge’s order",
+   "summary": "Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan only order notices, returnable by four weeks, following a writ appeal filed by the Tamil Nadu Housing Board",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijays-shopping-mall-case-madras-high-court-refuses-to-stay-single-judges-order/article71844063.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MDE5MC5lY2U",
+   "date": "2026-12-22",
+   "title": "What do Karnataka’s Bills on the State flag, symbol and cultural icons contain? | Explained",
+   "summary": "The Asmite Bill encompasses a broader definition of cultural identity while the Symbols Bill is more specifically aimed at the State-recognised official flag, emblem and song",
+   "link": "https://www.thehindu.com/news/national/karnataka/the-special-session-of-the-karnataka-legislature-held-in-bengaluru-on-december-21-and-22-saw-the-passage-of-two-bills-that-complement-each-other-and-are-broadly-aimed-at-protecting-karnatakas-linguist/article71840190.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTc1MDk3Ny5lY2U",
+   "date": "2026-12-22",
+   "title": "Stalin seeks action against those who ‘pressured’ IAS officer to settle harassment complaint against TVK MLA",
+   "summary": "The DMK president said the TVK MLA Arul Vignesh was arrested as the authorities had no other option after the intervention of the Madras High Court and the National Commission for Women.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/stalin-seeks-action-against-those-who-pressured-ias-officer-to-settle-harassment-complaint-against-tvk-mla/article71750977.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgyNjgzMi5lY2U",
+   "date": "2026-12-22",
+   "title": "SC Collegium recommends appointment of judges in seven High Courts",
+   "summary": "Collegium approves the proposal to appoint 15 advocates as judges of the Allahabad High Court",
+   "link": "https://www.thehindu.com/news/national/sc-collegium-recommends-appointment-of-judges-in-seven-high-courts/article71826832.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0Mzk3My5lY2U",
+   "date": "2026-12-22",
+   "title": "Mekedatu’s surrounding landscape has recorded tiger presence: NTCA",
+   "summary": "National Tiger Conservation Authority observed in a letter that though the project area did not form part of any notified tiger reserve, tiger presence had been recorded in the surrounding landscape during the 2018 and 2022 cycles of the All India Tiger Estimation",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/mekedatus-surrounding-landscape-has-recorded-tiger-presence-ntca/article71843973.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQwOTEzLmVjZQ",
+   "date": "2026-12-22",
+   "title": "INCOIS identifies better ocean models for predicting cyclone intensification",
+   "summary": "The study found that two models, the Global Ocean Data Assimilation System (GODAS) and Hybrid Coordinate Ocean Model (HYCOM), generally performed better than the Regional Ocean Modelling System (ROMS) in estimating Tropical Cyclone Heat Potential (TCHP)",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad//article71840913.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0NDA0MS5lY2U",
+   "date": "2026-12-22",
+   "title": "Asking questions in Parliament a ‘crime’: Rahul Gandhi says two of his posers to Govt. ‘blocked’",
+   "summary": "The Leader of the Opposition in the Lok Sabha said first, the Opposition's microphone was shut off, and now, the public's questions aren't even being allowed to reach Parliament",
+   "link": "https://www.thehindu.com/news/national/asking-questions-in-parliament-a-crime-rahul-gandhi-says-two-of-his-posers-to-govt-blocked/article71844041.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDM4MjguZWNl",
+   "date": "2026-12-22",
+   "title": "Madras High Court grants anticipatory bail to E.V. Velu but not his son in lakebed sand excavation case",
+   "summary": "Justice V. Lakshminarayanan allows the advance bail application of the 76-year-old former Minister considering his age, but dismisses a similar petition filed by his 48-year-old son E.V. Kumaran",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-grants-anticipatory-bail-to-ev-velu-but-not-his-son-in-lakebed-sand-excavation-case/article71843828.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQzODY5LmVjZQ",
+   "date": "2026-12-22",
+   "title": "IMD confirms its websites were malfunctioning over a week due to 'cyber attack'",
+   "summary": "While data wasn’t compromised, public access to weather information continues to be affected",
+   "link": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDE4OTAuZWNl",
+   "date": "2026-12-22",
+   "title": "Keralam Waqf Board demands judicial probe into financial transactions",
+   "summary": "Waqf board has alleged that the decision of former chairperson T.K. Hamsa and ex-CEO V.S. Sakeer Hussain to withdraw ₹25.71 crore from SBI Mutual Fund and redeposit in Federal Bank has caused a loss of ₹7.43 crore to the board. It has sought a judicial probe into the issue",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-waqf-board-demands-judicial-probe-into-financial-transactions/article71841890.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ0MjA0LmVjZQ",
+   "date": "2026-12-22",
+   "title": "Bank loan write-offs fell to five-year low of ₹1.36 lakh crore in 2025-26 even as recoveries rose",
+   "summary": "Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries",
+   "link": "https://www.thehindu.com/business/Economy/bank-loan-write-offs-fell-to-five-year-low-of-136-lakh-crore-in-2025-26-even-as-recoveries-rose/article71844204.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDM3ODMuZWNl",
+   "date": "2026-12-22",
+   "title": "Fields Medalist Akshay Venkatesh on the history and future of mathematics and AI",
+   "summary": "Fields Medallist Akshay Venkatesh joins an in-depth conversation on what artificial intelligence means for the practice of mathematics, exploring how natural-language AI is changing proofs, what mathematicians should value when machines solve conjectures, and why math remains a deeply human endeavour.",
+   "link": "https://www.thehindu.com/videos/fields-medalist-akshay-venkatesh-on-the-history-and-future-of-mathematics-and-ai/article71843783.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "WU1dISjViMnh3U1VJP29jPTU",
+   "date": "2026-12-22",
+   "title": "Saving a sinking submarine: Why India’s new pact with the US matters",
+   "summary": "Saving a sinking submarine: Why India’s new pact with the US matters The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVy1YcXByanE5V2R4QWhfNHFFa1Jkek5ybmR3c2M1a0VUTW5KQ2p4VlRkLUNRVFVRdGpJelVZRUhENmtGQVhSMUJsdjd5dS1ybTBqLW1fMmV0UUpJUU9kcDE3X3NIRXowTmlta0xjbHI0dkt3cTd3VEhhY2I3SVhyVmlyRjM1SVQ0QklqUFNSeElhTGNJSGFuRlpR0gGgAUFVX3lxTE5ZQW54M2xoS2FXLV9kMlNjZDFVT3JGZHZQSW5ZVEFrSGw2bV9zbnRTOUtzTlVlQW1IQ1VkN2I5ak8wZkZ0Tmh1RXlxSUhVcmhITXEwWmppalU5dWVfOVRlREVGdmhBUkFuVy1rc2N4NU9wSGVBczNoN3lMVHJUWlB6R0dBZ0dLN1dacnNfMXFxS2Y1VDlMLWVSWHJ5b2xwSUI?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -316,6 +733,23 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDAxNzYuZWNl",
+   "date": "2026-12-21",
+   "title": "Is AI changing how you’re thinking about research? Scientists answer",
+   "summary": "While researchers said the impact of artificial intelligence in the natural sciences is still not comparable to that on mathematics, it is certainly on the horizon, spurring people at the top of their fields to think about how they might change their work and teaching",
+   "link": "https://www.thehindu.com/sci-tech/science/ai-changing-india-scientists-thinking-chemistry-ecology-mathematics/article71840176.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 4,
    "important": false
