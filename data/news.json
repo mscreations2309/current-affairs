@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:56:23.145Z",
+ "updated": "2026-12-23T02:17:01.151Z",
  "items": [
   {
    "id": "ydGljbGU3MTg0NDU1MC5lY2U",
@@ -20,6 +20,25 @@
    "important": true
   },
   {
+   "id": "J0aWNsZTcxODQ3NTIwLmVjZQ",
+   "date": "2026-12-23",
+   "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
+   "summary": "The U.S. leader had endorsed Mr. Netanyahu in Israel's October election but has said he's on the “same wavelength” with Mr. Eisenkot when it comes to their approach to Iran",
+   "link": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
    "id": "cnRpY2xlNzE4NDYyMTcuZWNl",
    "date": "2026-12-23",
    "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
@@ -35,6 +54,80 @@
     "GS-2"
    ],
    "score": 4,
+   "important": false
+  },
+  {
+   "id": "lOTUdoeFJXdzFSVEE_b2M9NQ",
+   "date": "2026-12-23",
+   "title": "As AI agents act independently, how can India build safeguards? An Anthropic policy head explains",
+   "summary": "As AI agents act independently, how can India build safeguards? An Anthropic policy head explains The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGVKRGVEd2FTb1duNU9aSkJBUXFONkY4aDlVZjhsaTJEQXBhcHI4Y2FRaDVBZU92X2lmZEgwc3U5cTZLOER6MVFJbFp1XzFGXzdSWGtaMXZ2NFl5UW9jZ25NV1Q1emVSc0hGb0NUZHJ2d2EyTDFsQmxfQVB5TG1sV3dkcTd0S0VrSlRhT2VoZ3dZQTQxV09KM3AzMGJVTzFlUmtnMHpMbHd0MjB0NEIybE5IM01vRlpaSWw0ZtIBwwFBVV95cUxPQW93Z1NVYXBPUVhhYnRZclBuUjVJQk1iY1pGM3F5NmcwMlVyUTRGNTZSTlZHRFpub2JFQm1RU29fNGdRU1RMaE5aeTJyN3l6TVliOFFHUTN1RkVvczNQeEdDb3dQcFVDSGlkZ09SdDA1dmtwZVpzZG9KazdjeDFySkdjY1RDMmlIdGgtYWFPYzhCUVZUQXhhUFlXaW1pUDlmVkMxZWg2R0Zqa0ItVlBROTBWWW12NDh6Z09NMGhxRWw1RTA?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "MTc5NzkzMjQ2NDYwOS5odG1s",
+   "date": "2026-12-23",
+   "title": "Union Budget | In green mobility drive, auto R&D may get duty leeway in budget",
+   "summary": "India’s green mobility push may get a boost in the FY28 Budget, with the government weighing import duty exemptions on lithium-ion cell research equipment and vehicles brought in for testing, aimed at lowering R&amp;D costs and encouraging indigenous technology development.",
+   "link": "https://www.livemint.com/economy/green-mobility-auto-r-d-testing-vehicles-lithium-ion-battery-budget-11797932464609.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQxODcyLmVjZQ",
+   "date": "2026-12-23",
+   "title": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
+   "summary": "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-passed-to-rule-india-for-100-years-dr-farooq-abdullah/article71841872.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0Njg0My5lY2U",
+   "date": "2026-12-23",
+   "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+   "summary": "The attacks took place two days ⁠before the first of a series of holiday ceasefires was due to go into effect in the nearly five-year-old war. Both ​sides have pledged ‌to observe the ceasefires",
+   "link": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
    "important": false
   },
   {
@@ -104,6 +197,61 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDY1NDkuZWNl",
+   "date": "2026-12-23",
+   "title": "Tackling the India-Myanmar drug trade",
+   "summary": "The illegal drug trade along India-Myanmar border remains a concern, with India’s response largely limited to border restrictions and seizures; as trade flows both ways, with India supplying materials for Myanmar’s methamphetamine production and the resulting narcotics flowing back across the border, joint action is needed to tackle the issue",
+   "link": "https://www.thehindu.com/news/national/tackling-the-india-myanmar-drug-trade/article71846549.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDUxMzQuZWNl",
+   "date": "2026-12-23",
+   "title": "Drought casts a long shadow on Karnataka’s energy sector in 2026",
+   "summary": "Due to a failed monsoon, hydropower generation in the State declined in 2026, leading to power outages and efforts by the State government to increase coal procurement; this will probably only worsen in 2027",
+   "link": "https://www.thehindu.com/news/national/karnataka//article71845134.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ3NTMxLmVjZQ",
+   "date": "2026-12-23",
+   "title": "Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages",
+   "summary": "Transportation officials are racing to get the nation’s airports and highways ready for severe weather as storms threaten to disrupt holiday travel",
+   "link": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 2,
    "important": false
