@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:55:55.111Z",
+ "updated": "2026-12-23T17:14:53.440Z",
  "items": [
   {
    "id": "ydGljbGU3MTg0NDU1MC5lY2U",
@@ -20,6 +20,43 @@
    "important": true
   },
   {
+   "id": "ydGljbGU3MTg0OTU2NC5lY2U",
+   "date": "2026-12-23",
+   "title": "As Centre puts PESA onus on States, House panel urges Panchayati Raj Ministry to be proactive",
+   "summary": "The Panchayats (Extension to Scheduled Areas) Act (PESA), 1996, is meant to strengthen self-governance in Fifth Schedule tribal areas and protect the land rights of Scheduled Tribe communities",
+   "link": "https://www.thehindu.com/news/cities/Delhi/as-centre-puts-pesa-onus-on-states-house-panel-urges-panchayati-raj-ministry-to-be-proactive/article71849564.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODQ0MjQ2LmVjZQ",
+   "date": "2026-12-23",
+   "title": "India 2026, through the health lens",
+   "summary": "On recurring disease outbreaks and missed public health targets, expansion of preventive healthcare, medical innovation and AI, cancer detection, water safety, new research on chronic diseases, medical tourism and more",
+   "link": "https://www.thehindu.com/sci-tech/health/health-matters-newsletter-india-2026-through-the-health-lens/article71844246.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
    "id": "J0aWNsZTcxODQ3NTIwLmVjZQ",
    "date": "2026-12-23",
    "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
@@ -30,6 +67,46 @@
    "topics": [
     "International Relations",
     "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTg0OTY3MC5lY2U",
+   "date": "2026-12-23",
+   "title": "ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee",
+   "summary": "The recommendation came in the wake of media reports that farmers were resorting to small-scale or nocturnal stubble burning to evade satellite detection",
+   "link": "https://www.thehindu.com/news/national/isro-should-make-satellites-capable-of-monitoring-farm-fires-around-the-clock-rajya-sabha-standing-committee/article71849670.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODQ3NjEwLmVjZQ",
+   "date": "2026-12-23",
+   "title": "Parliament Winter Session Day 3 HIGHLIGHTS: Anti-Doping Bill passed in Rajya Sabha",
+   "summary": "The Lok Sabha will continue discussions on the GST Bill on Thursday (December 24, 2026)",
+   "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
    ],
    "gs": [
     "GS-2",
@@ -144,6 +221,44 @@
     "Science & Technology",
     "Economy",
     "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ5NjQ1LmVjZQ",
+   "date": "2026-12-23",
+   "title": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
+   "summary": "The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilizer subsidies",
+   "link": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDgyMDcuZWNl",
+   "date": "2026-12-23",
+   "title": "Gauhati High Court seeks Assam’s response on wildlife justice, pangolin conservation",
+   "summary": "The direction was based on a petition by Rizaul Haque, an advocate working to strengthen the legal capacity of frontline forest personnel in handling wildlife crime cases across the State",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/gauhati-high-court-seeks-assams-response-on-wildlife-justice-pangolin-conservation/article71848207.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Environment & Ecology",
+    "Polity & Governance"
    ],
    "gs": [
     "GS-3",
@@ -314,6 +429,99 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0OTkyNC5lY2U",
+   "date": "2026-12-23",
+   "title": "Anbumani chairs meeting of OBC MPs urging Centre to implement OBC reservations in private sector, judiciary",
+   "summary": "Speaking at the meeting, the PMK leader says OBCs are affected the most and they have been discriminated for centuries and the communities have not got their due",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-chairs-meeting-of-obc-mps-urging-centre-to-implement-obc-reservations-in-private-sector-judiciary/article71849924.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0OTkxNi5lY2U",
+   "date": "2026-12-23",
+   "title": "Tiger attack suspected in death of elderly man at Nelliampathy",
+   "summary": "The victim, a resident of Pothupara near Manalar Estate, had gone into a nearby forest to collect firewood",
+   "link": "https://www.thehindu.com/news/national/kerala/tiger-attack-suspected-in-death-of-elderly-man-at-nelliampathy/article71849916.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDgxMDEuZWNl",
+   "date": "2026-12-23",
+   "title": "Opposition flags CLAT irregularities, cyber threats to banks in Parliament",
+   "summary": "Congress MP Pawan Khera cites 152 paper leaks affecting 7.5 crore students; Trinamool’s Menaka Guruswamy questions government’s focus on regulating online dissent amid rising cybercrime cases",
+   "link": "https://www.thehindu.com/news/national/khera-flags-exam-irregularities-paper-leaks-in-rajya-sabha-says-government-testing-students-patience/article71848101.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0OTI4MS5lY2U",
+   "date": "2026-12-23",
+   "title": "Parliament passes Bill to extend protection to unauthorised colonies in Delhi",
+   "summary": "The amendments provide extension of the validity of the current legislation for a further period of four years from January 1, 2027",
+   "link": "https://www.thehindu.com/news/cities/Delhi/parliament-passes-bill-to-extend-protection-to-unauthorised-colonies-in-delhi/article71849281.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ5OTc2LmVjZQ",
+   "date": "2026-12-23",
+   "title": "Two oil tankers attacked off Iraq's Basra port",
+   "summary": "The rise ⁠in attacks over the past week comes as U.S.-backed Iraqi Prime Minister Ali al-Zaidi seeks ​to assert ‌more centralised state control and curb the influence of powerful Iran-backed militias",
+   "link": "https://www.thehindu.com/news/international/two-oil-tankers-attacked-off-iraqs-basra-port/article71849976.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -582,6 +790,198 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDk2MjguZWNl",
+   "date": "2026-12-23",
+   "title": "Vice Admiral Anil Jaggi takes charge as Chief of Staff, Western Naval Command",
+   "summary": "Before taking over the assignment, Vice Admiral Jaggi was Commandant of the National Defence Academy (NDA); he has commanded the missile vessel INS Veer and the Shivalik-class stealth guided missile frigate INS Sahyadri in the past",
+   "link": "https://www.thehindu.com/news/national/vice-admiral-anil-jaggi-takes-charge-as-chief-of-staff-western-naval-command/article71849628.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ4MDM4LmVjZQ",
+   "date": "2026-12-23",
+   "title": "SGOU in Keralam to approach Chancellor, CM, UGC against denial of equivalency certificates to courses",
+   "summary": "Academic council of University of Calicut recently turned down SGOU request in this regard; Sreenarayanaguru Open University V-C seeks probe",
+   "link": "https://www.thehindu.com/news/national/kerala/sngou-in-keralam-to-approach-chancellor-cm-ugc-against-denial-of-equivalency-certificates-to-courses/article71848038.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0OTQwNC5lY2U",
+   "date": "2026-12-23",
+   "title": "Sabarimala: Last minute shift of spot-booking centre from Vandiperiyar resulted in massive pilgrim rush to Sathram",
+   "summary": "According to sources, the move left more than 14,000 pilgrims stranded in the forest border area without adequate food, shelter or restroom facilities",
+   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-last-minute-shift-of-spot-booking-centre-from-vandiperiyar-resulted-in-massive-pilgrim-rush-to-sathram/article71849404.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ5Mjk1LmVjZQ",
+   "date": "2026-12-23",
+   "title": "Don’t turn Hinduism into Talibanism, says Raj Thackeray as RSS chief wants youth to have three children",
+   "summary": "The MNS chief says Mohan Bhagwat’s remarks ‘degrade women’; He raised health concerns of women upon whom the RSS chief ‘seek to impose these repeated pregnancies’",
+   "link": "https://www.thehindu.com/news/national/maharashtra/dont-turn-hinduism-into-talibanism-says-raj-thackeray-as-rss-chief-wants-youth-to-have-three-children/article71849295.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDkzMzMuZWNl",
+   "date": "2026-12-23",
+   "title": "Tribal girls take the lead in fight against malnutrition in Keralam’s Attappady",
+   "summary": "As part of efforts to work towards an Attappady free of infant deaths",
+   "link": "https://www.thehindu.com/news/national/kerala/tribal-girls-take-the-lead-in-fight-against-malnutrition-in-keralams-attappady/article71849333.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MDAyOS5lY2U",
+   "date": "2026-12-23",
+   "title": "Kenya officially Ebola-free: health ministry",
+   "summary": "The East African country recorded its first-ever case of Ebola on October 6 -- a Kenyan man who had travelled from the Democratic Republic of Congo",
+   "link": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0OTEwNC5lY2U",
+   "date": "2026-12-23",
+   "title": "Death toll from landslide in southern Peru climbs to 34",
+   "summary": "December 21 ​landslide struck ‌a 200-metre stretch of Peru's Interoceanic Highway, blocking transport between Puno and the country's Amazonian Madre de Dios ‌region.",
+   "link": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU2OTA4NTM0Ny5lY2U",
+   "date": "2026-12-23",
+   "title": "ZSI scientists discover new species of Indo-Burmese pangolin",
+   "summary": "The study was based on genetic analyses of specimens that confirmed that the Indo-Burmese pangolin diverged from the Chinese pangolin around 3.4 million years ago",
+   "link": "https://www.thehindu.com/sci-tech/science/zsi-scientists-discover-new-species-of-indo-burmese-pangolin/article69085347.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Environment & Ecology",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTgxNzIxNS5lY2U",
+   "date": "2026-12-23",
+   "title": "A new tool to measure the double burden of malnutrition in India",
+   "summary": "Children can often fall into more than one category of malnutrition. For example, a child may be stunted and underweight, wasted and underweight, or fall into all three categories. Our tool helps calculate this",
+   "link": "https://www.thehindu.com/sci-tech/health/a-new-tool-to-measure-the-double-burden-of-malnutrition-in-india/article71817215.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "pU1daSFRVODVXbEJSP29jPTU",
+   "date": "2026-12-23",
+   "title": "SEBI scraps post-Hindenburg rules for foreign investors. Will this help India attract more capital?",
+   "summary": "SEBI scraps post-Hindenburg rules for foreign investors. Will this help India attract more capital? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQenhfVFB0cXJENUw3OG1IcEtUZkFTVzZ1UEYza0IxbmIxTjVyUkJReF90ZXRWa3Jhc3JyZEhYRk50MzczRFB1VVVOblFzWWhUaHRXSURfRXp2ZER4enlhbVd6WUljY0lXQ3FHMUtleWhISGJTaXdjYkJmXzVMN0tqWERfUFJQQlRoazZQbG9Sdkg5Q3RuRk0xVGRqdjZqUEtaUUFlc2lJanlmMWh0MmJtakJiemhaSlVPSkVpcXFGVlY2SGxRVHllUnFJa3VRc3NmdFRn0gHaAUFVX3lxTE5xTTVBWHpaVE5mUF80ZkVOZ1dBX01hbUNaVDVabjFDS1liZmJRZ1JMSFhpQmZHWUNlODF4emRXUGVSclBoSFhBb0NSa0VreTU5UWlBYVZzb3luXzdySUtKQTVEU1A5NU9QcjFqM0U1elFqeDJmZUtsSllkTHZSX2k0ZWg1aU5vVWEyZmxucHo3Njdhek5sM01EUFBoNGU5YjJ6aURrVFpRaU5aNE1SOUtTaUhFUXF1QktOak05a0EtWU04NmJFQjNUUnhBdWdqLWViSWZHTU85WlBR?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "WFVtNDBWbWxRT1hWQj9vYz01",
+   "date": "2026-12-23",
+   "title": "Karnataka Assembly passes state flag Bill: Can states have their own flags?",
+   "summary": "Karnataka Assembly passes state flag Bill: Can states have their own flags? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM0lGb290NDZlank2TWNMUm5LaDZfVlZsNG1IZ19UZUIxTGZOQjB6NzE3ZE94WVlyV3lfczVzb3F0dkp0UGdOenpjY3lRcGtVWUZxVUsxOGxnRE44RVlXckVLWVJjZWlqLXBfVjVzYk1maW1tNm9YQ2NyWDEtUHE4RHZ4UlV3YXJEODdrQzNBM01lUENrdXVGYzVuM1BKYjVNWlktd0JEc1RvVUliNllRX2FwRE1mb3pFQmV1UmMwNU1mVjY5cjZJ0gHOAUFVX3lxTE9iUGJLSmpuWlc1V0RDTVE3Zjd0N0JlZTZEOWxDRHRhSDdPNWt6dkRET2ItbENSUGU3dkdWcVFabExaUFlXRHRzb1pVX25VakRxdnVMb1R5c3FaamgxUEFucmVnZzdqMnBoZlFHWG9RRV82aWdxdWFFNkxPT09fLV9BTFBacmMzMlJ3OWVNSFd2cFZjclNBVHhRcEIycTN3M2sxZlBjUUdhRVBZOXktbVRfeHpKaC02RS1STkZQU01VZWFJZllXUm40VmlQOXVB?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
