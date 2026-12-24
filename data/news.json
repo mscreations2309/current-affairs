@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-24T17:42:46.474Z",
+ "updated": "2026-12-24T22:51:28.888Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxODUzNjAxLmVjZQ",
+   "date": "2026-12-25",
+   "title": "Delimitation and the risk of erasing a political voice",
+   "summary": "By tying Scheduled Caste and Scheduled Tribe seats to 2011 Census figures until after 2051, the new delimitation law risks leaving marginalised communities underrepresented",
+   "link": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1NDE2My5lY2U",
+   "date": "2026-12-25",
+   "title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+   "summary": "Maratha quota activist demands removal of Radhakrishna Vikhe Patil as chairman of the Cabinet subcommittee on Maratha reservation; supporters call for Jalna district bandh on December 26",
+   "link": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTMwODMuZWNl",
+   "date": "2026-12-25",
+   "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
+   "summary": "Used as a kitchen in the Vijayanagara era, the structure has a stone foundation, and its walls were built using stones and a mixture of bricks and sand; how did the wall collapse despite the absence of rainfall, ask heritage enthusiasts",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1Mjg4Ny5lY2U",
+   "date": "2026-12-25",
+   "title": "BJP MP Purandeswari seeks crop-specific restoration assistance from Centre for cyclone-hit ryots in Andhra Pradesh",
+   "summary": "Purandeswari appeals to the Centre to consider changes in the existing norms for the SRDF and NDRF aid for input subsidy for the damaged horticultural crops",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-mp-purandeswari-seeks-crop-specific-restoration-assistance-from-centre-for-cyclone-hit-ryots-in-andhra-pradesh/article71852887.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Economy"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODUzNDQxLmVjZQ",
+   "date": "2026-12-25",
+   "title": "Delhi Sangam Vihar bus crash: DTC driver sent to 14-day judicial custody, fresh frontal CCTV footage emerges",
+   "summary": "Defence claims brake failure, while police question the driver’s actions moments before the crash, court orders preservation of complete bus cabin footage.",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sangam-vihar-bus-crash-dtc-driver-sent-to-14-day-judicial-custody-fresh-frontal-cctv-footage-emerges/article71853441.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTM2ODkuZWNl",
+   "date": "2026-12-25",
+   "title": "A tiger’s escape offers lessons in preparedness",
+   "summary": "Authorities should consider setting up animal rehabilitation centres away from human settlements and close to natural forest habitats",
+   "link": "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "cnRpY2xlNzE4NTM0NTkuZWNl",
    "date": "2026-12-24",
@@ -584,6 +693,25 @@
    "important": false
   },
   {
+   "id": "J0aWNsZTcxODUzOTAzLmVjZQ",
+   "date": "2026-12-24",
+   "title": "IT Ministry puts out AI regulation consultation paper",
+   "summary": "The paper, long promised by IT Minister Ashwini Vaishnaw, seeks inputs on some open-ended issues of risks posed by large language models",
+   "link": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTg0OTY4Mi5lY2U",
    "date": "2026-12-24",
    "title": "Caste survey report creates churn in Karnataka Congress yet again",
@@ -1065,6 +1193,42 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU0MzI3LmVjZQ",
+   "date": "2026-12-24",
+   "title": "Haryana Cong. MPs introduce Bill seeking legal guarantee for MSP",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODUzMzk3LmVjZQ",
+   "date": "2026-12-24",
+   "title": "I am here despite the Collegium system: Delhi High Court Justice Kathpalia",
+   "summary": "Justice Girish Kathpalia questions lack of transparency and alleges that the Collegium system had facilitated the deprivation of his seniority and lawful entitlement",
+   "link": "https://www.thehindu.com/news/cities/Delhi/i-am-here-despite-the-collegium-system-delhi-high-court-justice-kathpalia/article71853397.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
@@ -2249,6 +2413,23 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ZWd1bGFpb24tMTEwMTY4NjYv",
+   "date": "2026-12-23",
+   "title": "Why Anthropic wants binding AI safety rules — and what India should consider",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-ai/ai-agents-models-safeguards-anthropic-india-regulaion-11016866/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
