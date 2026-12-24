@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-24T10:17:59.422Z",
+ "updated": "2026-12-24T17:42:46.474Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE4NTM0NTkuZWNl",
+   "date": "2026-12-24",
+   "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+   "summary": "The U.S.-brokered ceasefire took effect at 11:01 p.m. Wednesday (2101 GMT) (December 23, 2026), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said",
+   "link": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTg1MjU3OC5lY2U",
+   "date": "2026-12-24",
+   "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
+   "summary": "A fragile 48-hour Christmas ceasefire between Russia and Ukraine is set to begin following deadly Russian missile and drone attacks across Ukraine. The strikes reportedly killed several people, damaged residential buildings and critical infrastructure, and disrupted electricity supplies. The temporary truce is the first of three planned ceasefires over the festive period. With previous ceasefires ",
+   "link": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
   {
    "id": "cnRpY2xlNzE4NTIwNjEuZWNl",
    "date": "2026-12-24",
@@ -40,6 +79,45 @@
    "important": true
   },
   {
+   "id": "Z2WldwM1V6UmZNbTg_b2M9NQ",
+   "date": "2026-12-24",
+   "title": "Trump says a new US Bill on AI chips could spark ‘large-scale’ trade war with China. Here’s why",
+   "summary": "Trump says a new US Bill on AI chips could spark ‘large-scale’ trade war with China. Here’s why The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbkVxLWJzNTZzQ3oycmdjd2FfT29Za0EtSURwQWlVMDItdkpfQ0k4WklWZUJMTThVYXI2dHY2bWlZU21KWXhseFdKMTlmZ2hQOUpBSVdQQnhTa3R5R3NpVFdRVmdRQkpLUTlLOVY1b1lBSnFMLW9tVDFCV0x6c1k0bkpOOU5RSHF0R0JWTmNpaVB3MFZfbEtESlM3b01MendmU2RjYzF0X3Y5OXhhSWxOd2VlVGlYa0JUNHFnWtIBwwFBVV95cUxNLTZJQjE0S1NfSV93WGVHVGJSeEJrOEFhbjh6cUc4Y1BIS3BoNFhVVEs0ODE3aHBfeHJBSGhlbDEzR3hLaXlpZDVDUHVzaGx4c1pCX25EXzA5bFlwOTByRHVfVVFicGhBTmJIWnB3UkxQclhHeEZrTGxrUDkwcWFDRHk5T3FUamk5cjdZcmFERjhwbWl1OEFXa1c4VzN4MGxvX044dWd4WVpPeWVYQW9VSUp3MzhmYm15Q1VvZWp3UzRfMm8?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "xNzk4MTIzODQ4MDM1Lmh0bWw",
+   "date": "2026-12-24",
+   "title": "Inflation more entrenched, food prices to remain under pressure in Dec: RBI report",
+   "summary": "While half of the states and Union territories recorded inflation in the range of 4-6%, the number of states experiencing inflation of over 6% increased, says RBI in its State of the Economy report.",
+   "link": "https://www.livemint.com/economy/inflation-more-entrenched-food-prices-remain-under-pressure-in-december-rbi-state-of-economy-report-11798123848035.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
    "id": "cnRpY2xlNzE4NDk3NzguZWNl",
    "date": "2026-12-24",
    "title": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
@@ -56,6 +134,83 @@
     "GS-2",
     "GS-3",
     "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MjUyOS5lY2U",
+   "date": "2026-12-24",
+   "title": "Lok Sabha clears three GST Bills removing officials’ power to arrest, increasing prosecution ceiling",
+   "summary": "The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers",
+   "link": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODUyNjI2LmVjZQ",
+   "date": "2026-12-24",
+   "title": "Future City records 4% fall in crime in first year, crimes against women and children rise",
+   "summary": "POCSO cases increase 19%, offences under SC/ST Act rise 56%; cybercrime declines 17% as commissionerate reports progress in setting up its policing infrastructure",
+   "link": "https://www.thehindu.com/news/national/telangana/future-city-records-4-fall-in-crime-in-first-year-crimes-against-women-and-children-rise/article71852626.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU0MTg5LmVjZQ",
+   "date": "2026-12-24",
+   "title": "Sri Lanka says no talks with India on proposed land bridge since 2024",
+   "summary": "Sri Lankan Health Minister’s remarks came amid renewed attention to the proposed 30-km land corridor after an Indian parliamentary committee on external affairs examined the project in its report on India-Sri Lanka relations.",
+   "link": "https://www.thehindu.com/news/international/sri-lanka-says-no-talks-with-india-on-proposed-land-bridge-since-2024/article71854189.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODUxMjk1LmVjZQ",
+   "date": "2026-12-24",
+   "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+   "summary": "The ceasefire is the first of three 48-hour pauses planned over the holidays. The others are set for New Year’s, from December 31 to January 2, and Orthodox Christmas, from January 6 to January 8",
+   "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 4,
    "important": false
@@ -228,6 +383,202 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTMyMzQuZWNl",
+   "date": "2026-12-24",
+   "title": "BJP MP Baijayant Panda introduces Bills on AI deepfakes, children’s online safety",
+   "summary": "The Protection of Personality Likeness from AI Misuse Bill seeks to prohibit the creation, publication or distribution of AI-generated imitations of an individual’s likeness without prior consent",
+   "link": "https://www.thehindu.com/news/national/bjp-mp-baijayant-panda-introduces-bills-on-ai-deepfakes-childrens-online-safety/article71853234.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MzY1My5lY2U",
+   "date": "2026-12-24",
+   "title": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
+   "summary": "The move comes days after a study reported a decline in rural employment in over 70% of gram panchayats analysed in drought-affected areas of Maharashtra",
+   "link": "https://www.thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODUzNzQ4LmVjZQ",
+   "date": "2026-12-24",
+   "title": "Kuki man killed in Manipur ambush",
+   "summary": "The Christmas Eve killing undermines an appeal by Kuki and Naga church leaders in November for restraint during the festive season, while raising concerns over the safety of residents along the Myanmar border",
+   "link": "https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTQwNDEuZWNl",
+   "date": "2026-12-24",
+   "title": "CSIR-NIIST in Keralam bags honours in national-level assessment",
+   "summary": "It ranks second among R&D laboratories in NITI Aayog-FAST India Institutional Research Translation Score assessment",
+   "link": "https://www.thehindu.com/news/national/kerala/csir-niist-in-keralam-bags-honours-in-national-level-assessment/article71854041.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MzU3MS5lY2U",
+   "date": "2026-12-24",
+   "title": "IT Ministry publishes ‘online safety’ consultation paper mooting VPN registration, WhatsApp interoperability",
+   "summary": "IT Ministry seeks public inputs on a range of online issues like child sex exploitation and abuse material, online harassment, cyber frauds, and VPN use",
+   "link": "https://www.thehindu.com/sci-tech/technology/it-ministry-publishes-online-safety-consultation-paper-mooting-vpn-registration-whatsapp-interoperability/article71853571.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTM0MDIuZWNl",
+   "date": "2026-12-24",
+   "title": "Rahul calling everyone traitor out of frustration, says Amit Shah",
+   "summary": "“Rahul ji, women’s reservation and delimitation are now both realities in this country. Accept them, lest you end up alone in your own party while opposing them,” says Union Home Minister",
+   "link": "https://www.thehindu.com/news/national/rahul-calling-everyone-traitor-out-of-frustration-says-amit-shah/article71853402.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODUyODg5LmVjZQ",
+   "date": "2026-12-24",
+   "title": "Bharatiya Krishika Samaj demands fodder banks, cattle shelters",
+   "summary": "State govt. should conduct a survey in villages, say farmers leaders",
+   "link": "https://www.thehindu.com/news/national/karnataka/bharatiya-krishika-samaj-demands-fodder-banks-cattle-shelters/article71852889.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1NDEzMy5lY2U",
+   "date": "2026-12-24",
+   "title": "Bangladesh inks deal for purchase of Chinese J-10CE fighter jets",
+   "summary": "The Bangladeshi Defence Ministry did not disclose the number of jets purchased, the delivery timeline, or the final contract value of the agreement",
+   "link": "https://www.thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU0MDM3LmVjZQ",
+   "date": "2026-12-24",
+   "title": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
+   "summary": "The Afghan Taliban’s Defence Ministry on December 23 said they launched airstrikes at a facility in Khyber Pakhtunkhwa’s North Waziristan district, alleging that it served as a joint centre for Pakistani intelligence as well as Islamic State terrorists",
+   "link": "https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "xNzk4MTE5MDMyMzYyLmh0bWw",
+   "date": "2026-12-24",
+   "title": "Richest countries by 2040: These five economies set to lead the global GDP-per-capita rankings",
+   "summary": "The Cebr World Economic League Table (WELT) 2026, released in December 2025, projects Luxembourg's nominal GDP per capita to reach $204,064 by 2040. Ireland is expected to follow at $195,979, while Switzerland is forecast to record $165,672.",
+   "link": "https://www.livemint.com/economy/richest-countries-by-2040-these-five-economies-set-to-lead-the-global-gdp-per-capita-rankings-11798119032362.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
    ],
    "score": 3,
    "important": false
@@ -536,6 +887,184 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODUzOTgzLmVjZQ",
+   "date": "2026-12-24",
+   "title": "DMK MP P. Wilson introduces Bill to allow States to opt out of NEET, NExT",
+   "summary": "Private Member’s Bill seeks to amend medical education laws to give States greater control over admissions, examinations and licensing",
+   "link": "https://www.thehindu.com/news/national/dmk-mp-p-wilson-introduces-bill-to-allow-states-to-opt-out-of-neet-next/article71853983.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTQyNzkuZWNl",
+   "date": "2026-12-24",
+   "title": "Madras High Court orders forensic audit of seven T.N. temples",
+   "summary": "Each temple will have a separate three-member scrutiny committee, which includes a retired official and a chartered accountant identified by the HR&CE Department",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-orders-forensic-audit-of-seven-tn-temples/article71854279.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MzYwMC5lY2U",
+   "date": "2026-12-24",
+   "title": "SHANTI Act on nuclear energy comes into force",
+   "summary": "The Act opens India’s nuclear power sector to private and foreign participation; While previous rules placed near unlimited liability in case of a nuclear damage, the SHANT Act puts it between ₹100 crore and ₹3,000 crore",
+   "link": "https://www.thehindu.com/news/national/shanti-act-on-nuclear-energy-comes-into-force/article71853600.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1Mzc0Mi5lY2U",
+   "date": "2026-12-24",
+   "title": "Chief Minister Chandrababu Naidu to lay stone for two space manufacturing facilities in Tirupati district on December 25",
+   "summary": "Hyderabad-based Skyroot Aerospace and Bengaluru-based EtherealX will be making a formal beginning to give shape to Space City",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-to-lay-stone-for-two-space-manufacturing-facilities-in-tirupati-district-on-december-25/article71853742.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODUzMjYxLmVjZQ",
+   "date": "2026-12-24",
+   "title": "Special educators want more attention for inclusive education in CM Kaaval Mission",
+   "summary": "The mission was announced earlier this month for providing lifelong, individual care and support for persons with disabilities",
+   "link": "https://www.thehindu.com/news/national/kerala/special-educators-want-more-attention-for-inclusive-education-in-cm-kaaval-mission/article71853261.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MTY1MC5lY2U",
+   "date": "2026-12-24",
+   "title": "Farooq Abdullah says L-G exercised non-existent constitutional power, challenges his nominations in J&K High Court",
+   "summary": "The petition claim J&K has greater legislative and executive autonomy than Delhi and Puducherry",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/nc-moves-hc-against-lieutenant-governors-nomination-of-five-mlas-calls-it-colourable-exercise-of-power/article71851650.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTI5MzUuZWNl",
+   "date": "2026-12-24",
+   "title": "Amid soaring living costs, Sri Lanka mulls fresh IMF deal",
+   "summary": "Sri Lanka, currently on its 17th IMF deal since 1965, is known for its poor track record in fully implementing a programme",
+   "link": "https://www.thehindu.com/news/international/amid-soaring-living-costs-sri-lanka-mulls-fresh-imf-deal/article71852935.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MzA2Mi5lY2U",
+   "date": "2026-12-24",
+   "title": "Cambridge University chiefs face calls to resign over 'inappropriate behaviour’ accusation",
+   "summary": "A report into the allegations commissioned by the university has not been officially released but has been leaked to newspapers",
+   "link": "https://www.thehindu.com/news/international/cambridge-university-chiefs-face-calls-to-resign-over-inappropriate-behaviour-accusation/article71853062.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTQwNzAuZWNl",
+   "date": "2026-12-24",
+   "title": "Food inflation broadens as price pressures spread across states: RBI",
+   "summary": "Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.",
+   "link": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MzkwNC5lY2U",
+   "date": "2026-12-24",
+   "title": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
+   "summary": "India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.",
+   "link": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
