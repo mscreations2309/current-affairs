@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:58:14.247Z",
+ "updated": "2026-12-24T02:36:07.869Z",
  "items": [
   {
    "id": "cnRpY2xlNzE4NDk3NzguZWNl",
@@ -61,6 +61,80 @@
    "important": false
   },
   {
+   "id": "ydGljbGU3MTg1MTI4NC5lY2U",
+   "date": "2026-12-24",
+   "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+   "summary": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
+   "link": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0ODczOC5lY2U",
+   "date": "2026-12-24",
+   "title": "Apple growers foresee a bitter future under India-U.S. trade deal",
+   "summary": "Apple growers in Himachal Pradesh, Jammu and Kashmir, and Uttarakhand have expressed concerns, saying if the agreement is implemented under the terms currently being discussed, without adequate safeguards for Indian growers, it could prove to be an economic death warrant for the sector",
+   "link": "https://www.thehindu.com/news/national/apple-growers-foresee-a-bitter-future-under-india-us-trade-deal/article71848738.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTA1MjAuZWNl",
+   "date": "2026-12-24",
+   "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+   "summary": "The Trump administration says the U.S. and China will extend their trade truce by six months until July 10, 2027",
+   "link": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTA1MTkuZWNl",
+   "date": "2026-12-24",
+   "title": "U.K., Israel committed to 'more constructive' relations",
+   "summary": "Relations between the two countries have soured in recent years over the war in Gaza and rising Israeli settler violence in the occupied West Bank.",
+   "link": "https://www.thehindu.com/news/international/uk-israel-committed-to-more-constructive-relations/article71850519.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTg0OTY4Mi5lY2U",
    "date": "2026-12-24",
    "title": "Caste survey report creates churn in Karnataka Congress yet again",
@@ -92,6 +166,78 @@
    "gs": [
     "GS-2",
     "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ5NDQ4LmVjZQ",
+   "date": "2026-12-24",
+   "title": "‘External forces’ behind December 15 storming of the Assembly, says Netam",
+   "summary": "Chhattisgarh Agriculture Minister says Sarva Adivasi Samaj, which organised the protest that led to vandalism, could not be considered representative of the entire tribal community in the State",
+   "link": "https://www.thehindu.com/news/national/chhattisgarh/external-forces-behind-december-15-storming-of-the-assembly-says-netam/article71849448.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODQ5MDU4LmVjZQ",
+   "date": "2026-12-24",
+   "title": "Once burnt, now sold: Paddy stubble acquires market value in Haryana",
+   "summary": "Shortage of fodder in parts of Rajasthan and Gujarat, attributed to inadequate rainfall over the past few years, has opened up a growing market for paddy stubble in Haryana, giving farmers an alternative to burning crop residue",
+   "link": "https://www.thehindu.com/news/national/haryana/once-burnt-now-sold-paddy-stubble-acquires-market-value-in-haryana/article71849058.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "Q09ERjBWVnB3VVVGUj9vYz01",
+   "date": "2026-12-24",
+   "title": "India’s banking system is running short of money. What does that mean for you?",
+   "summary": "India’s banking system is running short of money. What does that mean for you? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZnBaazR4WlhxMGdvZ2pZUWpEUUxEMXhBR1dOX0lGcTItVHAyV3lGSGUxRUxpV1pEUUczTVFXWVZ5SVBCbUx1Q09QXzNpR0Q1S2YyUU0wbndIZ0w5bG5IMUpPc3Q1ak9NZFRDYVd2WVZkR3k4cjY4dWNVWmF0b2RDZmh2akhFcjh5clgxMG5IMlVXdkcxRWJrZ3Zud09KSW81UVl2QURsblFfRy0zaVpJbEs5bUY5bC00azJodEZaeGRNZ1Y1UzR4X1Q1WWVNRUEx0gHXAUFVX3lxTE9mdldtYlpGRFJtX2l4azFvN1FLZ3k4R2JRZW92ZDFHRkFtVnlXOGhVWUJiSU5mVFZsR0Y1VVBvRndYa1B0VUx2STZibFd4MzZFN2pPWFM0SS01aU0xTVpPenhZOTVNLWxFaUJadlNnYndwdEczVUhqYzVlbkVZRGI4TXp5MDNnSjFnVURxSFMwVlU0Z2ttVVZ1Yk8yTGxRVHA5UnJPXzhUUmRndnRET3gzSWM5b09SYlg0bTh5UTMwdFVnY1NSUzh5MzZRMHhCODF0VVpwUUFR?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "prWlRkVWFsWkRNbTg_b2M9NQ",
+   "date": "2026-12-24",
+   "title": "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?",
+   "summary": "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb0M1ZXFQUW13amFLd2hISTdsR2VuNVpybUF3Mk1oa3NPM05DWW53b0V3dG5yNlZYRGRoNjFhREVsa1hCMVprM3pnQ3FvMGFqaVN1UWxicUJNTXZDMTJmU09OUjlZbW9MeGtNdjNBaWRpT3BobC0yRGZMX3RFcXpJTVF2ZDEyT2NQRk9xWWstTnRFNWkzVkRVUVRfOFFVYzI0bURhQlhsZWZFa0hpdjFEVWlYLUhXNFNUZXh0aNIBwwFBVV95cUxOT1BTYWMzY3c0b0ZnVlBHQS0yVGJvN3VRdG5iZ095UlFBX0VrUGpCbEZtYzZ5U29lOG1oYnRlWlZrZFl0R1RaVnJMYkUwLW1mV1I4eTBRV0JBTHlCUXZsWmtVelJPRGc3dTY4amllUHl6eDgyWUhjbTQyZ1dDYUZ6d0xidEJpM3F3VE43WWU2S0hpTHNZU0NyVGphMWZ4Zi03aS0wbHVlV01RSWt2SWRMZmRHb2dPOWxwSHZkZTdUalZDMm8?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -1220,6 +1366,40 @@
    "topics": [
     "Polity & Governance",
     "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MDE0OC5lY2U",
+   "date": "2026-12-23",
+   "title": "How AI is reshaping poll campaigns",
+   "summary": "The use of AI-generated deepfakes, ‘slopaganda’ content, and cheapfakes created using simple editing tools has aggravated the spread of misinformation in election campaigns; this calls for safeguards and measures to better inform voters about fake news and misinformation and prevent them from influencing voting decisions",
+   "link": "https://www.thehindu.com/elections/how-ai-is-reshaping-poll-campaigns/article71850148.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MDE2Mi5lY2U",
+   "date": "2026-12-23",
+   "title": "Beyond registration: recognising India’s invisible allied healthcare workforce",
+   "summary": "The NCAHP Act 2021 and the recently notified regulations are a step towards establishing a national framework for the allied healthcare workforce; their effectiveness must be assessed by whether they improve workforce planning, professional mobility and the quality of healthcare delivery",
+   "link": "https://www.thehindu.com/sci-tech/health/beyond-registration-recognising-indias-invisible-allied-healthcare-workforce/article71850162.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Polity & Governance"
    ],
    "gs": [
     "GS-2"
