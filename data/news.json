@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-25T17:43:49.552Z",
+ "updated": "2026-12-25T22:51:49.461Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE4NTc0NDcuZWNl",
+   "date": "2026-12-26",
+   "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+   "summary": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
+   "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU3NDQwLmVjZQ",
+   "date": "2026-12-26",
+   "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+   "summary": "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed.",
+   "link": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Geography & Disasters",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1NzA2MC5lY2U",
+   "date": "2026-12-26",
+   "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+   "summary": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTg1NTk5Ny5lY2U",
    "date": "2026-12-25",
@@ -524,6 +579,25 @@
     "Environment & Ecology"
    ],
    "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU2NjEzLmVjZQ",
+   "date": "2026-12-25",
+   "title": "Vijay invites southern States’ Chief Ministers to Vettri Tamil Nadu Thiruvizha; Shivakumar confirms participation",
+   "summary": "The three-day art and cultural festival scheduled to be held in Madurai from January 12 to 14, 2027 will showcase T.N.’s traditional arts and crafts and provide a vibrant platform for artisans, farmers and youth to showcase their talent and enterprise to a wider audience",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture",
+    "Economy"
+   ],
+   "gs": [
+    "GS-1",
     "GS-3"
    ],
    "score": 3,
@@ -1140,6 +1214,23 @@
    ],
    "gs": [
     "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU2NjkwLmVjZQ",
+   "date": "2026-12-25",
+   "title": "Ties in turmoil: on India-Bangladesh ties",
+   "summary": "Bangladesh missed an opportunity to rebuild its democracy",
+   "link": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
     "GS-2"
    ],
    "score": 2,
