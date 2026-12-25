@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:27:51.336Z",
+ "updated": "2026-12-25T17:43:49.552Z",
  "items": [
   {
    "id": "ydGljbGU3MTg1NTk5Ny5lY2U",
@@ -14,6 +14,47 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4NTY4ODUuZWNl",
+   "date": "2026-12-25",
+   "title": "Lok Sabha to take up JPC extensions motion on simultaneous elections, higher education Bills on December 28",
+   "summary": "While the last day of the Budget Session is the upper limit, the JPCs can also submit their reports before the deadline; In this scenario, the Bills might be taken up during the session as well",
+   "link": "https://www.thehindu.com/news/national/lok-sabha-to-take-up-jpc-extensions-motion-on-simultaneous-elections-higher-education-bills-on-december-28/article71856885.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTg1NjI1MC5lY2U",
+   "date": "2026-12-25",
+   "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
+   "summary": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
+   "link": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 6,
    "important": true
@@ -131,6 +172,44 @@
     "GS-2",
     "GS-3",
     "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1NjU3Mi5lY2U",
+   "date": "2026-12-25",
+   "title": "After High Court stay on women assistance scheme, Punjab CM Mann says he would pursue legal, constitutional route to restore it",
+   "summary": "Assuring beneficiaries that they need not worry, the Chief Minister said he would pursue every possible legal and constitutional route",
+   "link": "https://www.thehindu.com/news/national/punjab/after-high-court-stay-on-women-assistance-scheme-punjab-cm-mann-says-he-would-pursue-legal-constitutional-route-to-restore-it/article71856572.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1NjI5Ni5lY2U",
+   "date": "2026-12-25",
+   "title": "State to roll out comprehensive rain-fed agriculture policy",
+   "summary": "Policy to cover 64 lakh hectares; ‘Negila Yogi’ scheme for small farmers from April 2027, says Agriculture Minister",
+   "link": "https://www.thehindu.com/news/national/karnataka/state-to-roll-out-comprehensive-rain-fed-agriculture-policy/article71856296.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 4,
    "important": false
@@ -300,6 +379,152 @@
    "gs": [
     "GS-2",
     "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1NjUwNS5lY2U",
+   "date": "2026-12-25",
+   "title": "Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar",
+   "summary": "Policy proposes annual health checks for women aged 35 and above, health cards, specialist clinics and measures to curb avoidable hysterectomies",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-drafts-ruthu-taare-policy-to-put-midlife-womens-health-on-public-radar/article71856505.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU2ODA3LmVjZQ",
+   "date": "2026-12-25",
+   "title": "Andhra Pradesh will become a platform for future space projects, says Chief Minister Chandrababu Naidu",
+   "summary": "Offering to extend full support to startups and entrepreneurs in space research, the Chief Minister offers to act as a facilitator in translating their ideas into viable projects",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-will-become-a-platform-for-future-space-projects-says-chief-minister-chandrababu-naidu/article71856807.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1NjgzOC5lY2U",
+   "date": "2026-12-25",
+   "title": "Forest officials detect movement of 22 wild elephants in Khanapur",
+   "summary": "Meanwhile, farmers are complaining of crop destruction leading to loss",
+   "link": "https://www.thehindu.com/news/national/karnataka/forest-officials-detect-movement-of-22-wild-elephants-in-khanapur/article71856838.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTYzNDAuZWNl",
+   "date": "2026-12-25",
+   "title": "Book by ex-RAW officer traces Munir’s rise to power, his growing influence in Pakistan",
+   "summary": "The book highlights Asim Munir’s growing engagement with Iran, especially amid Washington’s renewed interest in the role of Pakistan in regional security",
+   "link": "https://www.thehindu.com/books/book-by-ex-raw-officer-traces-munirs-rise-to-power-his-growing-influence-in-pakistan/article71856340.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU2MDgxLmVjZQ",
+   "date": "2026-12-25",
+   "title": "Govt. planning museum, memorial park to preserve Vajpayee’s legacy, says Chief Minister Chandrababu Naidu",
+   "summary": "Citing the Golden Quadrilateral project and Pokhran nuclear test as examples of the former Prime Minister’s commitment to protecting national interests, the Chief Minister says that providing effective leadership through good governance is the greatest tribute one can pay to the late leader",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/govt-planning-museum-memorial-park-to-preserve-vajpayees-legacy-says-chief-minister-chandrababu-naidu/article71856081.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTcxNDAuZWNl",
+   "date": "2026-12-25",
+   "title": "Israeli PM Eisenkot speaks with top Democrats to reset ties",
+   "summary": "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt",
+   "link": "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU2NTY0LmVjZQ",
+   "date": "2026-12-25",
+   "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+   "summary": "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas",
+   "link": "https://www.thehindu.com/news/international/vessel-struck-at-yemens-ras-isa-port-military-sources-say/article71856564.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "MTc5ODIwNTM5ODA4Ni5odG1s",
+   "date": "2026-12-25",
+   "title": "TN clears 17 projects worth ₹97,060 crore; Parandur airport shelved: Inside CM Vijay's big push to create 40k jobs",
+   "summary": "The state government said the new investments would strengthen Tamil Nadu's industrial ecosystem, attract multinational companies and create employment opportunities, particularly in economically backward districts.",
+   "link": "https://www.livemint.com/economy/tn-cabinet-clears-17-industrial-projects-worth-rs-97-060-cr-aims-to-create-40k-jobs-parandur-airport-expansion-cancell-11798205398086.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -715,6 +940,206 @@
     "Health & Social Issues"
    ],
    "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU2NTgzLmVjZQ",
+   "date": "2026-12-25",
+   "title": "Rahul accuses BJP of promoting agenda to ‘dismantle reservations, weaken constitution’",
+   "summary": "The Leader of the Opposition says the BJP keeps dreaming of ‘reservation-free’ India, but the people will remove those who strip them of their rights from power",
+   "link": "https://www.thehindu.com/news/national/rahul-accuses-bjp-of-promoting-agenda-to-dismantle-reservations-weaken-constitution/article71856583.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU2NzY5LmVjZQ",
+   "date": "2026-12-25",
+   "title": "Govt. to organise special health camps in villages on fourth Saturday every month in Andhra Pradesh",
+   "summary": "The programme will be organised up to November 2027, with the first scheduled to be conducted on December 26 focusing on pregnancy and childbirth care; Chief Minister Chandrababu Naidu to launch the initiative at B. Kondur in Kadapa district and distribute NTR Baby Kits to mothers",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/govt-to-organise-special-health-camps-in-villages-on-fourth-saturday-every-month-in-andhra-pradesh/article71856769.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1NjM2My5lY2U",
+   "date": "2026-12-25",
+   "title": "Near-space sector offers immense opportunities, says Andhra Pradesh Chief Minister Chandrababu Naidu",
+   "summary": "The Chief Minister launches two projects of Red Balloon Aerospace, ALTIS and VISTA; calls upon youth to upgrade their skills to keep pace with emerging technologies and contribute to making Andhra Pradesh a hub of knowledge and innovation",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/near-space-sector-offers-immense-opportunities-says-andhra-pradesh-chief-minister-chandrababu-naidu/article71856363.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTY2MTIuZWNl",
+   "date": "2026-12-25",
+   "title": "Parliamentary panel seeks clarity on National Museum demolition",
+   "summary": "Rajya Sabha Committee on Government Assurances monitors whether Ministries fulfil the promises and assurances made during House debates, questions, and discussions",
+   "link": "https://www.thehindu.com/news/cities/Delhi/parliamentary-panel-seeks-clarity-on-national-museum-demolition/article71856612.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU3MTQ5LmVjZQ",
+   "date": "2026-12-25",
+   "title": "Taiwan condemns China maritime drills, urges ships to disregard orders",
+   "summary": "China's Ministry of ‌Transport launched the operation and drills on December 23, state broadcaster CCTV reported, ‌calling it a necessary response to ‌what ⁠Beijing described as unilateral moves by Japan ⁠and the Philippines to begin maritime boundary negotiations east of Taiwan",
+   "link": "https://www.thehindu.com/news/international/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders/article71857149.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1NjY5MS5lY2U",
+   "date": "2026-12-25",
+   "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+   "summary": "Awami League’s formal announcement urged the party supporters to reach Benapole Land Port to receive her and called on people from all corners of Bangladesh to raise their voices seeking her return home",
+   "link": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1Njc4NC5lY2U",
+   "date": "2026-12-25",
+   "title": "Finnish President says downed object was likely Russian cruise missile",
+   "summary": "Alexander Stubb said at a news conference that there was “no reason to believe” the incident was a “deliberate directed act against Finland, at least not so far",
+   "link": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU2NTM5LmVjZQ",
+   "date": "2026-12-25",
+   "title": "Twelve suspects arrested in connection with suicide attack in Pakistan’s Khyber Pakhtunkhwa",
+   "summary": "Adviser to the Khyber Pakhtunkhwa Governor on Information and Public Relations Samar Haroon Bilour said at least 27 people were killed and more than 50 injured in the explosion",
+   "link": "https://www.thehindu.com/news/international/twelve-suspects-arrested-in-connection-with-suicide-attack-in-pakistans-khyber-pakhtunkhwa/article71856539.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTYyOTQuZWNl",
+   "date": "2026-12-25",
+   "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+   "summary": "The U.S.-brokered ceasefire was scheduled to run from 11:01 p.m. December 23 to 11:01 p.m. December 25, Christmas Day",
+   "link": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU2MTkwLmVjZQ",
+   "date": "2026-12-25",
+   "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
+   "summary": "Pope Leo XIV has warned against prioritizing economic interests over human life in a Christmas Day homily",
+   "link": "https://www.thehindu.com/news/international/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article71856190.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTgyMTQyMzc2MDAuaHRtbA",
+   "date": "2026-12-25",
+   "title": "India will become world's 3rd-largest economy by 2028, $5 trillion by 2027: NSA Ajit Doval at Jamia convocation",
+   "summary": "NSA Ajit Doval said India could become a $5 trillion economy by 2027 and the world’s third-largest economy by 2028. At Jamia Millia Islamia’s convocation, he urged students to use education not only for careers but also to serve society and the nation.",
+   "link": "https://www.livemint.com/economy/india-will-become-worlds-3rd-largest-economy-by-2028-5-trillion-by-2027-nsa-ajit-doval-at-jamia-convocation-11798214237600.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
     "GS-2"
    ],
    "score": 2,
