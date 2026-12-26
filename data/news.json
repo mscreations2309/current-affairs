@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T09:54:44.869Z",
+ "updated": "2026-12-26T16:22:05.471Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTg1OTgxOC5lY2U",
+   "date": "2026-12-26",
+   "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+   "summary": "South Korea's Defence Ministry in May officially announced plans to build conventionally armed, nuclear-propelled submarines fueled by low-enriched uranium from the United States",
+   "link": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
   {
    "id": "J0aWNsZTcxODU4MzI2LmVjZQ",
    "date": "2026-12-26",
@@ -76,6 +96,24 @@
    "gs": [
     "GS-2",
     "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU5NDk2LmVjZQ",
+   "date": "2026-12-26",
+   "title": "‘Sanjeevani’ will help safeguard health of every citizen, asserts Andhra Pradesh Chief Minister Chandrababu Naidu",
+   "summary": "The scheme will be implemented across the State from January 23, 2027, says the Chief Minister; NDA government providing good governance by striking a balance between development and welfare, he says",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-will-help-safeguard-health-of-every-citizen-asserts-andhra-pradesh-chief-minister-chandrababu-naidu/article71859496.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 4,
    "important": false
@@ -216,6 +254,135 @@
    "important": false
   },
   {
+   "id": "cnRpY2xlNzE4NTk1NDIuZWNl",
+   "date": "2026-12-26",
+   "title": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
+   "summary": "Addressing a gathering at Sri City, Kanchi Kamakoti Peetham’s senior pontiff underscores the importance of ethical leadership, respect for labour and corporate social responsibility for a sustainable success in the industrial world",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture",
+    "Economy"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTkzNzcuZWNl",
+   "date": "2026-12-26",
+   "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
+   "summary": "The Islamic Indian Ocean nation's ‌Ministry ⁠of Tourism and Civil Aviation said, \"Tourist ⁠resorts continue to host Christmas and New Year celebrations as usual. Resorts are not required to alter ​their existing ‌festive programmes or arrangements.\"",
+   "link": "https://www.thehindu.com/news/international/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism/article71859377.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTkyMjMuZWNl",
+   "date": "2026-12-26",
+   "title": "Drone strike toll in restive Chad gold region rises to eight: militia",
+   "summary": "Along the borders with Niger and Libya, the Tibesti region's rich gold veins have long attracted thousands of prospectors from both Chad and abroad, while armed groups and the regular army jostle for the lucrative spoils",
+   "link": "https://www.thehindu.com/news/international/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia/article71859223.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTg5NTEuZWNl",
+   "date": "2026-12-26",
+   "title": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
+   "summary": "Successive governments in Baghdad have sought to maintain a delicate balance in their relations with the U.S. and Iran, a task that has become harder than ever since the outbreak of war between them",
+   "link": "https://www.thehindu.com/news/international/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/article71858951.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTg5NjcuZWNl",
+   "date": "2026-12-26",
+   "title": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
+   "summary": "Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents",
+   "link": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1OTA0Mi5lY2U",
+   "date": "2026-12-26",
+   "title": "IPA opposes data exclusivity, warns of delays in affordable generic medicines",
+   "summary": "Indian Pharmaceutical Alliance challenges the argument that stronger data protection is necessary to attract investment in pharmaceutical research",
+   "link": "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Science & Technology",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "E3OTgyOTUyMDI2MDYuaHRtbA",
+   "date": "2026-12-26",
+   "title": "How Aadhaar, UPI and digital platforms are helping Indian businesses cut costs and serve customers faster",
+   "summary": "The study cautioned that expanding digital infrastructure does not necessarily lead to higher productivity, better incomes or sustained economic growth.",
+   "link": "https://www.livemint.com/economy/how-aadhaar-upi-and-digital-platforms-are-helping-indian-businesses-cut-costs-and-serve-customers-faster-11798295202606.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTg1NzA2MC5lY2U",
    "date": "2026-12-26",
    "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
@@ -319,6 +486,153 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU5NjY1LmVjZQ",
+   "date": "2026-12-26",
+   "title": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
+   "summary": "Chingenh village lies along the southern coast of the island, where the transhipment port component of the Union government’s Great Nicobar Island project is being planned",
+   "link": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU4NDQ1LmVjZQ",
+   "date": "2026-12-26",
+   "title": "Search begins for trapped miners in Meghalaya coal mine",
+   "summary": "Autopsies conducted on at least eight victims who died in explosion; HC-appointed panel investigating illegal coal trade seeks a report on the incident from the Directorate of Mineral Resources",
+   "link": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTk0MDUuZWNl",
+   "date": "2026-12-26",
+   "title": "Stop feigning ignorance about encroachment, Assam CM tells officials",
+   "summary": "Himanta Biswa Sarma flags ‘economic aggression’ on government land while asserting Mission Basundhara 4.0 is not about demography",
+   "link": "https://www.thehindu.com/news/national/assam/stop-feigning-ignorance-about-encroachment-assam-cm-tells-officials/article71859405.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU5Njg0LmVjZQ",
+   "date": "2026-12-26",
+   "title": "Local body representatives’ honoraria to go up by 60% from Jan. 1 in Keralam",
+   "summary": "Honorarium of Mayors and district panchayat presidents will go up from ₹16,800 to ₹26,880. Revised amounts finalised on the basis of recommendations made by the 7th State Finance Commission",
+   "link": "https://www.thehindu.com/news/national/kerala/local-body-representatives-honoraria-to-go-up-by-60-from-jan-1-in-keralam/article71859684.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU5NDAyLmVjZQ",
+   "date": "2026-12-26",
+   "title": "Amaravati Quantum Valley targets 100 startups, $1-bn investments",
+   "summary": "Lokesh says three homegrown firms have entered global markets with indigenous quantum hardware and technologies",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valley-targets-100-startups-1-bn-investments/article71859402.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU5NTk5LmVjZQ",
+   "date": "2026-12-26",
+   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+   "summary": "The Houthis have stepped ‌up their efforts to seize Taiz and said ​this week they had captured Mount al-Arous overlooking the government-controlled city",
+   "link": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Health & Social Issues",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU5NDY2LmVjZQ",
+   "date": "2026-12-26",
+   "title": "Israeli forces kill four in Gaza: Civil defence",
+   "summary": "According to Gaza's civil defence agency, which operates under the authority of the militant group Hamas, two people were killed by Israeli shelling to the west of Beit Lahia",
+   "link": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "NWxaMEoxV0VaM1dWRT9vYz01",
+   "date": "2026-12-26",
+   "title": "Jinnah at 150: Four questions about the man who founded Pakistan",
+   "summary": "Jinnah at 150: Four questions about the man who founded Pakistan The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeGNGdkZ3a2RvWTBWdnhDdWdfUG4tUE56QVZUTGtKWExjQ0ZvNGJ2QVNfSGs0dExVMVgtcmdpVVJHNWRjb3dNSFB6clM0TmJ3STlNZEJQdmRXSGJuaVQyemJTUE1TUm5pdS1oYVlqY0lnUFVJUjIyaWxJY01JSXFwN1htNTFsNTRrV252ZGxTQmlOQ3c2bUdyU1plcnRBWXIzQXByMHdaTUZCTEh4ZzV6dWRCSmtTamZrUmlQeHFsYVI0SWFBRTFmNdIBzwFBVV95cUxQcmlHb2NfcHk5T1p3M014TGNBQUxQb3hSLWo2ZWU4VE5Ncm0wbGR1U21qSWJoVFNhU1Jqb1pMeGZpcmNzSkdQaVBDYXI5WjNHWDRqcENtUVItazlRMlVxQk0zdU9QTkhza3hPVG1yX0UtRGJsRGZRNk53NWZkT3c3ZlNla3dOUHVHUjhDRFo4VHZodXNZcGR6TERaMHp6YWdTeWhSR3QzVFNsQl9JMlZ4SG5VdEc3V2hZQWg4WWpya2I0ZE4ybk5lZ0J1WEZ3WVE?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
