@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-26T16:22:05.471Z",
+ "updated": "2026-12-26T20:51:55.181Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTg2MDIzNy5lY2U",
+   "date": "2026-12-27",
+   "title": "Israeli military says it struck senior Hezbollah member",
+   "summary": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
+   "link": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTg1OTgxOC5lY2U",
    "date": "2026-12-26",
@@ -17,6 +36,23 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTg2MDExMS5lY2U",
+   "date": "2026-12-26",
+   "title": "World in 2026: A year of fire, fury, fall and freeze",
+   "summary": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained a fragile stability",
+   "link": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 6,
    "important": true
@@ -113,6 +149,26 @@
     "Polity & Governance"
    ],
    "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYwMDAyLmVjZQ",
+   "date": "2026-12-26",
+   "title": "2 women killed in Saudi capital by debris from intercepted missile",
+   "summary": "The Saudi Civil Defence said the dead were an Egyptian and a Syrian national; the injured included eight Saudis, with the rest from Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia",
+   "link": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
     "GS-2"
    ],
    "score": 4,
@@ -383,6 +439,42 @@
    "important": false
   },
   {
+   "id": "cnRpY2xlNzE4NTk0NDguZWNl",
+   "date": "2026-12-26",
+   "title": "MeeSeva records over 2.69 crore transactions in State in 2026",
+   "summary": "Minister Sridhar Babu said government is taking steps to leverage artificial intelligence (AI) and blockchain technology to improve public service delivery, ensure authenticity of certificates and address public grievances",
+   "link": "https://www.thehindu.com/news/national/telangana/meeseva-records-over-269-crore-transactions-in-state-in-2026/article71859448.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU5ODU0LmVjZQ",
+   "date": "2026-12-26",
+   "title": "Centre proposes separate regulatory framework, safety oversight for bullet trains",
+   "summary": "The Bill proposes to introduce the term ‘notified railway’, which will empower the government to designate a particular railway, or a part thereof, as a notified railway and exempt it from any of the provisions of the existing Railways Act",
+   "link": "https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTg1NzA2MC5lY2U",
    "date": "2026-12-26",
    "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
@@ -628,6 +720,77 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeGNGdkZ3a2RvWTBWdnhDdWdfUG4tUE56QVZUTGtKWExjQ0ZvNGJ2QVNfSGs0dExVMVgtcmdpVVJHNWRjb3dNSFB6clM0TmJ3STlNZEJQdmRXSGJuaVQyemJTUE1TUm5pdS1oYVlqY0lnUFVJUjIyaWxJY01JSXFwN1htNTFsNTRrV252ZGxTQmlOQ3c2bUdyU1plcnRBWXIzQXByMHdaTUZCTEh4ZzV6dWRCSmtTamZrUmlQeHFsYVI0SWFBRTFmNdIBzwFBVV95cUxQcmlHb2NfcHk5T1p3M014TGNBQUxQb3hSLWo2ZWU4VE5Ncm0wbGR1U21qSWJoVFNhU1Jqb1pMeGZpcmNzSkdQaVBDYXI5WjNHWDRqcENtUVItazlRMlVxQk0zdU9QTkhza3hPVG1yX0UtRGJsRGZRNk53NWZkT3c3ZlNla3dOUHVHUjhDRFo4VHZodXNZcGR6TERaMHp6YWdTeWhSR3QzVFNsQl9JMlZ4SG5VdEc3V2hZQWg4WWpya2I0ZE4ybk5lZ0J1WEZ3WVE?oc=5",
    "source": "Indian Express",
    "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NTk5MDQuZWNl",
+   "date": "2026-12-26",
+   "title": "Tribal department’s name to be unchanged, reservation to continue: Chhattisgarh Minister after panel meeting",
+   "summary": "The government had formed the committee to address various demands raised by the tribal collective Sarv Adivasi Samaj after the December 15 Assembly protest in Raipur",
+   "link": "https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1OTYxNS5lY2U",
+   "date": "2026-12-26",
+   "title": "Nari Shakti Vandan Adhiniyam will transform women’s political representation, says Nirmala Sitharaman",
+   "summary": "One-third is a constitutional base, not a ceiling on women’s political participation and aspirations, says the Union Finance Minister",
+   "link": "https://www.thehindu.com/news/national/nari-shakti-vandan-adhiniyam-will-transform-womens-political-representation-says-nirmala-sitharaman/article71859615.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU5NjUyLmVjZQ",
+   "date": "2026-12-26",
+   "title": "Cyber ​​fraud network using mule accounts busted in Rishikesh; one held with 88 passbooks",
+   "summary": "The accused, Mohit Singh, 20, a resident of Kannauj in Uttar Pradesh, was arrested in Rishikesh with 88 bank passbooks, 22 chequebooks, 12 ATM cards, and other documents related to the crime",
+   "link": "https://www.thehindu.com/news/national/uttarakhand/cyber-fraud-network-using-mule-accounts-busted-in-rishikesh-one-held-with-88-passbooks/article71859652.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYwMDQxLmVjZQ",
+   "date": "2026-12-26",
+   "title": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats",
+   "summary": "Tehran called for \"restraint\" on both sides after the apparent threat, which also extended to Prime Minister Ali al-Zaidi's financial interests and associates, and came as Iraq's U.S.-aligned government embarked on what a security source called a \"campaign of arrests\" targeting the faction's leaders",
+   "link": "https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece",
+   "source": "The Hindu",
+   "section": "International",
    "topics": [
     "International Relations"
    ],
