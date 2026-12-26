@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-25T22:51:49.461Z",
+ "updated": "2026-12-26T02:58:15.944Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxODU4MzI2LmVjZQ",
+   "date": "2026-12-26",
+   "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+   "summary": "The Defence Ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo",
+   "link": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "MTc5ODE4MjI3MjUwMy5odG1s",
+   "date": "2026-12-26",
+   "title": "Govt policy, push by India's drone makers can't break chokehold of Chinese components",
+   "summary": "Despite domestic investments in critical components such as flight controllers, and propulsion systems, adoption remains limited, with Chinese-made alternatives continuing to feature in defence procurement.",
+   "link": "https://www.livemint.com/economy/govt-policy-push-by-indias-drone-makers-cant-break-chokehold-of-chinese-components-11798182272503.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Internal Security & Defence",
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
   {
    "id": "cnRpY2xlNzE4NTc0NDcuZWNl",
    "date": "2026-12-26",
@@ -33,6 +74,27 @@
    "gs": [
     "GS-1",
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg1MjY4My5lY2U",
+   "date": "2026-12-26",
+   "title": "Havoc on holy hillock: Sabarimala pilgrimage hit by rush, gaps in coordination",
+   "summary": "A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis",
+   "link": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "History, Art & Culture",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1",
+    "Prelims"
    ],
    "score": 3,
    "important": false
@@ -1231,6 +1293,25 @@
     "International Relations"
    ],
    "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg0MTY5OS5lY2U",
+   "date": "2026-12-25",
+   "title": "El Niño 2026: How a warming Pacific triggered climate disruptions across the world",
+   "summary": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
     "GS-2"
    ],
    "score": 2,
