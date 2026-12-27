@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-27T14:34:55.867Z",
+ "updated": "2026-12-27T19:44:27.934Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE4NjIxMDYuZWNl",
+   "date": "2026-12-28",
+   "title": "Hazardous dive: On safety regulations in mines in India",
+   "summary": "India must strictly enforce safety regulations in mines",
+   "link": "https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "cnRpY2xlNzE4NjEzNDkuZWNl",
    "date": "2026-12-27",
@@ -69,6 +86,26 @@
    "topics": [
     "Polity & Governance",
     "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjI3MzYuZWNl",
+   "date": "2026-12-27",
+   "title": "China completes U.S. trade barrier probes, holds back findings",
+   "summary": "The announcement ‌comes at a delicate moment for the world's two largest ‌economies; Their six-month extension of ‌the ⁠truce to July 10 has ⁠not removed the risk of fresh conflict over technology and tariffs",
+   "link": "https://www.thehindu.com/news/international/china-completes-us-trade-barrier-probes-holds-back-findings/article71862736.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Science & Technology"
    ],
    "gs": [
     "GS-2",
@@ -230,6 +267,101 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYyNjA4LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Congress writes to CJI, flags Madras HC judge’s remarks on reservation",
+   "summary": "Letter written by AICC general secretary K.C. Venugopal expresses hope that steps will be taken to curb such statements which he says could damage the credibility of the judicial system",
+   "link": "https://www.thehindu.com/news/national/congress-writes-to-cji-flags-madras-hc-judges-remarks-on-reservation/article71862608.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MjE4Mi5lY2U",
+   "date": "2026-12-27",
+   "title": "U.P. has transformed from State of riots and fear to one of development, employment: Adityanath",
+   "summary": "CM says State’s youth were earlier forced to migrate for jobs, touting the 10.25 lakh government jobs filled since he came to power; claims Hindu religious festivals are being organised peacefully despite opposition",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-has-transformed-from-state-of-riots-and-fear-to-one-of-development-employment-adityanath/article71862182.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "History, Art & Culture",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjI2NjQuZWNl",
+   "date": "2026-12-27",
+   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+   "summary": "The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U.S. embassy in Baghdad to move away",
+   "link": "https://www.thehindu.com/news/international/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia/article71862664.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MjU5NC5lY2U",
+   "date": "2026-12-27",
+   "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+   "summary": "The strikes mark an escalation in Israeli military action ‌in Lebanon ⁠since Prime Minister Gadi Eisenkot took office earlier this month",
+   "link": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MjMyOC5lY2U",
+   "date": "2026-12-27",
+   "title": "Maldives reverses Christmas ban after U.S. backlash",
+   "summary": "The Ministry of Islamic Affairs and Endowments sparked concern this week after issuing an order prohibiting public displays of non-Islamic religious symbols, gatherings and celebrations",
+   "link": "https://www.thehindu.com/news/international/maldives-reverses-christmas-ban-after-us-backlash/article71862328.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -567,6 +699,209 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjE4ODkuZWNl",
+   "date": "2026-12-27",
+   "title": "CPI(M) wants T.N. govt. to cancel Vettri Thiruvizha, says holding festival amid drought is inappropriate",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/cpim-wants-tn-govt-to-cancel-vettri-thiruvizha-says-holding-festival-amid-drought-is-inappropriate/article71861889.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxODY4LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Tiger, elephant found dead in Nilgiris due to natural causes",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/cities/Coimbatore/tiger-elephant-found-dead-in-nilgiris-due-to-natural-causes/article71861868.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYyNDk1LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Congress says govt forcing tribals to give up rights in Nicobar and Chhattisgarh",
+   "summary": "Party MP Jairam Ramesh accuses the government of “bulldozing” the Nicobar project and seeks the high powered committee report be made public",
+   "link": "https://www.thehindu.com/news/national/congress-says-govt-forcing-tribals-to-give-up-rights-in-nicobar-and-chhattisgarh/article71862495.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYyNzUwLmVjZQ",
+   "date": "2026-12-27",
+   "title": "Karur exports ₹6,000 crore worth home textile products annually: report",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/cities/Coimbatore/karur-exports-6000-crore-worth-home-textile-products-annually-report/article71862750.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MjU1MS5lY2U",
+   "date": "2026-12-27",
+   "title": "JD(S) leader sees over ₹12 crore funds diversion in Health Department in Kalaburagi",
+   "summary": "As many as 63 private bank accounts used to route funds, he says and demands action against District Health Officer Siddu Patil, two others",
+   "link": "https://www.thehindu.com/news/national/karnataka/jds-leader-sees-over-12-crore-funds-diversion-in-health-department-in-kalaburagi/article71862551.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYyMTk2LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Maharashtra govt should conduct TET examinations in Kannada in Kannada-speaking areas, says MLA",
+   "summary": "Gopichand Padalkar says that over 165 of the nearly 350 schools run by the zilla panchayat in Jath and surrounding areas were Kannada-medium schools",
+   "link": "https://www.thehindu.com/news/national/karnataka/maharashtra-govt-should-conduct-tet-examinations-in-kannada-in-kannada-speaking-areas-says-mla/article71862196.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MjQ2NS5lY2U",
+   "date": "2026-12-27",
+   "title": "Andhra Pradesh plans Stone Policy to boost value addition",
+   "summary": "Government aims to promote processing, branding and exports of premium stone varieties; policy likely in February 2027, says official",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-plans-stone-policy-to-boost-value-addition/article71862465.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYyODA5LmVjZQ",
+   "date": "2026-12-27",
+   "title": "At least 549 people killed in 1,740 terrorism-related incidents in Pakistan's Khyber Pakhtunkhwa in 2026",
+   "summary": "Police also claimed to have recovered around 8,000 kilograms of explosives, 214 hand grenades, 156 pistols, 172 rifles, and more than 3,500 rounds of ammunition",
+   "link": "https://www.thehindu.com/news/international/at-least-549-people-killed-in-1740-terrorism-related-incidents-in-pakistans-khyber-pakhtunkhwa-in-2026/article71862809.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYyMzUyLmVjZQ",
+   "date": "2026-12-27",
+   "title": "Iran says it will continue nuclear activities 'stronger than before'",
+   "summary": "Tehran has ‌not ⁠disclosed what happened to its stock ⁠of highly enriched uranium, which included material close to weapons grade that remains unaccounted for",
+   "link": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "xNzk4Mzg3MDc4MDUyLmh0bWw",
+   "date": "2026-12-27",
+   "title": "India's FTA outreach begins January 5: How exporters in Tamil Nadu, UP and Punjab can benefit",
+   "summary": "India plans FTA workshops across major export hubs from January 5 to help businesses tap global markets and boost overseas sales.",
+   "link": "https://www.livemint.com/economy/indias-fta-outreach-begins-january-5-how-exporters-in-tamil-nadu-up-and-punjab-can-benefit-11798387078052.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5ODM4NTIzODMwNy5odG1s",
+   "date": "2026-12-27",
+   "title": "Budget Expectation 2027: CII seeks faster tax dispute resolution and simpler TDS rates",
+   "summary": "Ahead of the Union Budget 2027-28, CII has urged the government to simplify TDS rates and speed up tax dispute resolution. The proposals aim to reduce compliance work, improve certainty and make tax rules easier for businesses.",
+   "link": "https://www.livemint.com/economy/budget-expectation-2027-cii-seeks-faster-tax-dispute-resolution-and-simpler-tds-rates-11798385238307.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -1556,6 +1891,25 @@
     "Economy",
     "Polity & Governance",
     "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU3MzQ2LmVjZQ",
+   "date": "2026-12-25",
+   "title": "Oil Industry seeks removal of windfall tax on fuel exports",
+   "summary": "The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products",
+   "link": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
    ],
    "gs": [
     "GS-3",
