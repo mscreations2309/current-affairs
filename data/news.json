@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:51:55.181Z",
+ "updated": "2026-12-27T00:44:58.295Z",
  "items": [
   {
    "id": "ydGljbGU3MTg2MDIzNy5lY2U",
@@ -18,6 +18,78 @@
     "GS-3"
    ],
    "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjAxMjYuZWNl",
+   "date": "2026-12-27",
+   "title": "Congress, PDP demand opening of Zojila Tunnel for stranded civilians in Ladakh, Kashmir",
+   "summary": "The Congress urged the Union Ministry of Road Transport and Highways, NHIDCL and the UT Administration of Ladakh “to facilitate the immediate and safe passage of all stranded drivers through the Zojila Tunnel on priority”",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/congress-pdp-demand-opening-of-zojila-tunnel-for-stranded-civilians-in-ladakh-kashmir/article71860126.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MDE5Mi5lY2U",
+   "date": "2026-12-27",
+   "title": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
+   "summary": "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations",
+   "link": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MDM0Ni5lY2U",
+   "date": "2026-12-27",
+   "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+   "summary": "A sea of shouting protesters spilt onto Tel Aviv’s main highway after police, who deployed 2,000 officers, had closed it",
+   "link": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "2ZW1SWmVFTTRSRmRGP29jPTU",
+   "date": "2026-12-27",
+   "title": "Intelligence, now at a premium: Why AI companies are reserving their best models for select customers",
+   "summary": "Intelligence, now at a premium: Why AI companies are reserving their best models for select customers The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmtIUWtHTWtXWmhPbXhCaG5DUUlUMlBMRV9fNi1WRFYtNUkxNHhCeEEyUUZGWDJYREdfT0JFVmZ1aW5sNDZwMjZrNjVDR0NUWk1vUWM5Q0tETnRqLXNRUi1KS2FPbmhoUm1tNkRaazRJLTBJQUVyOFFFd1k0aTZScS16clhweDlXTVFIY1NITUgybGpCalRqaFppdzhIOGVhUWdjSzhFOHZQQkt3N3RsZkoyZjhVaDAtWEhVUFpMQ3QydXhoZHfSAcwBQVVfeXFMTTZFaGdHRXhwd1lZb0RtMkI4S3NfdVZlUl93M0FlUUozRUp5ZTF5QXhfcVZxeGRXQ0xYNXVXMTdhbkFEcTZDdEZFdXBWVVNtYTljV1FvUW02aEpvdExaRjNEdTlYcURpQ3lOUVpPOUZQZ2I4Z2FUMXB1Um5HWnNuZkE2M0tiWXdpT1JwYlYxdnRXTXZFcEdfY3IyN2ZzRmNYbXhiYTUxWUh2SnBoa0paRlJ6b3BMcFhTX0JZVzZBbk1mSnZ6emRZeEM4RFdF?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
    "important": false
   },
   {
