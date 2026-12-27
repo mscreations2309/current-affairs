@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:44:58.295Z",
+ "updated": "2026-12-27T07:11:30.470Z",
  "items": [
   {
    "id": "ydGljbGU3MTg2MDIzNy5lY2U",
@@ -18,6 +18,106 @@
     "GS-3"
    ],
    "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MTQyOC5lY2U",
+   "date": "2026-12-27",
+   "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
+   "summary": "Timing of arrival kept secret due to security considerations, Awami League leader Hasan Mahmud said; BSF intensified surveillance along the India-Bangladesh border at Petrapole in West Bengal's North 24 Parganas district",
+   "link": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjEzMTUuZWNl",
+   "date": "2026-12-27",
+   "title": "Pondicherry University to launch five online degrees in January 2027",
+   "summary": "The launch marks a new chapter for the University’s Centre for Distance and Online Education (CDOE), formerly the Directorate of Distance Education",
+   "link": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjEzMTguZWNl",
+   "date": "2026-12-27",
+   "title": "Sheikh Hasina’s return: Bangladesh tribunal delegation to visit Benapole border crossing; security tightened amid tensions",
+   "summary": "Officials and Bangladeshi newspapers reported that clashes spread to at least eight districts, disrupting road connectivity between Dhaka and 21 southern and southwestern districts through the crucial Padma Bridge",
+   "link": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjEzMTEuZWNl",
+   "date": "2026-12-27",
+   "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
+   "summary": "H-1B visas allow American employers to hire foreign workers for specialised jobs, including software engineering, scientific research and other positions requiring advanced expertise",
+   "link": "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxMjE1LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Cuban President says will not surrender in face of U.S. aggression: reports",
+   "summary": "U.S. President said “nobody knows” whether U.S. military action in Cuba would precipitate a change in the country’s communist leadership, which his administration has sought through a nearly year-long pressure campaign",
+   "link": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
    "important": false
   },
   {
@@ -88,6 +188,95 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MTQ2Ny5lY2U",
+   "date": "2026-12-27",
+   "title": "Bank of Maharashtra cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids",
+   "summary": "The accused, Shruti and Mayur Bafna, will be produced before a court later in the day and the police will seek their custody for seven days for further probe, the senior official said",
+   "link": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjE0MjYuZWNl",
+   "date": "2026-12-27",
+   "title": "Jammu-Srinagar NH remains closed for third day; hundreds rescued in overnight operations in Doda",
+   "summary": "The 250-km Jammu–Srinagar National Highway, the only all-weather road connecting Kashmir with the rest of the country, was closed on Friday afternoon as a precautionary measure following snowfall, heavy rains, and landslides",
+   "link": "https://www.thehindu.com/news/national/hundreds-of-tourists-stranded-in-snowbound-areas-of-doda-district-were-rescued-while-several-families-were-evacuated-after-their-houses-were-damaged-due-to-incessant-rainfall-in-ramban-district/article71861426.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MTI4OC5lY2U",
+   "date": "2026-12-27",
+   "title": "News In Frames: Mumbai drinks, Dapurmal walks",
+   "summary": "Dapurmal, a tribal village near Middle Vaitarna dam that caters to Mumbai, faces a year-round water crisis; a piped water supply scheme remains non-operational for want of an electricity transformer, leaving villagers anxious about worsening shortages through the summer",
+   "link": "https://www.thehindu.com/photos/news-in-frames-mumbai-drinks-dapurmal-walks/article71861288.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NDk4MjMuZWNl",
+   "date": "2026-12-27",
+   "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+   "summary": "The market watchdog explores domestic market AI model, prepares new AI security guidelines",
+   "link": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODU3NDMyLmVjZQ",
+   "date": "2026-12-27",
+   "title": "25 years of Vijayawada edition: From a traditional learning centre to global education destination",
+   "summary": "Long cherished for its schools and colleges, Vijayawada is now a global education hub in the making, with a vibrant knowledge corridor rising across Guntur, Mangalagiri and Amaravati",
+   "link": "https://www.thehindu.com/news/cities/Vijayawada/c-from-a-traditional-learning-centre-to-global-education-destination/article71857432.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
