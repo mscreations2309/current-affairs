@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-27T19:44:27.934Z",
+ "updated": "2026-12-27T23:50:23.232Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxODYyNDg2LmVjZQ",
+   "date": "2026-12-28",
+   "title": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
+   "summary": "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjE4OTEuZWNl",
+   "date": "2026-12-28",
+   "title": "Hockey’s home turf in Haryana turns into a drug battleground",
+   "summary": "Sant Nagar, a Haryana village celebrated for producing international hockey players, is grappling with a deepening drug crisis that is devastating families, particularly those from Scheduled Caste and economically disadvantaged communities. As bereaved women and local activists allege that drug networks are preying on vulnerable young people and demand action, the police maintain that sustained en",
+   "link": "https://www.thehindu.com/news/national/haryana/hockeys-home-turf-in-haryana-turns-into-a-drug-battleground/article71861891.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYzMTQ2LmVjZQ",
+   "date": "2026-12-28",
+   "title": "Bangladesh sends fresh request for Hasina's extradition",
+   "summary": "The Awami League has announced that Hasina will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border",
+   "link": "https://www.thehindu.com/news/international/bangladesh-sends-fresh-request-for-hasinas-extradition/article71863146.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
   {
    "id": "cnRpY2xlNzE4NjIxMDYuZWNl",
    "date": "2026-12-28",
@@ -14,6 +72,61 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjMxMzIuZWNl",
+   "date": "2026-12-28",
+   "title": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
+   "summary": "⁠Saudi-led coalition fighting the ‌Iran-aligned Houthis in Yemen has previously said it takes all necessary measures ‌to avoid civilian ​casualties",
+   "link": "https://www.thehindu.com/news/international/several-killed-in-saudi-strike-in-yemen-december-27-2026/article71863132.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2Mjg4Mi5lY2U",
+   "date": "2026-12-28",
+   "title": "Trump seeks to ban remittances from U.S. to Somalia",
+   "summary": "Mr. Trump ‌has singled out Somali refugees ​for criticism repeatedly during his second term in the White House",
+   "link": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MjkzMy5lY2U",
+   "date": "2026-12-28",
+   "title": "Police officer shot dead in Bangladesh ahead of Hasina’s planned return",
+   "summary": "Sub-Inspector Babla Das was killed while at least five others were injured when unidentified activists opened fire and hurled crude bombs at police in southwestern Jashore, close to the Benapole land border, around 6 p.m.",
+   "link": "https://www.thehindu.com/news/international/police-officer-shot-dead-in-bangladesh-ahead-of-hasinas-planned-return/article71862933.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -362,6 +475,25 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxODc5LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Delimitation exercise is against the Constitution, will phase out regional parties: VCK president",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/cities/Coimbatore/delimitation-exercise-is-against-the-constitution-will-phase-out-regional-parties-vck-president/article71861879.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 3,
    "important": false
