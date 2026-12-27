@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-27T07:11:30.470Z",
+ "updated": "2026-12-27T14:34:55.867Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE4NjEzNDkuZWNl",
+   "date": "2026-12-27",
+   "title": "Health Wrap Episode 65 looks back at 2026’s major health developments, advances and challenges",
+   "summary": "The year-ender episode examines infectious disease outbreaks, advances in cancer treatment, lenacapavir for HIV prevention, India’s HPV vaccination campaign, artificial intelligence in healthcare, GLP-1 drugs and more",
+   "link": "https://www.thehindu.com/sci-tech/health/health-wrap-episode-65-looks-back-at-2026s-major-health-developments-advances-and-challenges/article71861349.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
   {
    "id": "ydGljbGU3MTg2MDIzNy5lY2U",
    "date": "2026-12-27",
@@ -12,6 +31,44 @@
    "topics": [
     "International Relations",
     "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxNjY1LmVjZQ",
+   "date": "2026-12-27",
+   "title": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
+   "summary": "Tamil Nadu suffered a huge deficit in the rainfall during the Northeast monsoon, which ordinarily yields about 50% of the State’s annual rainfall",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Economy"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjE3MDYuZWNl",
+   "date": "2026-12-27",
+   "title": "Solar prosumers from Keralam seek changes in revised draft Electricity (Rights of Consumers) Amendment Rules, send joint representation to Union Power Ministry",
+   "summary": "The prosumers have suggested that 10 kW be established as the statutory floor for domestic consumers",
+   "link": "https://www.thehindu.com/news/national/kerala/solar-prosumers-from-keralam-seek-changes-in-revised-draft-electricity-rights-of-consumers-amendment-rules-send-joint-representation-to-union-power-ministry/article71861706.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Environment & Ecology"
    ],
    "gs": [
     "GS-2",
@@ -116,6 +173,63 @@
     "GS-2",
     "GS-3",
     "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxODQ0LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Multimodal AI is emerging as an important technology, says expert",
+   "summary": "He was delivering the keynote address at a national seminar on Artificial Intelligence: Emerging Trends, Innovations and Future Perspectives",
+   "link": "https://www.thehindu.com/news/national/karnataka/multimodal-ai-is-emerging-as-an-important-technology-says-expert/article71861844.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxODA0LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+   "summary": "Zelenskyy said that a Russian drone attack had partially destroyed a Red Cross warehouse in Ukraine’s Odesa region",
+   "link": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "RlbnNpb25zLTExMDIyNjkyLw",
+   "date": "2026-12-27",
+   "title": "US warship near Cuba, Trump’s warnings: Why tensions between the countries are rising",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-global/us-warship-cuba-trump-warning-tensions-11022692/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -274,6 +388,182 @@
    "section": "National",
    "topics": [
     "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYyMTQ2LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Lok Sabha to take up tribal rights debate on December 28; BJP issues three-line whip",
+   "summary": "The government agreed to the discussion last week after Opposition members repeatedly disrupted proceedings during the first two days of the Winter Session",
+   "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-debate-on-tribal-rights/article71862146.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MTg4MS5lY2U",
+   "date": "2026-12-27",
+   "title": "Kanchi Peetham to expand efforts to promote Sanatana Dharma among youth, says pontiff",
+   "summary": "Addressing devotees, Sri Shankara Vijayendra Saraswati Shankaracharya Swamigal says while young people are pursuing modern education, they were unfamiliar with India's philosophical traditions, scriptures and cultural practices",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-peetham-to-expand-efforts-to-promote-sanatana-dharma-among-youth-says-pontiff/article71861881.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxOTY0LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Keralam forms high-level committee to formulate affordable housing policy",
+   "summary": "The policy will promote affordable housing for all eligible income groups through ownership and rental options and address land, finance, construction and governance in an integrated manner",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-forms-high-level-committee-to-formulate-affordable-housing-policy/article71861964.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxOTcyLmVjZQ",
+   "date": "2026-12-27",
+   "title": "Boy from Palnadu district in Andhra Pradesh tests negative for Nipah virus",
+   "summary": "Tests done at National Institute of Virology confirm that the 17-year-old does not have the virus, says Health Minister Satya Kumar Yadav",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/boy-from-palnadu-district-in-andhra-pradesh-tests-negative-for-nipah-virus/article71861972.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjE3NDkuZWNl",
+   "date": "2026-12-27",
+   "title": "MP seeks more trains, stoppages, rail infra upgrades for Anantapur",
+   "summary": "Meeting Union Minister of State for Railways, Ambika G. Lakshminarayana informs him of the various railway-related difficulties encountered by students, employees, businessmen, farmers and industrial workers across Anantapur and Sri Sathya Sai districts",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/mp-seeks-more-trains-stoppages-rail-infra-upgrades-for-anantapur/article71861749.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxOTI4LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Coalition government committed to welfare of BCs: Savitha",
+   "summary": "Minister stresses education, political representation and collective efforts for the community’s empowerment",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/coalition-government-committed-to-welfare-of-bcs-savitha/article71861928.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjE5MTMuZWNl",
+   "date": "2026-12-27",
+   "title": "Lokesh’s OSD wins national recognition for research in financial economics",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/lokeshs-osd-wins-national-recognition-for-research-in-financial-economics/article71861913.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjE1MzAuZWNl",
+   "date": "2026-12-27",
+   "title": "Kamineni medical student arrested over alleged AI-based morphing of women’s images",
+   "summary": "Police seize laptop, tablet and mobile phone, say photographs of female students were stored in concealed folders and cloud storage",
+   "link": "https://www.thehindu.com/news/national/telangana/kamineni-medical-student-arrested-over-alleged-ai-based-morphing-of-womens-images/article71861530.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cmFkaXRpb24tMTEwMjMwNTQv",
+   "date": "2026-12-27",
+   "title": "Homecoming or extradition? The questions over Sheikh Hasina’s return to Bangladesh",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-return-bangladesh-death-sentence-extradition-11023054/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "pcS1ydWxlcy0xMTAyMjk3My8",
+   "date": "2026-12-27",
+   "title": "Why Pakistan banned Al Jazeera: The trouble began well before Reko Diq attack",
+   "summary": "",
+   "link": "https://indianexpress.com/article/explained/explained-global/why-pakistan-banned-al-jazeera-reko-diq-rules-11022973/",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
    ],
    "gs": [
     "GS-2"
