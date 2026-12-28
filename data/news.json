@@ -1,6 +1,85 @@
 {
- "updated": "2026-12-27T23:50:23.232Z",
+ "updated": "2026-12-28T06:25:02.038Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE4NjMxMzYuZWNl",
+   "date": "2026-12-28",
+   "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+   "summary": "The U.S. President called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on U.S. technology",
+   "link": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 7,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTg2Mzc3OC5lY2U",
+   "date": "2026-12-28",
+   "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+   "summary": "The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation",
+   "link": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTg2Mzg5MC5lY2U",
+   "date": "2026-12-28",
+   "title": "Israeli forces kill four in Gaza including 11-year-old girl: civil defence",
+   "summary": "At least 84 Palestinians have been killed since Gadi Eisenkot's new government took office on December 10, according to an AFP tally based on figures from Gaza's Health Ministry",
+   "link": "https://www.thehindu.com/news/international/israeli-forces-kill-four-in-gaza-including-11-year-old-girl-civil-defence/article71863890.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYzNzk4LmVjZQ",
+   "date": "2026-12-28",
+   "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+   "summary": "House Minority Leader Hakeem Jeffries, a New York Democrat who will become House speaker when ​his party takes control of Congress on January 3, ‌called any military strike against Cuba a war of aggression",
+   "link": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
   {
    "id": "J0aWNsZTcxODYyNDg2LmVjZQ",
    "date": "2026-12-28",
@@ -55,6 +134,100 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2Mzc5MS5lY2U",
+   "date": "2026-12-28",
+   "title": "Winter Session of Parliament Day 5 LIVE: Lok Sabha adjourned till 12:00 p.m. amid Opposition protests; tribal issues to be taken up next",
+   "summary": "The Parliament is expected to hold discussions on tribal rights during the proceedings",
+   "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MjQzNi5lY2U",
+   "date": "2026-12-28",
+   "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
+   "summary": "The fair attracted an average of 1.5 lakh visitors a day and recorded a total turnover of ₹3.97 crore up to December 25, say organisers",
+   "link": "https://www.thehindu.com/news/national/kerala/women-led-enterprises-tribal-art-draw-crowds-to-kudumbashree-saras-mela/article71862436.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjQwNDguZWNl",
+   "date": "2026-12-28",
+   "title": "Ukrainian drone strikes injure nine in southern Russia, officials say",
+   "summary": "Russian officials say six people were hurt in the Rostov region and three in Stavropol, as both sides resumed strikes after the first of three winter holiday ceasefires",
+   "link": "https://www.thehindu.com/news/international/ukrainian-drone-strikes-injure-nine-in-southern-russia-officials-say/article71864048.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjM4MzQuZWNl",
+   "date": "2026-12-28",
+   "title": "Sheikh Hasina arrives in Kolkata, heads for Petrapole border: Awami League leader",
+   "summary": "Security has been tightened along the India-Bangladesh border at Petrapole in West Bengal's North 24 Parganas district following the announcement, with the BSF intensifying surveillance and deploying additional personnel",
+   "link": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71863834.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2Mzc4NS5lY2U",
+   "date": "2026-12-28",
+   "title": "What to know about rising tensions between the U.S. and Cuba",
+   "summary": "The U.S. Military is conducting maritime and amphibious training exercises in the Caribbean Sea and has announced plans to send additional personnel and resources to the U.S. naval base at Guantanamo Bay",
+   "link": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -127,6 +300,188 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjE3MDguZWNl",
+   "date": "2026-12-28",
+   "title": "A mixed bag for Keralam’s coastal people, but Mission Samudra unites them in unease",
+   "summary": "Caught between volatile marine catches, soaring retail fish prices, and intensifying climate stress, the sector found itself simultaneously navigating strict sustainability crackdowns at its harbours and a sweeping new maritime blueprint that has reshaped debates over the future of the shoreline",
+   "link": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-keralams-coastal-people-but-mission-samudra-unites-them-in-unease/article71861708.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2Mzg2MC5lY2U",
+   "date": "2026-12-28",
+   "title": "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
+   "summary": "Teams from ECL, Coal India, the Army and the NDRF were also working to install a third pump to boost dewatering capacity and speed up the process",
+   "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-15th-day-on-december-28-2026-rescue-operations/article71863860.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYzNzk1LmVjZQ",
+   "date": "2026-12-28",
+   "title": "Parliamentary panel calls for shorter sentences for Tamil Nadu fishermen in Sri Lankan courts",
+   "summary": "The Standing Committee on External Affairs urged the MEA to negotiate with Sri Lanka to keep sentences to a minimum and avoid confiscating fishing vessels, calling it a humanitarian and livelihood issue",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2Mzk2OS5lY2U",
+   "date": "2026-12-28",
+   "title": "Delhi wakes up to light rain, air quality ‘very poor’",
+   "summary": "The IMD has placed parts of the city under a Yellow alert, forecasting light to moderate rain accompanied by thunderstorms and lightning",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-light-rain-air-quality-very-poor/article71863969.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjQxMjUuZWNl",
+   "date": "2026-12-28",
+   "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+   "summary": "U.S. authorities have been probing Megaspeed since 2024 over potential violations of export controls",
+   "link": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjM4NDcuZWNl",
+   "date": "2026-12-28",
+   "title": "Oil falls as U.S. push for direct talks with Iran reduces West Asia tensions",
+   "summary": "Brent futures ​were down 55 cents, or 0.61%, ⁠at $90.25 a barrel at 0139 GMT, while U.S. West Texas Intermediate futures were down 50 cents, or 0.62%, at $80.43",
+   "link": "https://www.thehindu.com/news/international/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-west-asia-tensions/article71863847.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYzODI3LmVjZQ",
+   "date": "2026-12-28",
+   "title": "Japanese Education Minister resigns over fundraising scandal",
+   "summary": "Grilled in parliament by opposition lawmakers since the issue surfaced in October, Seki had apologised over the incidents",
+   "link": "https://www.thehindu.com/news/international/japanese-education-minister-resigns-over-fundraising-scandal/article71863827.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjE1ODMuZWNl",
+   "date": "2026-12-28",
+   "title": "Redeployment of pulmonology professors alarms doctors in Tamil Nadu",
+   "summary": "Doctors urge the NMC to restore Respiratory Medicine as a mandatory independent undergraduate department, and call on Tamil Nadu government to evaluate faculty needs by actual disease burden and patient workload rather than treating statutory minimums as a ceiling.",
+   "link": "https://www.thehindu.com/news/cities/Madurai/redeployment-of-pulmonology-professors-alarms-doctors-in-tamil-nadu/article71861583.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "WYjB4aVN5MUdaRzlNP29jPTU",
+   "date": "2026-12-28",
+   "title": "China has spent 14 years fighting corruption under Xi Jinping. Why does the problem persist?",
+   "summary": "China has spent 14 years fighting corruption under Xi Jinping. Why does the problem persist? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNDVDc01RdWp3ZnJyN21qQ09sVEVLQjhlVGRSYmt6TkkwQUdUVGUzSldZNmRfUTJFUzBFZVNNWGFGRllzbHdOdHBuT3BxUzNpS2NSc2lEemxnVjdvRmRZYzVyTmpSMWJ2eXpmRW96WXRtSTU1OG1XYk4zVW9hTjVNXzJrWE1kdHhrcGdKVlhPUG1WaUJRWHluM1FESUhQR3F4TU51aFVNNGoycVJMSkM0MXlzNW15OW1Qd1kxX1hXNzcwRGRxa2fSAcwBQVVfeXFMTzhaUlR2LTFJMlpURHpSQVM0MDhVaVVlSFl2R1ppNHFodUdsLXpiVTZwbkRkaHF0YXQtZzNQeWRuMndUNUhsY0FBcXY2Mnc4SXZWUHVDUFZzOTEzMWl2MVdJSW1Gei1nY1B1Y1dicEROdEplbTV0UjJCTHhuY0g1V1BiR3ZROXFyM21FNHhEbk5VNFhScVZtajkyUFhtam9OUkhraWNXOG1EdHg5c3Z3R2RORHgzb19xZ3JKRVdxTGlCWFpVb0xiSy1GZG9M?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTgzNTM1MTkzNDcuaHRtbA",
+   "date": "2026-12-28",
+   "title": "Budget may boost funds for ministries key to poverty reduction",
+   "summary": "The proposed increases aim to protect gains in poverty reduction, livelihood generation and access to basic services, and prevent vulnerable households from slipping back into poverty",
+   "link": "https://www.livemint.com/economy/union-budget-fy28-poverty-reduction-ministries-welfare-schemes-india-11798353519347.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 2,
    "important": false
@@ -1034,6 +1389,44 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxNTAxLmVjZQ",
+   "date": "2026-12-27",
+   "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+   "summary": "Sending space probes to the outer planets and moons presents great challenges to space engineers, who must reckon with the consequences of years of travel rather than the months it usually takes to access, say, Mars. The long communication delays further complicate the task of keeping spacecraft instruments and systems running",
+   "link": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODYxNDg3LmVjZQ",
+   "date": "2026-12-27",
+   "title": "Jammu teeth fossils point to a pocket-sized relative of hippos",
+   "summary": "Researchers have named the species Lilliputia gujjarorum, after the island of Lilliput in Jonathan Swift’s Gulliver’s Travels and the Gujjar people of Rajouri district",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/jammu-teeth-fossils-point-to-a-pocket-sized-relative-of-hippos/article71861487.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Environment & Ecology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
    ],
    "score": 2,
    "important": false
