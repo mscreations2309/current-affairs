@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:25:02.038Z",
+ "updated": "2026-12-28T17:45:43.587Z",
  "items": [
   {
    "id": "cnRpY2xlNzE4NjMxMzYuZWNl",
@@ -22,6 +22,47 @@
    "important": true
   },
   {
+   "id": "ydGljbGU3MTg2NDMzNi5lY2U",
+   "date": "2026-12-28",
+   "title": "U.S. launches military strike on Cuba, warns against retaliation",
+   "summary": "Trump says ‘precision strike’ targeted island nation’s drone and missile programme; Cuban President Díaz-Canel calls attack ‘totally unjustified’, but suggests there will be no move to retaliate",
+   "link": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 7,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4NjQ5MDkuZWNl",
+   "date": "2026-12-28",
+   "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+   "summary": "Russia's Defence Ministry said that air defences downed 198 Ukrainian drones overnight, as Kyiv's forces target military plants and oil refineries",
+   "link": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
    "id": "ydGljbGU3MTg2Mzc3OC5lY2U",
    "date": "2026-12-28",
    "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
@@ -36,6 +77,46 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4NjYxMDEuZWNl",
+   "date": "2026-12-28",
+   "title": "Left parties condemn U.S. attack on Cuba, urge India to press Washington to halt aggression",
+   "summary": "CPI(M) rejects Washington's justification that Cuba posed a security threat to the U.S., saying the United States had a history of military aggression and covert operations against the island nation",
+   "link": "https://www.thehindu.com/news/national/left-parties-condemn-us-attack-on-cuba-urge-india-to-press-washington-to-halt-aggression/article71866101.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODY2MjQyLmVjZQ",
+   "date": "2026-12-28",
+   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+   "summary": "Israel's new Foreign Minister, Yair Lapid, has said that Gaza's humanitarian crisis “contributes nothing to Israel's security” and that children shouldn't have to die in war",
+   "link": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 5,
    "important": true
@@ -76,6 +157,101 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NjI4Ni5lY2U",
+   "date": "2026-12-28",
+   "title": "Rajya Sabha clears Railways Amendment Bill",
+   "summary": "Railway Minister Ashwini Vaishnaw says the Bill is for financing new types of transportation systems, such as high-speed railway, and for ensuring the safety of passengers and Railways’ property",
+   "link": "https://www.thehindu.com/news/national/rajya-sabha-clears-railways-amendment-bill/article71866286.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjQzMDIuZWNl",
+   "date": "2026-12-28",
+   "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+   "summary": "U.S. news outlet Axios reported that the U.S. President warned Republican lawmakers about the bill, saying it would spark a feud with Beijing that could lead to an invasion of Taiwan, the self-ruled democracy that China claims as part of its territory",
+   "link": "https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjUzNTQuZWNl",
+   "date": "2026-12-28",
+   "title": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module",
+   "summary": "These tests confirm the integrated functioning of all systems under the various environmental conditions encountered during the launch and on-orbit phases",
+   "link": "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "pZVVpWV0hOU04xUmo_b2M9NQ",
+   "date": "2026-12-28",
+   "title": "Stuck in Iran, why Trump opened new front in Cuba: Drones, dictatorship, and Donroe",
+   "summary": "Stuck in Iran, why Trump opened new front in Cuba: Drones, dictatorship, and Donroe The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbmNxbWJpNnBqLXlfOVc4MXNQUElMOTJCbU1qajZsTXlyQjUyNm9KUUVxOGI2SGgtaXNQMGdrZFkxWkxOR0NSN0Q3VG1WeVVqWldyYThGVzhWOGRTSlZzWVlmTkltXzNmUzdxZ2hTMmFja28yOGFUUU5qdkZoS2NtWEpwZWw4a1lVa3FrVFozZHRyd3RVTFY4cDgzN1NzbXZJYjM5LXJvMlNwSTE3U2Q3VGkwQ0I5MUlkRUlkSGdKQUNFaEVw0gHLAUFVX3lxTE1KU0hCYVhTUktpNVZVRDFQdXJwSkxITGJISVVUYm94VmxHaVlhZG1PaHpZUTliMVItcFFzRElLVmVkalNoN1V1Y3JVdGdKdFhPeFQzazdTQVBWQmRfazhLVTBDWWFRT2xLX0M2U1lFNHJtVG1sdFUxd1VMZENhc0FyZE1COUpRR3hYanZhLXVpbC15aGg3REozN0stYXdGQ3lrbXJFQXVPRHNvRml6TXRiR2Y0ZDFLWEtwLTFxcU1pdGNjYUZVWHNSN1Rj?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "xNzk4NDcxMzU1MDU1Lmh0bWw",
+   "date": "2026-12-28",
+   "title": "Can India attract more foreign capital by easing tax and regulatory hurdles? Here’s what McKinsey report said",
+   "summary": "McKinsey says India can attract more foreign capital by simplifying taxes, speeding up regulatory approvals and easing cross-border investments. Despite strong investor confidence, tax uncertainty, currency volatility and exit hurdles remain concerns.",
+   "link": "https://www.livemint.com/economy/can-india-attract-more-foreign-capital-by-easing-tax-and-regulatory-hurdles-here-s-what-mckinsey-report-said-11798471355055.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
    ],
    "score": 4,
    "important": false
@@ -227,6 +403,131 @@
    ],
    "gs": [
     "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjU2MjcuZWNl",
+   "date": "2026-12-28",
+   "title": "Tirupati MP pushes for govt.-school preference in higher education admissions",
+   "summary": "Maddila Gurumoorthy asks whether the government intends to introduce any horizontal reservation for the rural, economically weaker and socially disadvantaged sections in admission to premier institutions such as the IITs, NITs, IISERs and Central universities",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/tirupati-mp-pushes-for-govt-school-preference-in-higher-education-admissions/article71865627.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY1Njc3LmVjZQ",
+   "date": "2026-12-28",
+   "title": "Telangana government puts farmers, women at centre of welfare programmes in 2026",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-government-puts-farmers-women-at-centre-of-welfare-programmes-in-2026/article71865677.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NTQ3NC5lY2U",
+   "date": "2026-12-28",
+   "title": "Telangana Cyber Security Bureau alerts banks after recent cyberattacks, calls for stronger security",
+   "summary": "Representatives of 23 banks attend meeting in Hyderabad as officials discuss threat detection, data protection and faster restoration of funds to cybercrime victims",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-cyber-security-bureau-alerts-banks-after-recent-cyberattacks-calls-for-stronger-security/article71865474.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NTc0NC5lY2U",
+   "date": "2026-12-28",
+   "title": "Rajya Sabha member calls for a national policy to revive dying rivers",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/rajya-sabha-member-calls-for-a-national-policy-to-revive-dying-rivers/article71865744.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY2MjM3LmVjZQ",
+   "date": "2026-12-28",
+   "title": "Political parties criticise India for facilitating Hasina's attempt to enter Bangladesh: BNP",
+   "summary": "For two years now, Dhaka has been seeking Sheikh Hasina's extradition from India under a bilateral treaty, while New Delhi maintains the request is being processed.",
+   "link": "https://www.thehindu.com/news/international/political-parties-criticise-india-for-facilitating-hasinas-attempt-to-enter-bangladesh-bnp/article71866237.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NjIzNC5lY2U",
+   "date": "2026-12-28",
+   "title": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
+   "summary": "Defence Minister Hassan Daoud Kabroun said Sudan would take \"all necessary measures to protect its interests, safeguard its sovereignty and preserve its territory and people\", according to a statement by the military-led Transitional Sovereignty Council",
+   "link": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjQ1NDQuZWNl",
+   "date": "2026-12-28",
+   "title": "Iran says no talks with U.S. unless sanctions lifted, naval blockade ended",
+   "summary": "The security official said Iran had responded that negotiations would begin and the Strait of Hormuz would reopen if Iran’s seven conditions were met",
+   "link": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
     "GS-2"
    ],
    "score": 3,
@@ -482,6 +783,190 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY2MDgyLmVjZQ",
+   "date": "2026-12-28",
+   "title": "Hundreds of tourists stranded in Sonamarg hotels with snow covering two floors, many post SOSes online",
+   "summary": "The J&K Police and other security agencies, as well as the Army, are working to restore the highway connecting Sonamarg with Srinagar",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/hundreds-of-tourists-stranded-in-sonamarg-hotels-with-snow-covering-two-floors-many-post-soses-online/article71866082.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NDE4Ni5lY2U",
+   "date": "2026-12-28",
+   "title": "After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again",
+   "summary": "‘It is only a matter of time; I will return to Bangladesh. Inshallah, I will come again,’ Ms. Hasina says, after a confrontation with a hostile mob gathered beyond the closed gates of the Bangladesh side of the border crossing",
+   "link": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NDQ5My5lY2U",
+   "date": "2026-12-28",
+   "title": "45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks",
+   "summary": "Data compiled by Keralam Health authorities indicate there have been 45 deaths at Sabarimala, of which 44 were due to cardiac events, in addition to cardiac-related deaths along the forest route and at referral centres",
+   "link": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NjAzNy5lY2U",
+   "date": "2026-12-28",
+   "title": "Andhra Pradesh seeks curbs on fish meal exports to ease aqua sector woes",
+   "summary": "Atchannaidu seeks domestic obligation policy to ensure adequate availability of raw materials for aquaculture, besides 200 deep-sea fishing boats and ₹136 crore in livestock assistance",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-seeks-curbs-on-fish-meal-exports-to-ease-aqua-sector-woes/article71866037.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY1OTAxLmVjZQ",
+   "date": "2026-12-28",
+   "title": "Three women detained under PD Act for high-interest loan fraud in Malkajgiri",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/three-women-detained-under-pd-act-for-high-interest-loan-fraud-in-malkajgiri/article71865901.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjU4MDEuZWNl",
+   "date": "2026-12-28",
+   "title": "From siege to open attack: Trump’s actions against Cuba",
+   "summary": "The strike on Cuba rests on an unverified claim about drones, lacks Congressional sanction and goes against an assurance from 1962",
+   "link": "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NTY4Mi5lY2U",
+   "date": "2026-12-28",
+   "title": "Syria says 'nowhere near' normalisation with Israel",
+   "summary": "The two countries have held several rounds of direct negotiations under U.S. auspices over the past two years",
+   "link": "https://www.thehindu.com/news/international/syria-says-nowhere-near-normalisation-with-israel/article71865682.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NTAzNS5lY2U",
+   "date": "2026-12-28",
+   "title": "Cuban President rejects U.S. justification for strike, says military ready to respond",
+   "summary": "Cuba's armed forces were ‘fully combat-ready and prepared to repel any aggression,’ he said, adding that the ‌U.S. strike had been limited and left ​one person injured",
+   "link": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "sQnBUalJmU1d3d1NRP29jPTU",
+   "date": "2026-12-28",
+   "title": "Sheikh Hasina wants to return; Bangladesh wants her extradited. What is the difference?",
+   "summary": "Sheikh Hasina wants to return; Bangladesh wants her extradited. What is the difference? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTNWY2xVekFPeE1hT0paNW5ibDVRMmxRRl92N2J6QkNQWXhWWGlzWmxuVVNHcFUxUE5vSXZlZlBlaHo5SHJCN25odktpVnpvc2Q1ZlE5NUdvdWRsTzdUWWtGaGt6endSM19oV1lFNlQwMlh5X2JIbWE0WW5TeG9VcE83a1ozRTlZTkdLY2ZlRF9PRFJ6bFZFc3ZOeVRmM00yakZ4eFRGRG5DVWFvWlowUGZsejlZX0lxT1B6VmZ2RWpQOVdmOXJGUHAwUEHSAdMBQVVfeXFMUEJFRUJiYmxRc1MzV0FJZEdPNjhHMy1PLVd2YklyczBvWF83bVhTWVFWRUpSdWEweFlrbThYaHU1cVJpSndxaFpiY0pxR1lYVkZpRHNwOEhKZmhxbDd6QklmaG5yNGp1VDhyaElDWnEtbkFYTFV3d05qeEhJSkRTSEptZU5wbU5JeHVFNlRHVTh5RElYRGVqajVhOGpjdlN1MWVrdzBOclNfN2pyTlRpamNmSm1IUGliSXdCMW41dndnNzhLeGJGUDFOVlBpTjRfSWwwSQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTg0NDE3MzA5NDMuaHRtbA",
+   "date": "2026-12-28",
+   "title": "Finance ministry think tank bats for wholesale-stage alcohol tax collection",
+   "summary": "The NIPFP recommends that states collect all taxes on alcoholic beverages, including state excise duty and sales tax, at the wholesale stage before releasing stocks for retail distribution",
+   "link": "https://www.livemint.com/economy/nipfp-bats-for-wholesale-stage-alcohol-tax-collection-state-excise-duty-sales-tax-retail-distribution-11798441730943.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 2,
    "important": false
