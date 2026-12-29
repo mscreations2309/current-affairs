@@ -1,6 +1,178 @@
 {
- "updated": "2026-12-29T17:58:27.586Z",
+ "updated": "2026-12-29T23:35:05.178Z",
  "items": [
+  {
+   "id": "cnRpY2xlNzE4Njk2NzkuZWNl",
+   "date": "2026-12-30",
+   "title": "Telangana Mahila Samakhya State conference adopts 19 resolutions, seeks drought relief for women farm workers",
+   "summary": "The resolutions called for implementing women’s reservation irrespective of delimitation, equal pay for equal work, and improved healthcare facilities and availability of medicines in government hospitals",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-mahila-samakhya-state-conference-adopts-19-resolutions-seeks-drought-relief-for-women-farm-workers/article71869679.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3MDQxMi5lY2U",
+   "date": "2026-12-30",
+   "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+   "summary": "U.S. intelligence reporting over the last year has not corroborated the original Israeli report",
+   "link": "https://www.thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY5MDQxLmVjZQ",
+   "date": "2026-12-30",
+   "title": "Coming of age: on the three GST amendment Bills",
+   "summary": "The three amendment Bills help transform GST into what it was meant to be",
+   "link": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY4OTk5LmVjZQ",
+   "date": "2026-12-30",
+   "title": "2027-28 Telangana Budget preparation exercise kicks off",
+   "summary": "Mr. Vikramarka reviewed the implementation and expenditures so far from the current year’s Budget for Agriculture and Textile departments, and the proposals put forward by the two departments for the next year’s Budget",
+   "link": "https://www.thehindu.com/news/national/telangana/2027-28-telangana-budget-preparation-exercise-kicks-off/article71868999.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3MDQzMi5lY2U",
+   "date": "2026-12-30",
+   "title": "North Korea’s Kim says he has ‘good feelings’ towards Trump, state media reports",
+   "summary": "Mr. Kim criticised the United States’ bombing in ‌Cuba",
+   "link": "https://www.thehindu.com/news/international/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports/article71870432.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzAxMzMuZWNl",
+   "date": "2026-12-30",
+   "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+   "summary": "Army personnel have been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail districts",
+   "link": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjkwMjAuZWNl",
+   "date": "2026-12-30",
+   "title": "Back from the border: on Sheikh Hasina’s bid to return to Bangladesh",
+   "summary": "India should not be seen as helping Hasina’s political agenda in Bangladesh",
+   "link": "https://www.thehindu.com/opinion/editorial/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71869020.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY5Mzk0LmVjZQ",
+   "date": "2026-12-30",
+   "title": "Six industrial parks in A.P. under BHAVYA scheme, says Union Minister Jitin Prasada",
+   "summary": "The sector-specific industrial parks have a combined area of 3,485 acres, the Union Minister tells Lok Sabha",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/six-industrial-parks-in-ap-under-bhavya-scheme-says-union-minister-jitin-prasada/article71869394.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY5NzUzLmVjZQ",
+   "date": "2026-12-30",
+   "title": "Will implement UCC, Vande Mataram mandatory in all schools says W.B. CM",
+   "summary": "An event ‘10 lakh konthe Gitapath o Gita Utsav (Gita recitation in 10 lakh voices)’ was organised by Sanatan Sanskriti Parishad at the Brigade Parade Grounds in Kolkata which saw participation of RSS Chief Mohan Bhagwat among others.",
+   "link": "https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
   {
    "id": "J0aWNsZTcxODY2NDgxLmVjZQ",
    "date": "2026-12-29",
@@ -74,6 +246,27 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODcwMTMxLmVjZQ",
+   "date": "2026-12-29",
+   "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+   "summary": "Nearly three-quarters of all militant attacks were concentrated in 20 districts across two provinces bordering Afghanistan, northwestern Khyber Pakhtunkhwa and the insurgency-hit southwestern Balochistan, the report said",
+   "link": "https://www.thehindu.com/news/international/militant-attacks-surged-in-pakistan-in-2026-as-drone-use-rose-sharply-report-says/article71870131.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
    ],
    "score": 5,
    "important": true
@@ -511,6 +704,26 @@
     "Internal Security & Defence"
    ],
    "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODcwMTQ4LmVjZQ",
+   "date": "2026-12-29",
+   "title": "28 people killed by strike in Yemeni port: Health Ministry",
+   "summary": "The Houthis seized the port city of Mokha in September, an area vital to controlling shipping through the Red Sea.",
+   "link": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
     "GS-3"
    ],
    "score": 3,
@@ -1124,6 +1337,23 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3MDE0Ny5lY2U",
+   "date": "2026-12-29",
+   "title": "Iraq PM orders dismantling of Iran-backed brigade",
+   "summary": "The order is the latest move against a Tehran-backed faction as the United States pressures Iraq to curb Iranian influence and rein in such groups in the country.",
+   "link": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
