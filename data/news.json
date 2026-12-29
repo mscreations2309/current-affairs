@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:52:03.534Z",
+ "updated": "2026-12-29T09:31:19.982Z",
  "items": [
   {
    "id": "J0aWNsZTcxODY2NDgxLmVjZQ",
@@ -20,6 +20,123 @@
    ],
    "score": 6,
    "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4NjczNjcuZWNl",
+   "date": "2026-12-29",
+   "title": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+   "summary": "U.S. President Donald Trump now says the plant was also secretly building and testing drones to attack the ‌United States. U.S. authorities have not provided evidence to support his assertion",
+   "link": "https://www.thehindu.com/news/international/us-hits-cuban-military-plant-that-officials-said-in-april-made-fuel-saving-stoves-repaired-fishing-boats/article71867367.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTg2NzczNS5lY2U",
+   "date": "2026-12-29",
+   "title": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
+   "summary": "Deaths due to cyclones had dropped by 98%, while fatalities from heatwaves had declined from 2,040 in 2015 to 20 in 2025, Minister Nityanand Rai informed Parliament",
+   "link": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Polity & Governance",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY3NTI2LmVjZQ",
+   "date": "2026-12-29",
+   "title": "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
+   "summary": "Bangladesh Ministry of Foreign Affairs flags ‘extent of facilitation by the authorities on the Indian side’; says incident was preceded and accompanied by “widespread acts of violence and terror” by supporters of the Awami League",
+   "link": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjczMTQuZWNl",
+   "date": "2026-12-29",
+   "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+   "summary": "The strikes in Cuba are accelerating an already contentious fight between Trump and the incoming Democratic majority over the President's use of military force. Democrats have pledged to end Trump's war in Iran",
+   "link": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjU1NjMuZWNl",
+   "date": "2026-12-29",
+   "title": "ICJ 2026: verdicts, opinions and pending disputes",
+   "summary": "International Court of Justice found Myanmar responsible for genocide and said right to strike is protected under ILO conventions; cases involving Israel, Ecuador, Iran, Ukraine, and others remain pending, with deadlines stretching into 2029",
+   "link": "https://www.thehindu.com/news/international/icj-2026-verdicts-opinions-and-pending-disputes/article71865563.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NDY3Ni5lY2U",
+   "date": "2026-12-29",
+   "title": "Digital health in India is progressing, but is it taking the elderly along?",
+   "summary": "Tele-consults, apps, online payments and digital reports have become integral components of healthcare today. But digital health systems must also ensure that their designs are usable by the elderly and by those not familiar with technology",
+   "link": "https://www.thehindu.com/sci-tech/health/digital-health-in-india-is-progressing-but-is-it-taking-the-elderly-along/article71864676.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Health & Social Issues",
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
   },
   {
    "id": "J0aWNsZTcxODY1MTk5LmVjZQ",
@@ -55,6 +172,82 @@
    "gs": [
     "GS-2",
     "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY3NzIxLmVjZQ",
+   "date": "2026-12-29",
+   "title": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
+   "summary": "Goods transport had been disrupted in the two South Bengal facilities amid tension over Ms. Hasina’s attempt to return since Sunday.",
+   "link": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2Nzg4MS5lY2U",
+   "date": "2026-12-29",
+   "title": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
+   "summary": "The US airstrikes on Cuba have triggered serious concerns over national sovereignty, international law and the possibility of further military escalation. The Hindu’s editorial argues that President Donald Trump’s military action reflects a broader strategy of economic pressure and regime change, rather than an immediate security threat from Cuba.",
+   "link": "https://www.thehindu.com/videos/trumps-cuba-strikes-a-dangerous-violation-of-sovereignty-the-hindu-editorial/article71867881.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NzQzMS5lY2U",
+   "date": "2026-12-29",
+   "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+   "summary": "The world's two largest economies have, for over a year, navigated a shaky truce to a trade war started by U.S. President Donald Trump after the beginning of his second term in January 2025",
+   "link": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "E3OTg1MTgyNTEzOTkuaHRtbA",
+   "date": "2026-12-29",
+   "title": "El Niño, warmer temperatures: Why climate risks may persist for India in 2027",
+   "summary": "India’s monsoon rainfall was 12.6% below normal in 2026, the weakest since 2015. With El Niño expected to persist into early 2027 and temperatures forecast to remain above normal through winter, climate-related pressures could continue into the year ahead.",
+   "link": "https://www.livemint.com/economy/india-el-nino-climate-risks-heat-water-stress-2027-11798518251399.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Geography & Disasters",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -221,6 +414,237 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2ODEwNC5lY2U",
+   "date": "2026-12-29",
+   "title": "India has never been Islamic or Christian country, follows ‘Sanatani’ culture: Ramdev",
+   "summary": "The yoga guru said West Bengal \"gained cultural and religious freedom only in May this year\", referring to the BJP’s State election victory",
+   "link": "https://www.thehindu.com/news/national/west-bengal/india-has-never-been-islamic-or-christian-country-follows-sanatani-culture-ramdev/article71868104.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Njc0NDAuZWNl",
+   "date": "2026-12-29",
+   "title": "Tamil Nadu govt. declares entire State drought-affected",
+   "summary": "CM Vijay orders ₹3,000 crore relief; another ₹3,000 crore allocated for rural employment generation under VB-G RAM G",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Njc2MzYuZWNl",
+   "date": "2026-12-29",
+   "title": "Kurnool school students build CubeSat DyuViksha-1 launched by Chandrababu Naidu",
+   "summary": "The CubeSat was among six built by schools across India and launched at Vignan University",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/kurnool-school-students-build-cubesat-dyuviksha-1-launched-by-chandrababu-naidu/article71867636.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY3NzQ0LmVjZQ",
+   "date": "2026-12-29",
+   "title": "Over 2,648 kg of plastic waste collected from Sabarimala trekking routes this pilgrimage season",
+   "summary": "With Mandala puja season over on December 27, Pathanamthitta district administration has launched second edition of its ‘Nirmalam Sabarimala’ mega cleaning drive to clear waste from pilgrimage routes and public spaces ahead of Makaravilakku season",
+   "link": "https://www.thehindu.com/news/national/kerala/over-2648-kg-of-plastic-waste-collected-from-sabarimala-trekking-routes-this-pilgrimage-season/article71867744.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY3NzIyLmVjZQ",
+   "date": "2026-12-29",
+   "title": "Om Birla urges MPs to avoid allegations, counter-allegations during Question Hour",
+   "summary": "His remarks came as Agriculture Minister Shivraj Singh Chouhan was responding to supplementary questions on Geographical Indication (GI) tags for agricultural produce",
+   "link": "https://www.thehindu.com/news/national/om-birla-urges-mps-to-avoid-allegations-counter-allegations-during-question-hour/article71867722.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY3NTI3LmVjZQ",
+   "date": "2026-12-29",
+   "title": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel",
+   "summary": "The vessel, MV OCEAN FREEDOM, was carrying 17 Indian seafarers and was eventually rerouted to UAE following the attack; Shipping Minister Sonowal assures victim’s family support in bringing his body back to India",
+   "link": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Internal Security & Defence",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjQ4NjAuZWNl",
+   "date": "2026-12-29",
+   "title": "CPI(M) urges Karnataka government to hold public consultation before developing two islands on Phalguni river for tourism purposes",
+   "summary": "Karnataka Maritime Board has invited tenders for developing the North and South islands on the river for tourism purposes",
+   "link": "https://www.thehindu.com/news/cities/Mangalore/cpim-urges-karnataka-government-to-hold-public-consultation-before-developing-two-islands-on-phalguni-river-for-tourism-purposes/article71864860.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NzU3OS5lY2U",
+   "date": "2026-12-29",
+   "title": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka: Report",
+   "summary": "The police department did not provide details of any case or the allegations that led to their arrests",
+   "link": "https://www.thehindu.com/news/international/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka-report/article71867579.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NjIzOTAuZWNl",
+   "date": "2026-12-29",
+   "title": "In 2026, India’s space economy fell out of step with the space programme",
+   "summary": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that even if the space economy grows, it is no more the case that the space programme advances as well",
+   "link": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "5neVFYbHZabTE0ZFE_b2M9NQ",
+   "date": "2026-12-29",
+   "title": "New deals, realignments and friction: 8 foreign policy highlights from 2026, and what to watch for in 2027",
+   "summary": "New deals, realignments and friction: 8 foreign policy highlights from 2026, and what to watch for in 2027 The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFBVRG02WDI0Ykc5cks2dm9VaUFHZzNQNEprZERlSHJiUFdjOGxuV3VhbFQ1MXRvNnMxdTFhM05ZTTQ5VjZWYVo3Q1pMczE1NksxaWc3OEh2UHY0SEU2N3pLUThadlRmd2UxY2FPNkJCTUxBTUZnNEpWQXozRWpQRmdNY1ozLXc4c1c0elc0ZXBrVGhjbEwySFlNOFpaTVA2alJKY2VKRjMxYkliTnJvdmpMUXpsMXlvbnU2ci1EUTUtQdIByAFBVV95cUxOd2dFTmc0dmNXUlZLN01vRk5qN3JrNWdCYm92dDU0QkU2Q1BTalczNDlzQVVvZmJpOGMtOW8ybXoxOTRsaVE5VzNsZlM0WUl5TlBJXzEya1VEWG1SZTFfbXVqR3YwYXdCTWhnVUs4VUtyTkp1WGw3YXJlSlEzTWxVaGl6S0ZpRFhyaHY0M0pZOGRuOWRLUnh1Q1JGeXFvS054Vkp4TFJKNWZWZWs4Tmo1YndLZm1iZXU0TGMyYlBYengyQXlvZm14dQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "NSeVdFMTJPVkJSWnc_b2M9NQ",
+   "date": "2026-12-29",
+   "title": "Why Amritpal Singh was refused custody parole to attend Parliament, but Engineer Rashid was allowed",
+   "summary": "Why Amritpal Singh was refused custody parole to attend Parliament, but Engineer Rashid was allowed The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORzlXX01CcWV1eGVmOFhvS18tN3NDVzF0d1gtUzVIUVpZM0lVUEdHUDg2cW5kX08tT2JJUlB6R0VKM1ktSVFsZlcyemZJbWxQSENDTzVMZURCVzBhbmRfamF4ODFNVTI0SzVaWDhlRWY1eUdPRkFuMVRjTV9OOURNbTBPbHEwaFh3QjV5TjNPMy13Rkc4UzdGTkc3Tk0wN0JXSzY4MXN6OWZmamRqUVVLd0JtU2MwbUJRc0Zyb2RaRVlxaDhYaFZ5MHU2RGVOWWvSAdYBQVVfeXFMTmdubXhNdVNUdmFueDNCSWd0OWJEVU9iZTAzY3lZb0xpd3RoSlhJUHEyemdzeDQtQUVaQmV1c3FOa1FTamRnVjhjMm8xeG4wOWhLUFhOMDJXeEVhQnVOR05DamFlRnd2aFVmYk5RUmZINW1wRjJBdW9kT2djX0N5WGwxYzZtYlVwUlE2MGdrNEdLTTc0U3Y0cGRYUW9HWlI2SXNHVU9Ia2w5Um12RzAwMXJ6UVNsTkhBVFFSaEVSS0dnTFRrRVY3YVhKWHBPX3RyWE12OVBRZw?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "oZlQzZFdSMUZNVjFFP29jPTU",
+   "date": "2026-12-29",
+   "title": "Adivasi vs Vanvasi: Why Rahul Gandhi has questioned the RSS-BJP’s term for tribals",
+   "summary": "Adivasi vs Vanvasi: Why Rahul Gandhi has questioned the RSS-BJP’s term for tribals The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdDd6WHlseFFYcnJHbVAtLW1PNXJoTWZPN1lvczZRNzhjV2tRV1lqRDRmeDVkNHRwNElkZkZ5MldDQ2JBdTRNYzYwRGYzSDA3U0FVczVST1QzM2ZHT25zbGNzUTZybE94QmkwRVFrQTRJRWtoMVpxbnlyay1ra1NzRjVUX0VsNC11V0dKSE84cU00Y3J0TFk1cmMwdzNaXzcxTHVpMlRTdFBRSGVuWEhtVTdCWllKVGZMQUdQazAxWTZFclJmU1FHQjZDQdIB0gFBVV95cUxPcXp3VXlCeURFQ1J6YkhxbXdUVnFnVE5yXzZ0ZE1Vb0dDZnFVdEExS2c3WFNaTXBidmdTTzlGVWViN2V1Sjk5MTdqamZ0RzU5cVlhc01jRVlXckowTHBLdlU1dHU0THRoTlFseHc4X0RKZW40cEVpMmxRT3FKYTNKZUZ1aFNHdGJoYTdtS2dzX3VxQTY4NXpnUmVjeEUtaDBTNjd4TmdhRERKN1JrakhiNk95OHB5SW9pOHE4ZlJqQ0xxRWVGTnBjZFhfT3dWR1FMV1E?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "xNzk4NTE3OTg1NTA4Lmh0bWw",
+   "date": "2026-12-29",
+   "title": "Centre's natural farming push gathers pace across states",
+   "summary": "The expansion assumes significance given that fertilizer subsidy remains one of the largest components of the Centre’s support to the farm sector, cushioning farmers from price shocks",
+   "link": "https://www.livemint.com/economy/india-natural-farming-mission-andhra-pradesh-maharashtra-rajasthan-11798517985508.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -1262,6 +1686,23 @@
    ],
    "gs": [
     "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY1MTMzLmVjZQ",
+   "date": "2026-12-28",
+   "title": "A rooftop sunbath opens a window into the secret life of light",
+   "summary": "The nature of light was one of the biggest puzzles of physics as scientists went back and forth between the wave and particle pictures before ending up with the wave-particle duality; now, scientists are playing with the quantum properties of photons in one of the frontiers of modern-day physics",
+   "link": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology"
+   ],
+   "gs": [
     "GS-3"
    ],
    "score": 2,
