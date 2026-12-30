@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-29T23:35:05.178Z",
+ "updated": "2026-12-30T06:20:13.543Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTg2ODk1NS5lY2U",
+   "date": "2026-12-30",
+   "title": "Technology helps detect possible ‘Jerdon’s Courser’ call after nearly two decades",
+   "summary": "The critically endangered bird endemic to the scrub forest of the Eastern Ghats in A.P, more particularly to Lankamalleswara wildlife sanctuary in Kadapa district; though photographic confirmation is awaited, the IISER, Tirupati, research team plans to intensify monitoring through additional automated acoustic recorders and camera traps to establish the bird’s presence",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/technology-helps-detect-possible-jerdons-courser-call-after-nearly-two-decades/article71868955.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODcxMzYxLmVjZQ",
+   "date": "2026-12-30",
+   "title": "China blames Taiwan for betraying its own interests over U.S. chip bill",
+   "summary": "Beijing has opposed the legislation that U.S. President Trump said he will allow to become law ​without his signature, saying that would disrupt the global semiconductor industry and warned it would take countermeasures ⁠if implemented",
+   "link": "https://www.thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4NzExMDguZWNl",
+   "date": "2026-12-30",
+   "title": "North Korean leader vows to expand nuclear arsenal and condemns U.S. over Cuba strike",
+   "summary": "The North Korean leader condemned U.S. airstrikes on Cuba as the Trump administration's latest “tyrannical and outrageous” use of force, following military actions in Venezuela and Iran",
+   "link": "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTg3MDQ1Ni5lY2U",
+   "date": "2026-12-30",
+   "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+   "summary": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
+   "link": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Reports & Indices",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 5,
+   "important": true
+  },
   {
    "id": "cnRpY2xlNzE4Njk2NzkuZWNl",
    "date": "2026-12-30",
@@ -57,6 +135,45 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODcxMTExLmVjZQ",
+   "date": "2026-12-30",
+   "title": "Russia fires missiles on Kyiv, hours before New Year truce",
+   "summary": "A 48-hour pause in the fighting — the second of three Christmas and New Year ceasefires brokered by the United States — is due to come into effect at 2101 GMT on December 30",
+   "link": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "xNzk2Mzk5ODE4OTg0Lmh0bWw",
+   "date": "2026-12-30",
+   "title": "India’s food security is strong, but 2027 brings climate risks",
+   "summary": "Record foodgrain output and ample rice and wheat stocks offer a buffer, but uneven rainfall, warmer winters and pressure on rabi crops could drive price volatility across the wider food basket.",
+   "link": "https://www.livemint.com/economy/indias-food-security-is-strong-but-2027-brings-climate-risks-11796399818984.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Environment & Ecology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
    ],
    "score": 4,
    "important": false
@@ -138,6 +255,41 @@
    "important": false
   },
   {
+   "id": "ydGljbGU3MTg2ODMwMS5lY2U",
+   "date": "2026-12-30",
+   "title": "Medical education expanding, MBBS seats rise from 51,000 to 1.41 lakh in 12 years: Nadda",
+   "summary": "The Union Health Minister told the Rajya Sabha that only about 200 of 1.41 lakh seats were vacant, as Minister of State Anupriya Patel said full immunisation coverage had risen to 98%",
+   "link": "https://www.thehindu.com/news/national/medical-education-expanding-mbbs-seats-rise-from-51000-to-141-lakh-in-12-years-nadda/article71868301.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzEwOTkuZWNl",
+   "date": "2026-12-30",
+   "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+   "summary": "Taiwan's air force said on December 30 that no personnel were injured and the two planes were undergoing standard training exercises when the incident occurred.",
+   "link": "https://www.thehindu.com/news/international/two-military-jets-catch-fire-after-colliding-on-ground-at-tucson-international-airport/article71871099.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
    "id": "J0aWNsZTcxODY5Mzk0LmVjZQ",
    "date": "2026-12-30",
    "title": "Six industrial parks in A.P. under BHAVYA scheme, says Union Minister Jitin Prasada",
@@ -169,6 +321,328 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODcxMjUwLmVjZQ",
+   "date": "2026-12-30",
+   "title": "Floods, fires, building collapses, industrial accidents: Deadly disasters of India in 2026",
+   "summary": "From weather calamities that shook Assam and Andhra Pradesh, building collapses and fires in Delhi, hooch that claimed hundreds of lives, transport and industrial accidents that killed scores to two fatal coal mine accidents towards the late end of the year, India witnessed a deadly year marked by several tragic disasters",
+   "link": "https://www.thehindu.com/news/national/floods-fires-building-collapses-industrial-accidents-deadly-disasters-of-india-in-2026/article71871250.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3MTQ2NS5lY2U",
+   "date": "2026-12-30",
+   "title": "RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM’s Special Advisers",
+   "summary": "The Vijay-led government appointed the duo as Special Advisers to the CM on May 21, stated an RTI Act response from the Public (Special A) Dept. to a petition filed by a Chennai resident",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/rti-reply-reveals-appointment-of-jhon-arockiasamy-vishnu-reddy-as-tamil-nadu-cms-special-advisers/article71871465.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3MTQ1Mi5lY2U",
+   "date": "2026-12-30",
+   "title": "Telangana opposes delimitation by the Centre as CM moves resolution seeking its roll back",
+   "summary": "Telangana Chief Minister A Revanth Reddy expresses concern that the exercise will lead to inequalities among States",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation/article71871452.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2ODMxMS5lY2U",
+   "date": "2026-12-30",
+   "title": "India's TFR 2.0 as per NFHS-6; no panel set up on declining fertility: Nadda",
+   "summary": "Responding to questions on policy measures, Mr. Nadda said the government focuses on promoting healthy timing and spacing of pregnancies for the well-being of mothers and children",
+   "link": "https://www.thehindu.com/news/national/indias-tfr-20-as-per-nfhs-6-no-panel-set-up-on-declining-fertility-nadda/article71868311.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2ODczOC5lY2U",
+   "date": "2026-12-30",
+   "title": "Draft framework sets blending targets on alternative fuels for international flights",
+   "summary": "The draft requires suppliers to blend only domestically manufactured sustainable aviation fuel with conventional aviation turbine fuel for international flights; the UN’s Carbon Offsetting and Reduction Scheme for International Aviation begins in January 2027",
+   "link": "https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3MDQxMC5lY2U",
+   "date": "2026-12-30",
+   "title": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
+   "summary": "Judge J. Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the \"evils inherent in allowing government to create a monopoly over the dissemination of public information in any form\"",
+   "link": "https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODcxMjcxLmVjZQ",
+   "date": "2026-12-30",
+   "title": "China holds naval, air patrols around disputed Scarborough Shoal",
+   "summary": "\"Such patrols are aimed at further ⁠enhancing control and management over relevant waters ‌and airspace, and serve as an effective countermeasure against all sorts of illegitimate and provocative acts,\" ‌the Southern Command ​said on Wechat",
+   "link": "https://www.thehindu.com/news/international/china-holds-naval-air-patrols-around-disputed-scarborough-shoal/article71871271.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzExMDQuZWNl",
+   "date": "2026-12-30",
+   "title": "Trump says he wants ‘a free Cuba’; not clear if the country has a leader who agrees with him",
+   "summary": "President Donald Trump started the week with a news conference announcing the U.S. attack on communist Cuba",
+   "link": "https://www.thehindu.com/news/international/trump-says-he-wants-a-free-cuba-not-clear-if-the-country-has-a-leader-who-agrees-with-him/article71871104.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODcxMTI1LmVjZQ",
+   "date": "2026-12-30",
+   "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+   "summary": "Flight cancellations and delays have piled up in Cuba and at major U.S. gateways to the island, including Miami, since the U.S. launched airstrikes on a Cuban naval shipyard on Dec. 28, 2026",
+   "link": "https://www.thehindu.com/news/international/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist/article71871125.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3MTExOC5lY2U",
+   "date": "2026-12-30",
+   "title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+   "summary": "The U.S. President said at a dinner meeting of Latin American leaders who are part of the U.S.-led Shield of the Americas coalition",
+   "link": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODcwNDM0LmVjZQ",
+   "date": "2026-12-30",
+   "title": "Trump faces mounting questions over Cuba strikes as U.S. considers next moves",
+   "summary": "The U.S. operation has drawn opposition and skepticism around the world",
+   "link": "https://www.thehindu.com/news/international/trump-faces-mounting-questions-over-cuba-strikes-as-us-considers-next-moves/article71870434.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Njg5NjQuZWNl",
+   "date": "2026-12-30",
+   "title": "The ‘super’ El Niño will also affect North India’s air quality in 2027",
+   "summary": "Analysis of meteorological data from between 1979-80 and 2024-25 and rainfall data from the India Meteorological Department, among others, predicts a colder, less windy, and drier January 2027; a dry January would mean lower washout of pollutants and more episodes of bad air quality",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-super-el-nino-will-also-affect-north-indias-air-quality-in-2027/article71868964.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Environment & Ecology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "UExVWkhWM28yT0ZsUj9vYz01",
+   "date": "2026-12-30",
+   "title": "Closure of Neutrino Observatory project: What India has lost, as China races ahead",
+   "summary": "Closure of Neutrino Observatory project: What India has lost, as China races ahead The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNDdtXzdBUnFlODVCY3N5STdpMFZlVVVzMjlxYVYwTk9LMGFOaGtKZjdqYm9QcEM4aHlzUGExZFlnel9WSWZySVMteHJyQnJTWTR1MEF0a1FCcm5yZFgtamJwN2hrWDV0RDN2U0szYTd3cGZIZHV4cXFTcXU4T3hOMzJEOTV5OEs5YjF3NHh1b1lrT00wZlJGNzJjWFZpM1NkZDBWZVQ1OU84R2NWcUhFWWoya0NjREVlNDM3TndYbTNpa0x2cERuWTVuc2VvUzBr0gHXAUFVX3lxTE5OWTRiZkViSmdlUEdkU0FBOTNCQ1lmd0xFSVZxLXNpT3R6U3pQYXNjTG5KQzNrdkRPOXpWNjY0Z2NTMlRXYm9jUmNXVGF1U3M1UmVhWDBaR0ZYT0JTeHNuUUJ0aG05a1ZPYXNybFl5eTJsVkU4WFJuOGxhRjJvVHp5UWhiREd3Z1B0Qi1mNTVEeWRiNUhrMnY5eU5NV2hCcDhnS3A4SFdwYnNDSG5LZXlzWG1YM1Rud3hERTF4aDV5NmJaOWpYUGNiaHB1bHZPLUZHV3o2OFlR?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "t0ZlZIRnFVMWh0UlE_b2M9NQ",
+   "date": "2026-12-30",
+   "title": "A landmark 2027 awaits Supreme Court, and so do tests on liberty, religion",
+   "summary": "A landmark 2027 awaits Supreme Court, and so do tests on liberty, religion The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSUIyREVJLU54WUt6bmRHRUp1MXdPNmNrUU1Ob2pNdkc5T05oMmZXSlRkTm9WUVNPTy1oQ3MwWFpmSFBHVjU1OWpXTU1iU2Q3Q1hRT25UN0pZNDZFZ3BaU0ZneVlDb29QNW9Tc2NVTkJ0VVNYU3Q3cVRxa2JUWUhycTlPcjNVMXE1S2cxUkdPWG9GcFEwOGtvX01vS0hmU1N1RGJFMXNuNU1ZNTFHaVk4OE5wY0l3QVVxRUJXdUcxUFFSQU9KQ0hCbVh6TzFVWTMxZ1p3UjRRVGXSAd8BQVVfeXFMTmVjei1XVFhrYlJoS013eFBlaWxpZzNwZUdzVTQ3ekdNdl96cDU3cElUNElEaDVDRFVfUzNZdU5WakFDY1JCYzRsMlJUeGpVTHNSQlUtZXlkUGQ1aHVZQTE4bzhxbWxLTVNDVFhUSVJKNWtXVVJiSXB2UEpaZDZKaElqX1NNeEtHTDFfN1ZuanEtT1pLRm1tMjFIVEt2WHl0dXZ1Rl9LWFdZUmwyb0xwZ1VQN2d2SU42NGJNSGVBSy0zb0xOeTZPREpuRGxyTlFvQkhBZm5ycktfVHFqU1htRQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "FWUzB4ak0wVnpWRFE_b2M9NQ",
+   "date": "2026-12-30",
+   "title": "Motor Vehicles Bill explained: Speeding could cost you your licence, not just money",
+   "summary": "Motor Vehicles Bill explained: Speeding could cost you your licence, not just money The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzFtZnZFNXRIejVrUnJXLTUyd1A5ZXRqT2pnV2xWVFptWFN2Y1FEaTJJU2liZUZLTDdRenZPVkw2elFIZDBTYjN3dTNXSlVFZ3RSZy1Lb1l1dGNZQ3ZLeWRTbGh3Y19EWWgzelRkb2R1b2xyQUJHNkxjekNFNXR6aFJMc2p5UkpvUXpXZGZxOVl5UlRfdXVtb0d6MXF3Q3dRQTg3RXp4ZzNZcDhtZTh5Wld4XzNnZmduYm05RdIBwwFBVV95cUxPSGdtVkZQM3ZsWXotME5Geml6bnV1TWdjYlpXeDlyUWFkblktZ0MyaGpDWDEyMWtZZTZzZV81ZW5NRUpsS2dkVnhPMTFDUVlua2wtVmJtZGV3UnJpcWIyRktBM0VkN3B6YnZJTW4xM3M2QWwtUWFLY25sbDFNSURVTm9TRktVUmtPVHRtbTRGUUtTOHJQNWJleTd5UDI3cDdsV29aWExiaWltRW11SFBjb2pqaFlWVkJGN01VS0xjM0VzVDQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTY0MDI4NDIyNDIuaHRtbA",
+   "date": "2026-12-30",
+   "title": "Government eyes bigger disinvestment deals in 2027",
+   "summary": "After a sharp rebound in FY27, the government is preparing a new round of PSU stake sales and strategic disinvestment deals, with the proposed IDBI Bank sale emerging as a key test. Officials are evaluating companies like RVNL, Mazagon Dock, GRSE and RailTel for stake sales.",
+   "link": "https://www.livemint.com/economy/disinvestment-a-policy-framework-born-under-vajpayee-govt-gains-momentum-under-modi-centre-eyes-bigger-deals-in-2027-11796402842242.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTc0OTg5NjY2OTAuaHRtbA",
+   "date": "2026-12-30",
+   "title": "India’s growth resilience faces a tougher test in 2027 as risks mount",
+   "summary": "Economists say that inflation, especially in fuel and food, will likely stay elevated in the coming months, weighing on households’ discretionary spending and consumption momentum, especially in rural India that is grappling with this year’s poor monsoon.",
+   "link": "https://www.livemint.com/economy/indias-growth-resilience-faces-a-tougher-test-in-2027-as-risks-mount-11797498966690.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTY4NzU4NjE1MDEuaHRtbA",
+   "date": "2026-12-30",
+   "title": "India’s 2027 export growth outlook hinges on FTA delivery",
+   "summary": "India’s challenge will be to translate expanded market access into actual export growth and sustain the momentum achieved in 2026.",
+   "link": "https://www.livemint.com/economy/indias-2027-export-growth-outlook-hinges-on-fta-delivery-11796875861501.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 2,
    "important": false
@@ -721,6 +1195,26 @@
     "Polity & Governance",
     "Economy",
     "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2ODUwMi5lY2U",
+   "date": "2026-12-29",
+   "title": "2026 Court of Justice docket: How European Union’s highest court rewired the web",
+   "summary": "Five judgments. Five fault lines in the digital economy. Through its rulings, the CJEU has been redrawing the legal boundaries of the internet. The cascading effects could reach far beyond the borders of the European Union…",
+   "link": "https://www.thehindu.com/news/international/court-of-justice-of-the-european-union-2026-cases/article71868502.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
    ],
    "gs": [
     "GS-2",
@@ -1359,6 +1853,42 @@
    "important": false
   },
   {
+   "id": "cnRpY2xlNzE4NjkyMjAuZWNl",
+   "date": "2026-12-29",
+   "title": "Tightening control, an innovation push in China’s year of contestation",
+   "summary": "Despite four high-level meetings between Presidents Donald Trump and Xi Jinping, the sharpening structural rivalry between the world’s two biggest powers was a defining theme for China in 2026",
+   "link": "https://www.thehindu.com/news/international/tightening-control-an-innovation-push-in-chinas-year-of-contestation/article71869220.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY3MjYzLmVjZQ",
+   "date": "2026-12-29",
+   "title": "From Africa to Arunachal, local guardians rewrite rules for research",
+   "summary": "While the most recent controversy comes out of Africa, India is no stranger to violating tribal people’s knowledge",
+   "link": "https://www.thehindu.com/sci-tech/science/science-and-the-oversight-of-indigenous-intellectual-rights/article71867263.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
    "id": "cnRpY2xlNzE4NjMxMzYuZWNl",
    "date": "2026-12-28",
    "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
@@ -1609,6 +2139,24 @@
    "gs": [
     "GS-3",
     "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4MDI4OTYuZWNl",
+   "date": "2026-12-28",
+   "title": "The 10 most-read editorials of The Hindu in 2026",
+   "summary": "A look at The Hindu’s top 10 editorials of 2026, highlighting pivotal debates on geopolitics, governance, student protests and policy issues.",
+   "link": "https://www.thehindu.com/opinion/editorial/top-10-most-read-editorials-of-the-hindu-in-2026/article71802896.ece",
+   "source": "The Hindu",
+   "section": "Editorial",
+   "topics": [
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 4,
    "important": false
