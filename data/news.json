@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-30T23:33:55.915Z",
+ "updated": "2026-12-31T02:39:59.482Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTg3NTA5My5lY2U",
+   "date": "2026-12-31",
+   "title": "Russia-Ukraine New Year ceasefire begins after deadly strikes",
+   "summary": "Kremlin foreign policy aide Yuri Ushakov told reporters that a new round of U.S.-brokered talks on ending the conflict could be held \"as early as\" January",
+   "link": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "cnRpY2xlNzE4NzUwNzUuZWNl",
+   "date": "2026-12-31",
+   "title": "Trump mulling new attacks on Iran: reports",
+   "summary": "According to the Times, U.S. administration officials have grown frustrated in recent weeks over Iranian attacks in the Strait of Hormuz and a lack of a response from Tehran over negotiations about ending the simmering 10-month conflict",
+   "link": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTg3Mjk4NS5lY2U",
    "date": "2026-12-31",
@@ -69,6 +106,80 @@
    "gs": [
     "GS-3",
     "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NTEyNy5lY2U",
+   "date": "2026-12-31",
+   "title": "Drone attack on Sudan near Ethiopia border kills cameraman",
+   "summary": "The RSF and Sudan's army have been at war since April 2023",
+   "link": "https://www.thehindu.com/news/international/drone-attack-on-sudan-near-ethiopia-border-kills-cameraman/article71875127.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc0MzU3LmVjZQ",
+   "date": "2026-12-31",
+   "title": "Trump has formally notified Congress of Cuba strikes; calls attack ‘limited, measured, planned’",
+   "summary": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United States’ interests both at home and abroad and in furtherance of the United States’ national security.”",
+   "link": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzQwNDcuZWNl",
+   "date": "2026-12-31",
+   "title": "Bangladesh to open private visa application centre in Agartala from January 1",
+   "summary": "The mission clarified that individuals who submitted their visa applications directly to the Bangladesh Assistant High Commission before January 1 must collect their passports from the Assistant High Commission premises in Kunjaban",
+   "link": "https://www.thehindu.com/news/international/bangladesh-to-open-private-visa-application-centre-in-agartala-from-january-1/article71874047.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "E3OTg2MjAwNjM2NzcuaHRtbA",
+   "date": "2026-12-31",
+   "title": "Rooftop solar plan set for a ₹1.2 trillion push, battery storage mandate",
+   "summary": "The government may unveil a new ₹1.2 trillion rooftop solar push in the upcoming budget, with higher subsidies for households in regions getting less sunlight and mandatory battery storage to widen the scheme’s reach and make solar power available to households even after sundown.",
+   "link": "https://www.livemint.com/economy/pm-suryaghar-2-0-allocation-budget-renewable-energy-bess-11798620063677.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -178,6 +289,79 @@
    "gs": [
     "GS-3",
     "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzM0NjYuZWNl",
+   "date": "2026-12-31",
+   "title": "Nagarhole tribals seek written explanation from Karnataka govt. over ‘missing’ National Park record",
+   "summary": "The tribals’ organisation also claimed that Virajpet MLA A.S. Ponnanna, who visited them on December 28, had acknowledged that the government did not possess the documents they were demanding",
+   "link": "https://www.thehindu.com/news/national/karnataka/nagarhole-tribals-seek-written-explanation-from-karnataka-govt-over-missing-national-park-record/article71873466.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODczMTcwLmVjZQ",
+   "date": "2026-12-31",
+   "title": "Cannot afford a meal, medicines: Senior citizens, widows go months without social security pensions in Bengaluru",
+   "summary": "The increase in the income ceiling this year from ₹32,000 to ₹1.2 lakh was intended to bring more people under the social security pension schemes; however, beneficiaries say even those already covered are struggling to receive their payments.",
+   "link": "https://www.thehindu.com/news/national/karnataka/cannot-afford-a-meal-medicines-senior-citizens-widows-go-months-without-social-security-pensions-in-bengaluru/article71873170.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODcxODkxLmVjZQ",
+   "date": "2026-12-31",
+   "title": "AI-powered cameras to help police manage crowds during New Year’s Eve celebrations in Bengaluru",
+   "summary": "The police have drawn up an elaborate security and traffic management plan, deploying over 20,000 police personnel and 1,000 civil defence volunteers across the city on Friday",
+   "link": "https://www.thehindu.com/news/national/karnataka/ai-powered-cameras-to-help-police-manage-crowds-during-new-years-eve-celebrations-in-bengaluru/article71871891.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NDM0OC5lY2U",
+   "date": "2026-12-31",
+   "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+   "summary": "A panel of New Mexico lawmakers has released a final report on whether local authorities turned a blind eye to trafficking and sexual abuse at Jeffrey Epstein’s sprawling Zorro Ranch",
+   "link": "https://www.thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
    ],
    "score": 2,
    "important": false
