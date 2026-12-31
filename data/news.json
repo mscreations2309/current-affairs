@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-31T02:39:59.482Z",
+ "updated": "2026-12-31T10:50:23.091Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTg3NTk3Ni5lY2U",
+   "date": "2026-12-31",
+   "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+   "summary": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China",
+   "link": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 7,
+   "important": true
+  },
   {
    "id": "ydGljbGU3MTg3NTA5My5lY2U",
    "date": "2026-12-31",
@@ -34,6 +54,124 @@
    "gs": [
     "GS-2",
     "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzYwMTAuZWNl",
+   "date": "2026-12-31",
+   "title": "Russian governor says Ukrainian attacks killed five in border region",
+   "summary": "Russia and Ukraine are ⁠observing a New Year truce ‌and are set to exchange 700 prisoners of war each between December 30 and ‌31",
+   "link": "https://www.thehindu.com/news/international/russian-governor-says-ukrainian-attacks-killed-five-in-border-region/article71876010.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzU3MTYuZWNl",
+   "date": "2026-12-31",
+   "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+   "summary": "The U.S. Military said ‌on Monday it ​had destroyed an Iranian sea drone",
+   "link": "https://www.thehindu.com/news/international/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/article71875716.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NTYyMi5lY2U",
+   "date": "2026-12-31",
+   "title": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
+   "summary": "Democrats, who will take control of Congress in January, have promised to ‌examine the administration’s reasons for attacking a Latin American neighbour just one year after the U.S. raid on Venezuela that seized that country’s president",
+   "link": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NTMzMC5lY2U",
+   "date": "2026-12-31",
+   "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+   "summary": "The commerce ‌ministry said it would ​continue exempting certain Canadian imports from tariffs imposed under anti-discrimination ⁠measures over the same two-year period",
+   "link": "https://www.thehindu.com/news/international/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028/article71875330.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Economy",
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc1Mjk1LmVjZQ",
+   "date": "2026-12-31",
+   "title": "Magnitude 6 earthquake strikes off Indonesia's Java island",
+   "summary": "The U.S. Geological Survey initially reported a magnitude of 6.1 before revising it down to 6.0 at a depth of 67 kilometres; Several government offices in towns near the epicentre damaged",
+   "link": "https://www.thehindu.com/news/international/magnitude-6-earthquake-strikes-off-indonesias-java-island/article71875295.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Geography & Disasters",
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc1MTc4LmVjZQ",
+   "date": "2026-12-31",
+   "title": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media",
+   "summary": "China is Russia’s most important foreign partner, with the European Union calling Beijing a “decisive enabler” of Moscow’s war in Ukraine",
+   "link": "https://www.thehindu.com/news/international/xi-jinping-tells-vladimir-putin-will-maintain-close-exchanges-in-2027-state-media/article71875178.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 4,
    "important": false
@@ -180,6 +318,114 @@
    "gs": [
     "GS-3",
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NTY4OS5lY2U",
+   "date": "2026-12-31",
+   "title": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
+   "summary": "Justice Sharma retired from the Supreme Court without addressing allegations about not disclosing that his son was an Election Commission of India (ECI) standing counsel",
+   "link": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzYxOTAuZWNl",
+   "date": "2026-12-31",
+   "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+   "summary": "India’s copper exports to the U.S. are relatively small, and refined copper makes up less than 0.5% of that amount",
+   "link": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzYwODYuZWNl",
+   "date": "2026-12-31",
+   "title": "BJP donations at ₹2,414 crore in 2025-26, over 18 times those of Congress",
+   "summary": "Donations to the BJP fell by over 60% from ₹6,074 crore in 2024-25, the year of the Lok Sabha polls, an analysis of the party's contribution report, made public by the Election Commission of India shows",
+   "link": "https://www.thehindu.com/news/national/bjp-donations-at-2414-crore-in-2025-26-over-18-times-those-of-congress/article71876086.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc1MDkzLmVjZQ",
+   "date": "2026-12-31",
+   "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "summary": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces",
+   "link": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NTUxNS5lY2U",
+   "date": "2026-12-31",
+   "title": "U.S. authorities arrest 28-year-old Indian convicted of child cruelty, sexual battery",
+   "summary": "According to DHS, Fnu Ankit, from India, entered the United States in 2023 and violated the terms of his admission by failing to depart the country as required by December 29, 2025",
+   "link": "https://www.thehindu.com/news/international/us-authorities-arrest-28-year-old-indian-convicted-of-child-cruelty-sexual-battery/article71875515.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY3NTYwLmVjZQ",
+   "date": "2026-12-31",
+   "title": "Four Indian sanctuaries under threat: the ground reality",
+   "summary": "As India’s wildlife reserves face threats such as infrastructure and invasive species, Magazine looks at the ground reality at four of them",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/india-wildlife-sanctuaries-under-threat-shettihalli-kaziranga-sahyadri-melghat-pench-bor-lohit-river-basin-wild-again-2027/article71867560.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Environment & Ecology",
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -362,6 +608,275 @@
    "gs": [
     "GS-2",
     "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzYyNjUuZWNl",
+   "date": "2026-12-31",
+   "title": "Gandhi family can't be judge of constitutional propriety, BJP hits back at Rahul over delimitation claims",
+   "summary": "The only fraud in Indian democracy is Rahul Gandhi, says BJP national spokesperson Pradeep Bhandari",
+   "link": "https://www.thehindu.com/news/national/gandhi-family-cant-be-judge-of-constitutional-propriety-bjp-hits-back-at-rahul-over-delimitation-claims/article71876265.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NjE5OS5lY2U",
+   "date": "2026-12-31",
+   "title": "CM Vijay writes to Jaishankar seeking early release of 26 Tamil Nadu fishermen arrested by Sri Lankan Navy",
+   "summary": "During December 2026 alone, 59 fishermen from Tamil Nadu were apprehended in six separate incidents, including the latest incident, wrote Mr. Vijay.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-writes-to-jaishankar-seeking-early-release-of-26-tamil-nadu-fishermen-arrested-by-sri-lankan-navy/article71876199.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NjAwMy5lY2U",
+   "date": "2026-12-31",
+   "title": "Centre’s drought relief a drop of buttermilk for an elephant: Karnataka Congress chief B.K. Hariprasad",
+   "summary": "The amount was about 12% of the ₹22,400 crore the State was entitled to under the Centre’s revised norms, according to Congress leader B.K. Hariprasad",
+   "link": "https://www.thehindu.com/news/national/karnataka/centres-drought-relief-a-drop-of-buttermilk-for-an-elephant-karnataka-congress-chief-bk-hariprasad/article71876003.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzYxMTMuZWNl",
+   "date": "2026-12-31",
+   "title": "Daily-wage labourer killed in elephant attack near Hasanur",
+   "summary": "The deceased was identified as Madevan of Gettesal village. He had gone to the Manalkuttai area bordering the forest along with another man to collect firewood on December 30, 2026.",
+   "link": "https://www.thehindu.com/news/cities/Coimbatore/daily-wage-labourer-killed-in-elephant-attack-near-hasanur/article71876113.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc2MDk4LmVjZQ",
+   "date": "2026-12-31",
+   "title": "Keralam recognises FYUGP degrees for PSC recruitment",
+   "summary": "Recognition applies to degrees awarded by universities established under Central, State or Provincial Acts, as well as deemed-to-be universities established under University Grants Commission Act. Move expected to ease equivalence-related concerns among job aspirants",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-recognises-fyugp-degrees-for-psc-recruitment/article71876098.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc1NjgwLmVjZQ",
+   "date": "2026-12-31",
+   "title": "What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained",
+   "summary": "The idea behind the proposed observatory was to study the properties of the neutrino using cosmic ray produced ‘atmospheric neutrinos’; develop skilled human resources for experimental programmes in particle and nuclear physics; enable development of state of the art particle detectors for basic science, and societal application including medical imaging",
+   "link": "https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc1MzE1LmVjZQ",
+   "date": "2026-12-31",
+   "title": "16 Indian fishermen from Rameswaram arrested by Sri Lankan Navy",
+   "summary": "The apprehended fishermen were said to be fishing near Neduntheevu islet. After preliminary inquiries, they were taken to the Kankesanthurai Naval Port along with their two boats.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/16-indian-fishermen-from-rameswaram-arrested-by-sri-lankan-navy/article71875315.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3MjQyOS5lY2U",
+   "date": "2026-12-31",
+   "title": "Andhra Pradesh in 2026: A year in review",
+   "summary": "The State gets a railway zone, an airport and a capital in law, but no good monsoon",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-in-2026-a-year-in-review/article71872429.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NTgzOS5lY2U",
+   "date": "2026-12-31",
+   "title": "Sabarimala pilgrim killed in wild elephant attack on forest route",
+   "summary": "Another pilgrim injured in the incident that occurred on Sathram-Sannidhanam traditional forest path",
+   "link": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-killed-in-wild-elephant-attack-on-forest-route/article71875839.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc1MjY4LmVjZQ",
+   "date": "2026-12-31",
+   "title": "T.N. Minister Anand cautions applicants against fraudsters promising Panchayat Secretary posts for bribe",
+   "summary": "The government has received reports of fraudulent telephone calls from individuals claiming that they could secure Panchayat Secretary posts in return for money, said the Minister for Rural Development and Water Resources in a social media post.",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-minister-anand-cautions-applicants-against-fraudsters-promising-panchayat-secretary-posts-for-bribe/article71875268.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY4OTk2LmVjZQ",
+   "date": "2026-12-31",
+   "title": "Reflective thermoplastic road markings installed on NH-45 to protect slender lorises in Dindigul",
+   "summary": "The department drew inspiration from a similar intervention in M.P.’s Veerangana Durgavati Tiger Reserve, where NHAI had adopted wildlife-sensitive road interventions to reduce vehicle speeds and prevent wildlife casualties",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/reflective-thermoplastic-road-markings-installed-on-nh-45-to-protect-slender-lorises-in-dindigul/article71868996.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc1NzA2LmVjZQ",
+   "date": "2026-12-31",
+   "title": "2.5 crore books, AI-recreated Chief Ministers to feature in Keralam Assembly literary fest",
+   "summary": "LiL Fest 2027, formerly known as Kerala Legislative International Book Festival (KLIBF), to held from January 7 to January 13",
+   "link": "https://www.thehindu.com/news/national/kerala/25-crore-books-ai-recreated-chief-ministers-to-feature-in-keralam-assembly-literary-fest/article71875706.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Science & Technology",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzUyNzQuZWNl",
+   "date": "2026-12-31",
+   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "summary": "Lawmakers argue Chinese automakers could win ⁠a significant share of the U.S. auto market, forcing plant closures and imperiling U.S. national security because the cars collect data from American drivers",
+   "link": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY3OTI5LmVjZQ",
+   "date": "2026-12-31",
+   "title": "When the great Indian greenwash hides the true cost of development",
+   "summary": "While preaching sustainability, the country is bulldozing its forests, imperilling wildlife and uprooting communities in the name of progress",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/great-indian-greenwash-true-cost-of-development/article71867929.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3MzY0OC5lY2U",
+   "date": "2026-12-31",
+   "title": "Delhi govt. claims 226 ‘clean air’ days; only one ‘good’ air day in 2026: data",
+   "summary": "When contacted, Environment Minister Manjinder Singh Sirsa said the number of days with ‘good’ to ‘moderate’ air quality was 226 in 2026 (as of Tuesday - December 29, 2026), the second-best spell in 11 years after 2020",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-govt-claims-226-clean-air-days-only-one-good-air-day-in-2026-data/article71873648.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 2,
    "important": false
