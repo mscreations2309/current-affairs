@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:50:23.091Z",
+ "updated": "2026-12-31T18:43:21.797Z",
  "items": [
   {
    "id": "ydGljbGU3MTg3NTk3Ni5lY2U",
@@ -172,6 +172,64 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc3MDgwLmVjZQ",
+   "date": "2026-12-31",
+   "title": "National security, development complementary pillars of nation-building, says Rajnath Singh",
+   "summary": "Defence Minister highlights Ministry of Defence’s role in employment generation and poverty reduction",
+   "link": "https://www.thehindu.com/news/national/national-security-development-complementary-pillars-of-nation-building-says-rajnath-singh/article71877080.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc2OTU0LmVjZQ",
+   "date": "2026-12-31",
+   "title": "Centre appoints Chief Justices to five High Courts",
+   "summary": "The appointments follow recommendations made by the Supreme Court Collegium on October 26 and November 24",
+   "link": "https://www.thehindu.com/news/national/centre-appoints-chief-justices-to-five-high-courts/article71876954.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc3MjU2LmVjZQ",
+   "date": "2026-12-31",
+   "title": "CJP launches initiative for drought-hit farmers in Maharashtra, alleges data on farmers’ death manipulated",
+   "summary": "With ‘Operation Annadata’, the CJP aims to provide rations to farmers facing food shortages, water tankers to villages facing water shortages, and raise funds to support the education of children from families where farmers have ended their lives",
+   "link": "https://www.thehindu.com/news/national/maharashtra/cjp-launches-initiative-for-drought-hit-farmers-in-maharashtra-alleges-data-on-farmers-death-manipulated/article71877256.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2",
+    "GS-1"
    ],
    "score": 4,
    "important": false
@@ -426,6 +484,61 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3MzIxMS5lY2U",
+   "date": "2026-12-31",
+   "title": "‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today",
+   "summary": "The State government hopes to enable zilla panchayats to do so by creating 175 days of employment opportunities in drought-affected taluks",
+   "link": "https://www.thehindu.com/news/national/karnataka/namooralle-dudiyona-ba-campaign-to-retain-farm-labour-in-villages-starting-today/article71873211.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc3Njc3LmVjZQ",
+   "date": "2026-12-31",
+   "title": "Xi calls on more people in Taiwan to join ’reunification’ cause in New Year message",
+   "summary": "The Chinese President’s comment came as concerns grew over the fate of Taiwan, which U.S. President Donald Trump recently suggested was part of China",
+   "link": "https://www.thehindu.com/news/international/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message/article71877677.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzY3MTAuZWNl",
+   "date": "2026-12-31",
+   "title": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
+   "summary": "Abbas Araghchi said Iran is ‘ready for war, more prepared than ever before’ while warning the U.S. not to ‘threaten’ Tehran",
+   "link": "https://www.thehindu.com/news/international/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes/article71876710.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 3,
    "important": false
@@ -874,6 +987,218 @@
    "section": "Health",
    "topics": [
     "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzcxMzkuZWNl",
+   "date": "2026-12-31",
+   "title": "West Bengal to introduce ‘one class, one teacher’ system across primary schools",
+   "summary": "School Education Minister Dipak Barman had said that primary teachers recruited through the prescribed selection process were capable of teaching all subjects and there was no need for separate teachers for subjects at primary level",
+   "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-to-introduce-one-class-one-teacher-system-across-primary-schools/article71877139.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzcwMjcuZWNl",
+   "date": "2026-12-31",
+   "title": "How did Nicobar port cost double in nine months, Jairam Ramesh asks Minister",
+   "summary": "Galathea Bay project cost rose from ₹48,000 crore to over ₹1.06 lakh crore, says former Environment Minister",
+   "link": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/how-did-nicobar-port-cost-double-in-nine-months-jairam-ramesh-asks-minister/article71877027.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NzI4MS5lY2U",
+   "date": "2026-12-31",
+   "title": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc2MjU0LmVjZQ",
+   "date": "2026-12-31",
+   "title": "AICC-appointed government-party coordination committee faces strong headwinds in Keralam",
+   "summary": "K. Muraleedharan appears to echo Satheesan’s line that the committee will limit itself to broad policy, while daily governance would remain the top political executive’s sole preserve",
+   "link": "https://www.thehindu.com/news/national/kerala/aicc-appointed-government-party-coordination-committee-faces-strong-headwinds-in-keralam/article71876254.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc3NzM0LmVjZQ",
+   "date": "2026-12-31",
+   "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+   "summary": "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said",
+   "link": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Nzc2MTAuZWNl",
+   "date": "2026-12-31",
+   "title": "Bangladesh police halt Islamist march toward Indian mission in Dhaka",
+   "summary": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
+   "link": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NTc4Mi5lY2U",
+   "date": "2026-12-31",
+   "title": "India needs a clean air programme that puts public health first, says new report",
+   "summary": "The report argues that the next phase of the National Clean Air Programme must move beyond measuring reductions in PM10 and instead, prioritise exposure to PM2.5, which is associated with more than two million deaths annually in India",
+   "link": "https://www.thehindu.com/sci-tech/health/india-needs-a-clean-air-programme-that-puts-public-health-first-says-new-report/article71875782.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "aGJVZHBaV3hyVld0cz9vYz01",
+   "date": "2026-12-31",
+   "title": "Why fish in Maharashtra’s Lonar Lake is bad news for its ecosystem",
+   "summary": "Why fish in Maharashtra’s Lonar Lake is bad news for its ecosystem The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVFF4Wjd4U2pScmZvT2tadmJ0TkRxbS1hR3N1MVRfM2FJQ014NHh3a1FxaDZmVmQwSXl5SUxvVzlxZFI4d0ZWQUhwekpucXBYTEJTSjFHT0JmUnZNY3lzNjFrclJoSTduYldpUWpOSm12bUJabWJPYUU2SExITTZSTlg0S2E4anp6WVZSeE5KUUctM0ZfZmhwNjZQSXhldWxLTVlOR3E4MlNVX2hKWTlPeWx1cElERkhycVHSAcABQVVfeXFMUGs2dHJTNm5UOXEzT25NSHNnODZPWjlBU09KX0wzb0NZQnR4SGZ2aGdabFA2XzdGVkgtZDBZczFTb2tJckRvcUdDSkYyaFBadEQ0SkdFVDd3dUQyeV9lZHlsZDBlQ0NTcU9KaGFNMmtIeGxWdTJvYi0wNk5SZXRfOGcya20yQTRhblRha0NPS3pyNU1xQ1dlNXZZLWw1M1dFbXlrTjAwRzhTZnkyWUhlbTBzTEh5TGJhbUdpZWxrVWts?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTg3Mzc3NjYyNTcuaHRtbA",
+   "date": "2026-12-31",
+   "title": "Trump signs 15-year Chinese car ban: How will it affect billions in auto trade between US and China?",
+   "summary": "US President Donald Trump has signed a law blocking Chinese-made cars from the American market for 15 years. The move could affect billions of dollars in trade, restrict Chinese EV makers and reshape competition in the global car industry.",
+   "link": "https://www.livemint.com/economy/trump-signs-15-year-chinese-car-ban-how-will-it-affect-billions-in-auto-trade-between-us-and-china-11798737766257.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5ODcyODE4MDQ3NS5odG1s",
+   "date": "2026-12-31",
+   "title": "Select cars, whisky, wine to get cheaper as India cuts duties under three FTAs",
+   "summary": "The changes are part of the phased tariff liberalisation negotiated under the agreements with the UK, Australia, and New Zealand, and do not represent fresh or unilateral duty cuts. The preferential rates will apply only to goods that meet the relevant FTAs’ rules of origin and other conditions.",
+   "link": "https://www.livemint.com/economy/scheduled-tariff-concessions-under-uk-australia-and-nz-trade-pacts-take-effect-from-january-1-alcohol-cars-in-focus-11798728180475.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTg2OTg2MzQ5MTYuaHRtbA",
+   "date": "2026-12-31",
+   "title": "India's April-November fiscal deficit at 63.2% of full-year target on rising subsidy spend",
+   "summary": "The higher proportion of the budgeted fiscal deficit already incurred in the first eight months of FY27 points to pressure on government finances, with expenditure utilization outpacing revenue collection.",
+   "link": "https://www.livemint.com/economy/india-fiscal-deficit-november-revenue-receipts-subsidy-spending-government-finances-11798698634916.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "E3OTg3MTEwMDMwMDkuaHRtbA",
+   "date": "2026-12-31",
+   "title": "New UK import rules from Jan 1, 2027: Johnnie Walker, Cadbury & more - Which British goods are getting cheaper in India?",
+   "summary": "A new phase of the India-UK trade agreement tariff cuts takes effect on January 1, 2027, lowering duties on more than 3,000 tariff lines. Eligible UK products include whisky, beer, chocolates, beauty goods and cars, though savings depend on origin rules, quotas and whether sellers pass them on.",
+   "link": "https://www.livemint.com/economy/new-uk-import-rules-from-jan-1-2027-johnnie-walker-cadbury-more-which-british-goods-are-getting-cheaper-in-ind-11798711003009.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
    ],
    "gs": [
     "GS-3"
