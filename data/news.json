@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:31:53.386Z",
+ "updated": "2027-01-01T08:15:17.883Z",
  "items": [
   {
    "id": "ydGljbGU3MTg3ODAxMS5lY2U",
@@ -16,6 +16,108 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NzgyMC5lY2U",
+   "date": "2027-01-01",
+   "title": "In Visakhapatnam, unchecked effluents and plastic waste threatening the food chain",
+   "summary": "From municipal sewage outlets at Varun Beach to the gills and livers of locally caught sardines and mackerel, “synthetic chemicals” and microplastics are turning up in Visakhapatnam’s seawater, beach sand, and everyday seafood. Experts warn that the city’s unchecked effluents and plastic waste are creating a hidden health risk, reports Paul Nicodemus",
+   "link": "https://www.thehindu.com/news/cities/Visakhapatnam/in-visakhapatnam-unchecked-effluents-and-plastic-waste-threatening-the-food-chain/article71877820.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Environment & Ecology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3ODkyMy5lY2U",
+   "date": "2027-01-01",
+   "title": "Zelenskyy tells Ukrainians to take pride in wartime accomplishments",
+   "summary": "Zelenskyy produced a list of technological accomplishments, including drone technology that Ukraine offers other countries, newly ‌deployed ballistic missiles and details ​of strikes on Russian targets over the past year, many on ⁠oil industry sites",
+   "link": "https://www.thehindu.com/news/international/zelenskiy-tells-ukrainians-to-take-pride-in-wartime-accomplishments/article71878923.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Internal Security & Defence",
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3NjUwMC5lY2U",
+   "date": "2027-01-01",
+   "title": "China’s long road to safer coal mines | Explained",
+   "summary": "China has strengthened coal mine safety through stricter regulations, greater central oversight, and closure of unsafe mines; its experience shows how mine safety is tied not only to protecting workers but also to economic stability and bureaucratic accountability, offering lessons for India after the Chinakuri disaster",
+   "link": "https://www.thehindu.com/news/international/chinas-long-road-to-safer-coal-mines-explained/article71876500.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3ODgyMy5lY2U",
+   "date": "2027-01-01",
+   "title": "Turkey expects U.S. to start lifting sanctions, restrictions as Russian-made S-400s removed",
+   "summary": "Washington ⁠had said the Russian-made defence systems received by Ankara in 2019 ⁠posed a security risk to its F-35 jets and U.S. law still bars Turkey from rejoining Lockheed Martin’s joint jet programme or buying them as long as it possesses the system",
+   "link": "https://www.thehindu.com/news/international/turkey-expects-us-to-start-lifting-sanctions-restrictions-as-russian-made-s-400s-removed/article71878823.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "xCWGMxOVFiMFp2VlE_b2M9NQ",
+   "date": "2027-01-01",
+   "title": "China’s military growth to ties with India: What Pentagon report reveals, in 5 points",
+   "summary": "China’s military growth to ties with India: What Pentagon report reveals, in 5 points The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMEhyQlBGbWY0cE1zekVWZnlpUlUyTnZ6SUo2M2RHaE5XdVlNYXR6a01RUFlIcUlmR0VHQ3NtdHpNT0xPRFBSLUlXMTg1UEdkY0t5V2pYZW5DalZ0OXUtcXo5UmVYNG1MaHBWX28zN3BNRHJyM3BwSnlHcno5VmkxYm1fT29Ha2hMOWhGa2tyZEtweDhIb3pxUGRWVHRFbnlnWS1KQ2pvM3ZzWk5RYjR5NE5lNEjSAbsBQVVfeXFMUF9IbnBZaUNFM2hEVDZNT1E2LXU3Tk1FQV94ZzRMNEFGYVhyQnZUWDVzTEZoQlpwUmM5VFFwVXoxNlJSUWtTZk9VMGtfLV9Fak9wVGY1TFpuNTZvZDUtUE5hWXNzRlJ0dnc3cng2MTNVY1BiUEJkWHVQOFRLQXgxOG5ZVzFJenNlUGVFOTNVVmlpVG4xRDFreFFOTWlMRUFnSWZBcnhKX2N1Z0llRF9hRnhiQlBXc19Qb0ZvVQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
    ],
    "score": 4,
    "important": false
@@ -72,6 +174,216 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODcwMjUyLmVjZQ",
+   "date": "2027-01-01",
+   "title": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
+   "summary": "A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments",
+   "link": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc5MDc3LmVjZQ",
+   "date": "2027-01-01",
+   "title": "Supriya Sule seeks Centre’s intervention over Maharashtra man ‘recruited’ into Russian military",
+   "summary": "In a post on X, Ms. Sule said she had received a representation from the family of Rohit Dnyaneshwar Somvanshi, a resident of Niphad in Nashik district, who was reportedly taken to Russia for employment.",
+   "link": "https://www.thehindu.com/news/national/maharashtra/supriya-sule-seeks-centres-intervention-over-maharashtra-man-recruited-into-russian-military/article71879077.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3Njk1MS5lY2U",
+   "date": "2027-01-01",
+   "title": "RBI imposes fine on Belagavi DCC Bank, cites director-related loans, real estate project",
+   "summary": "The penalty underscores the regulator’s continuing scrutiny of co-operative banks’ compliance with statutory lending norms, particularly those relating to loans to directors and exposure to the commercial real estate sector",
+   "link": "https://www.thehindu.com/news/national/karnataka/rbi-imposes-fine-on-belagavi-dcc-bank-cites-director-related-loans-real-estate-project/article71876951.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzkxMjIuZWNl",
+   "date": "2027-01-01",
+   "title": "China vows countermeasures over U.S. law banning Chinese cars",
+   "summary": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs",
+   "link": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzkwMDUuZWNl",
+   "date": "2027-01-01",
+   "title": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark",
+   "summary": "The Taiwan President was responding to remarks by U.S. President Trump earlier this week ⁠in a social media post that referred to Taiwan as part of China and said “almost all Chips are made in China (Taiwan!)”",
+   "link": "https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Nzg5NzAuZWNl",
+   "date": "2027-01-01",
+   "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+   "summary": "Trump’s remarks followed combative statements from Tehran after media reports that Trump was considering fresh strikes",
+   "link": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3Nzg2My5lY2U",
+   "date": "2027-01-01",
+   "title": "Virginia Governor declares state of emergency in response to escalating cyber threats and attacks",
+   "summary": "The declaration makes Virginia the fifth state to ‌declare a state of emergency this month in response to cyberattacks and ongoing threats, joining Maryland, Missouri, Kansas ‌and Wyoming",
+   "link": "https://www.thehindu.com/news/international/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks/article71877863.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "Polity & Governance",
+    "Science & Technology",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Nzg4NTAuZWNl",
+   "date": "2027-01-01",
+   "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+   "summary": "The next steps for evacuating U.S. Embassy staff are unclear, and Cuban Deputy Foreign Minister Cossío said that he was unaware of any plans by the U.S. government to send a military plane to evacuate embassy personnel",
+   "link": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Nzc4MjcuZWNl",
+   "date": "2027-01-01",
+   "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+   "summary": "A key highlight is the revamped customer liability framework under the Responsible Business Conduct Third Amendment Directions, 2026",
+   "link": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+   "source": "The Hindu",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2MjkyNy5lY2U",
+   "date": "2027-01-01",
+   "title": "Database created to address gaps in tick-borne disease surveillance in India",
+   "summary": "A new, open-access database developed by scientists at IMSc Chennai and ICMR-NIVCR brings together geographical distribution, disease associations and chemical resistance data mapping 72 species and 53 pathogens to address gaps in tick-borne disease surveillance",
+   "link": "https://www.thehindu.com/sci-tech/health/database-created-to-address-gaps-in-tick-borne-disease-surveillance-in-india/article71862927.ece",
+   "source": "The Hindu",
+   "section": "Health",
+   "topics": [
+    "Environment & Ecology",
+    "Science & Technology",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "VsdFNXMXdRVUZoZHc_b2M9NQ",
+   "date": "2027-01-01",
+   "title": "Amid rising cyberattacks, why banks might opt for cyber insurance in 2027",
+   "summary": "Amid rising cyberattacks, why banks might opt for cyber insurance in 2027 The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV1FJXzRTSUZnUEZYVk5hNGZGNm9rclhDajdEMlNxQzgzR1lReUNFcHBsckNjdnRJSlhRVU1RbjlDb2RSQkZyWU1RYVVwdVNUck92U1E4TFNjUVBYUTNUVkRleTFlSnhhM292eHRuZmUwSXRnOGthRVVNMDJtZG5teHIxb2NDaGRMOWVBNC1Yb1lUX0xfZjdwSFE4UmVLT0dsYVE3T1ltSUVSUUFVd09hQ29TSTVHOVUwbERHYkZjNV95eXZ3ZEtabVppa0haeEnSAdYBQVVfeXFMTzZZazJCWTRPcUc3d0Y5STVwRmJZT3ExRUdYa2tObmdHdDNTdU52ZmJMUXF6UWc4c25PLXJjQ3hJZFZpN0tqLUJnUThwcGZKMkxaMkxWS3ZGWmE4SThsUmhXeW5BYUY3Rm5aZ1AwNVZ4RXFOVlR6bHRKeWt2SDRRZE50VkF0ZVBlZFRfRmpDQzhkeE1nUVJGZ25VbDBPb3ZCLUJxOUhJUC1Zbm1uQ1oyTDloNnphNmd2cVoxcVlhTnR5ejkySEQ4dW1QTUpuOEltSW1wQUFhdw?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -138,6 +450,253 @@
    "section": "Explained",
    "topics": [
     "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3OTQ2Ni5lY2U",
+   "date": "2027-01-01",
+   "title": "Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta",
+   "summary": "Assam will be the third State in the country to implement the Uniform Civil Code",
+   "link": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzkyODMuZWNl",
+   "date": "2027-01-01",
+   "title": "Forest Department staff injured in elephant attack in Kodagu district",
+   "summary": "He was part of a team that was driving away a herd of elephants from a coffee plantation on December 31 evening",
+   "link": "https://www.thehindu.com/news/national/karnataka/forest-department-staff-injured-in-elephant-attack-in-kodagu-district/article71879283.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc4OTI3LmVjZQ",
+   "date": "2027-01-01",
+   "title": "Devotees throng Vizianagaram temples on New Year’s Day 2027 to offer special prayers",
+   "summary": "Sri Kanyaka Parameswari temple offered prayers to Goddess Godadevi in its month-long festival, which ends on Bhogi on January 14",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/devotees-throng-vizianagaram-temples-on-new-years-day-2027-to-offer-special-prayers/article71878927.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzcwNzQuZWNl",
+   "date": "2027-01-01",
+   "title": "Minister for Scheduled Tribes Welfare T. Raghumurthy directs officials to complete electrification for 120 borewells by March 2027",
+   "summary": "Ensure transparency and quality in SCSP-TSP works, Minister tells officials",
+   "link": "https://www.thehindu.com/news/national/karnataka/minister-for-scheduled-tribes-welfare-t-raghumurthy-directs-officials-to-complete-electrification-for-120-borewells-by-march-2027/article71877074.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzkyODUuZWNl",
+   "date": "2027-01-01",
+   "title": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
+   "summary": "This is to be done in the first phase of the scheme; government has given administrative sanction for ₹555 crore",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-model-schools-in-10-districts-to-be-upgraded-as-perunthalaivar-kamarajar-school-of-excellence/article71879285.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg2NDc5Ni5lY2U",
+   "date": "2027-01-01",
+   "title": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
+   "summary": "This mixed-media picture book tells a story of conservation in Jammu and Kashmir",
+   "link": "https://www.thehindu.com/books/books-reviews/the-lost-snow-leopard-picture-book-kashmir-munib-khanyari/article71864796.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc3MTYyLmVjZQ",
+   "date": "2027-01-01",
+   "title": "NIUM, HYDRAA sign deal to protect heritage water structures",
+   "summary": "The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures",
+   "link": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc5MjA5LmVjZQ",
+   "date": "2027-01-01",
+   "title": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+   "summary": "These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
+   "link": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg3OTE5Ny5lY2U",
+   "date": "2027-01-01",
+   "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
+   "summary": "Fr. Jijo Kurian, an Idukki-based Capuchin priest, and his team founded the housing movement in the wake of August 2018 floods in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4NzUyOTMuZWNl",
+   "date": "2027-01-01",
+   "title": "Two low-intensity earthquakes strike Sikkim's Namchi district",
+   "summary": "Local authorities said there were no immediate reports of casualties or damage to properties",
+   "link": "https://www.thehindu.com/news/national/sikkim/sikkim-namchi-low-intensity-earthquakes/article71875293.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc4OTU2LmVjZQ",
+   "date": "2027-01-01",
+   "title": "President gives assent to National Anti-Doping (Amendment) Bill; supply of PEDs criminalised",
+   "summary": "The Presidential assent came on Thursday (December 31, 2026), stated a Gazette notification by the central government",
+   "link": "https://www.thehindu.com/news/national/president-gives-assent-to-national-anti-doping-amendment-bill-supply-of-peds-criminalised/article71878956.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4Nzg4MjYuZWNl",
+   "date": "2027-01-01",
+   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "summary": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet",
+   "link": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "mUTJKSGEyVkxXREJzP29jPTU",
+   "date": "2027-01-01",
+   "title": "Health in 2026: Tech is changing medicine, but Indians need to change their lifestyle",
+   "summary": "Health in 2026: Tech is changing medicine, but Indians need to change their lifestyle The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNGhyYThmNE9vVFozU2g5WHZWUC1TSGpHVExjVVQ5WkFUVXNXemlMb3BwSWdiUmhCODFpeVVvZ2ZrRlM3aXdvS0xzcmVlbGtTcy14LWliNVN3RnRiVkVVX2lMZFNRQVdZcWUwcEphVUJUNmJ0ODVRWDhLa1J3ZUNzeC12bjZYQjl1NDlmandLLXhxYS1MeU9GbnAzR1REWVZaUFFZdnZudFNySXBWVkVMeTBhNEQ1b0VUM1AtY1dQMzNVNHJYZGJRdzAySTFRczQ4c0FPV1NDOXBSV1BXZVlSUHAwRmJTcnRfLVHSAfABQVVfeXFMTXMtSG1WMmdGQ1dBd0hlSHh2Z19zM3RhWXdocThtMHE3SGZyYWJ2eUhhQklGenpHV0xpTmI2SU14bVhpNjYybE9TcWxCR0RVX0JiczZKSURtX0tCMk9tZ1ZOTlhnVnBsd0x3eEZjeEhRalVGZVdZT2VULWRYcF94aDlMM0tlYkR0RXBEbEhVWWZqR2FwdWZKaGVoWWk4ZmVkWDFoQ2FsaGlKcUpuSGlGdmhsTTFRR0o4TXFSLXFZeG1ISENpV1RHb1ZPZ3lNQS16NU9PNDNYZWNMY3VtX0xyeTEzMnVpQllfQ2JHa2VLWDBs?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "uVTBUR05wYzFKbmRnP29jPTU",
+   "date": "2027-01-01",
+   "title": "GDP back series: How, and why, growth data going back to 1950 was revised",
+   "summary": "GDP back series: How, and why, growth data going back to 1950 was revised The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbF92YmJOY1Z6T0MxeFFhb2NkMkJZVVVLS3RtWDFhUk9PY2czbnV6TzVYdHNWUnU3c1puZ2NlbXpPYUs0bDFzbVlocE5qekZHY04yLXJsbWNEQ3ZBSHdQTUhpMWUwNW5YeDNtVk9YdzBEUUdSMDZzU2JjVHQydE9rS05hSEdlam5ONzdRM1pjcFRZckNfbi12VnBYU1E2UzN0T3JhSFJ4dkRaOVZvN3NxdzBrNUlQMkVuUGpUX1FJS0FmSGFBa3hYZHh5cG51OFB5cWdCT09YX053Z9IB4AFBVV95cUxPbEpPTm04VmtGaE45YnVtTnJxa0k3czM5X3M0REVMc0JaTnlzczhaejZKNElfU2s5ZU0zbVF0WG8zdF9pVUg2QkxsWnl5THlQZUFDaGVDV2w3QmtfQ3RnVVIteE9Ecjk2NFlHY0JpQjVaSU9wMlQzai04WW5NUjVfdHk3amFneE9JQmlUZHZTajNLYUx6UGx0S1RwLWxzZVAwbGlaSmN2V24xeC1iQm9wbjIxZTZtYk13UmMyenExSlNRVDNoR1dZZ3BxRWhnT1BoWEVseEZjTnU0TGNpc1Jndg?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "Economy"
    ],
    "gs": [
     "GS-3"
@@ -682,6 +1241,25 @@
     "International Relations"
    ],
    "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODY0MDMwLmVjZQ",
+   "date": "2026-12-31",
+   "title": "What can hospitals teach artificial intelligence?",
+   "summary": "A new, U.S.-based study demonstrated the capability of an AI model in identifying diseased individuals from CT and MRI scans, while preserving patient privacy. In India, where there is a wealth of information in government hospitals, with the right safeguards, the possibilities are enormous",
+   "link": "https://www.thehindu.com/sci-tech/health/what-can-hospitals-teach-artificial-intelligence/article71864030.ece",
+   "source": "The Hindu",
+   "section": "Science",
+   "topics": [
+    "Science & Technology",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
     "GS-2"
    ],
    "score": 3,
