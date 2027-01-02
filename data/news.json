@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-02T06:06:49.888Z",
+ "updated": "2027-01-02T13:39:55.484Z",
  "items": [
+  {
+   "id": "ydGljbGU3MTg4MjgyOS5lY2U",
+   "date": "2027-01-02",
+   "title": "U.S.-Israeli strikes rekindle Iran war: What we know so far",
+   "summary": "Iran reported the attack killed its former chief nuclear negotiator, while U.S. allies in the Gulf and Israel said they were battling Iranian drone and missile attacks. Indian national killed in Dubai after missile debris fell on a building after a successful interception by air defences",
+   "link": "https://www.thehindu.com/news/international/us-israel-attack-iran-trump-khamenei-january-2-key-updates/article71882829.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 7,
+   "important": true
+  },
   {
    "id": "cnRpY2xlNzEyNTYxODkuZWNl",
    "date": "2027-01-02",
@@ -180,6 +200,63 @@
    "important": false
   },
   {
+   "id": "ydGljbGU3MTg4MjcyOS5lY2U",
+   "date": "2027-01-02",
+   "title": "Trump cites threat of chemical weapons and aerosolised fentanyl in justifying new Iran strikes",
+   "summary": "Later, the White House released a heavily redacted U.S. intelligence report that suggested Iran had enough of an unnamed chemical substance to arm a weapon within weeks",
+   "link": "https://www.thehindu.com/news/international/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/article71882729.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODgyNzk4LmVjZQ",
+   "date": "2027-01-02",
+   "title": "U.S. restricts China's access to AI chips following Nvidia scandal",
+   "summary": "A review by Reuters of corporate records showed Chinese chipmakers were relying heavily on foreign machinery and technical expertise, exposing a vulnerability in Beijing’s semiconductor self-sufficiency drive",
+   "link": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "R1FrSTNRVU5zZGs5Mz9vYz01",
+   "date": "2027-01-02",
+   "title": "Why Trump reignited the Iran war: Closing political window, failed economic squeeze",
+   "summary": "Why Trump reignited the Iran war: Closing political window, failed economic squeeze The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX3o1U1NRS0hXd2FYR1lGdENsLWZsYnJLcXprdjJELWhMamVjamh0WW4yUG4tb2RjS1Vad2pmZ29sOTNrSU5pcnR0MmNoMEZXd2NTTVU2NF9uSkstRHhNUW5ObDgzTXhPN0pKcWY5R0E2QjB6dnluWEp3LXd4Y2NzMFBMU2RwdVY4MzhGQ3BsRlFyMS15cllCQW4tRXpvRHdDTWN1cUVialRaSkNreDNoemV5VGI3QU80cjZUODJpYWJINDNqZjdZ0gHOAUFVX3lxTE1mTDJGendEODFCc1M3Z1Y3V24zdXVZbVhabTVsRWV3b2ZMaWVEMkpvZ3o1UDNQSDYtT3lKSmdxWDgxeExaUWhZalBhcEE4N2tSeHo2NW52UmItdUljek9XMUEzdTN3WFZrZ2E2Vm1JN0tRODE3eXIyYy1zMkdPeTZjT0JrNFZ3S2tSQ0pURS14YURhUFRhVWZvUnA0ajNJTGxwR1JTZVVPUkFMS0ltTDEtbnFoaF9HbkxvNlZZMkdveDcybGlGQkI3QUNsdk93?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
    "id": "ydGljbGU3MTg4MjUxOC5lY2U",
    "date": "2027-01-02",
    "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
@@ -226,6 +303,210 @@
    ],
    "gs": [
     "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODI5MTEuZWNl",
+   "date": "2027-01-02",
+   "title": "Satheesan urges NSS to fulfil Mannathu Padmanabhan’s ‘last wish’ for a university",
+   "summary": "Inaugurating 150th birth anniversary celebrations of Mannathu Padmanabhan, organised by the NSS at Perunna, Chief Minister said he had come across Padmanabhan’s last wish in a 1970 newspaper report, in which he had expressed the desire to carve out a university from the educational institutions run by NSS",
+   "link": "https://www.thehindu.com/news/national/kerala/satheesan-urges-nss-to-fulfil-mannathu-padmanabhans-last-wish-for-a-university/article71882911.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "History, Art & Culture",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODI5MTAuZWNl",
+   "date": "2027-01-02",
+   "title": "Railways Amendment Act 2026 aimed at privatisation of railways: CITU",
+   "summary": "Mr. Narasinga Rao claimed that the new legislation empowers the Union government to establish private companies within the Railways without seeking parliamentary approval.",
+   "link": "https://www.thehindu.com/news/cities/Visakhapatnam/railways-amendment-act-2026-aimed-at-privatisation-of-railways-citu/article71882910.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODMxNDkuZWNl",
+   "date": "2027-01-02",
+   "title": "Owaisi urges restraint on all sides following US-Israel attacks on Iran",
+   "summary": "The AIMIM president reiterates that the conflict in West Asia is likely to have economic consequences for Indian households",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/owaisi-urges-restraint-on-all-sides-following-us-israel-attacks-on-iran/article71883149.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Economy"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODc5Njg0LmVjZQ",
+   "date": "2027-01-02",
+   "title": "Announce special scheme to improve T.N. government-run schools: Anbumani",
+   "summary": "He says Union government data shows enrolment in State government schools has fallen from 53.14 lakh in 2021-22 to 43.03 lakh in 2025-26",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/announce-special-scheme-to-improve-tn-government-run-schools-anbumani/article71879684.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODgyOTIxLmVjZQ",
+   "date": "2027-01-02",
+   "title": "West Asia strife: Several flights between Kochi and UAE cancelled",
+   "summary": "Thousands of travellers flying into and out of the UAE have faced widespread flight disruptions on Saturday following airspace restrictions in the wake of fresh attacks by the U.S. and Israel on Iran as well as retaliatory strikes",
+   "link": "https://www.thehindu.com/news/national/kerala/west-asia-strife-several-flights-between-kochi-and-uae-cancelled/article71882921.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4MjkzMS5lY2U",
+   "date": "2027-01-02",
+   "title": "Iranian Consulate General in Hyderabad takes to X to slam U.S.-Israel attack on Iran",
+   "summary": "One of the posts featured a picture of Saeed Jalili, an important Iranian political figure who was also reportedly part of the Iranian negotiating team with the U.S.",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/iranian-consulate-general-in-hyderabad-takes-to-x-to-slam-us-israel-attack-on-iran/article71882931.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4MzQ4OC5lY2U",
+   "date": "2027-01-02",
+   "title": "Saeed Jalili: The death of the ‘living martyr’",
+   "summary": "For six years Jalili served as Iran’s chief nuclear negotiator and defended the country’s enrichment rights and ruled out concessions; during this period, tensions rose between Iran and the West; the West piled sanctions on Iran, while Tehran expanded its nuclear enrichment.",
+   "link": "https://www.thehindu.com/news/international/saeed-jalili-the-death-of-the-living-martyr/article71883488.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODMzNDEuZWNl",
+   "date": "2027-01-02",
+   "title": "Israel confirms strike targeted Iranian Supreme Leader, says ‘too early’ to know if he was killed",
+   "summary": "Mojtaba Khamenei, through his actions, posed an existential threat to the State of Israel, military spokesperson said",
+   "link": "https://www.thehindu.com/news/international/irans-supreme-leader-mojtaba-khamenei-targeted-us-israel-strikes-army-assessment/article71883341.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3",
+    "Prelims"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "Zoc0xYQjJOa3RVWnc_b2M9NQ",
+   "date": "2027-01-02",
+   "title": "Oil prices had stabilised after last year’s Iran war surge. Will Trump’s fresh offensive undo this?",
+   "summary": "Oil prices had stabilised after last year’s Iran war surge. Will Trump’s fresh offensive undo this? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZWtsZFdTWG8zZDItQl93SDdMUkRMNDFDeTZJMy1kSGlKSXFNRmxvM3h3WTF2LWpDdzAxSXp6RGxtblhTZVN0emZ4bGk3TV96WDQ3WFV0WHRqSWxEbE1QckZqcWRNU25ibVZLLWQtLXdyZmwxZU4tYnROWnZWYkcwN2FEZVNVX2ZaTW1UTzJ2c2ZkWE9NX2x0N0dleUM3UXd4NXNzRDZWaWdmek0wZjVMY3dwQllmUFNVdFpGQUFueHc5OUZnTlBrbk5qQjBKdWfSAdYBQVVfeXFMTkJJdnZlTW8xdVdDalNsOW5vamRBNDdiOGdOTjFEUWtDUjFySTEwV1pad0xjRTBrQ0FEYUN3QThWckRkblJKMnRJTk9xcmZ6UEtpc092R29YVHJyZnJwWmk1ZzVjVFp4QlZ2Tkh4b29qN1g4cmhzMHVoNWp3dW9OMmlhc1A1STRhZXhvRzVidkpvNTZHQ3hDRDRGVmxmUDNBRHhrX3JxRHpnQzYwemJiRi1kWkdHMzNfQU9yZ09TRWl5UjFRcERacy1Xc0piSFhsLXB2NktUZw?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "wwV0dOQmMwRnZjRUU_b2M9NQ",
+   "date": "2027-01-02",
+   "title": "Trump reignites Iran war: What can a Democrat-controlled Congress do to stop him?",
+   "summary": "Trump reignites Iran war: What can a Democrat-controlled Congress do to stop him? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT0draXZkYnlTbWV4dTBRNlZpcWxOUHc2VE9GSGVPbXRnbDJrN2VPN2l6VXZUbVZBcl9FMDB3RTZRVE9ldDNNRlZpOHRCTC1UMTRONm1FeHNPQWlUbk9SbVRqREZGdWp2WjhEZVMyMkM0OVlzdEJONkpwWXZtNzB3OE9HUU1Fcm9RVGdQeU5TRW9MUGJDU0laTjRERG9xTEpoVG5JTk5IeEtjeVktVUFkcG1xY2R1Q285UlpnT1V5SUdGRGkzbG9OSEwzN1ljejI3bzhjTGJiTdIB3gFBVV95cUxNWkRZcFg4OVdLTDlqY0hZNDBVVERNNVNUd0djLVRDanBDNXJob3MxV3EyMjNVZjR5aHFibTZ5eWlHUU5IUEhqblJXcGZmSTBpTTF6ZnBCSlB3YkFud05nTDlpSG5TZ2IxN2FORTdWYmFHVmRKdmEyb2RwZ25rMm5LT1RmdW5uYjNnWWdfdmItQlpLQnVmTGZZSWtfVUxBVHdCX3liWFFYaVlYMzcyeXprTTh0SXFwblhfaVVCb1FCaS10a2xWUDhqT1JZUVFXc1NFdDdDQ1l0WGNBc0FvcEE?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "xNzk4ODg1NjcxMTAxLmh0bWw",
+   "date": "2027-01-02",
+   "title": "India’s defence exports jump 63% to record ₹38,424 crore in FY2026; 80 countries covered: What drove the surge?",
+   "summary": "India’s defence exports surged 62.66% to a record ₹38,424 crore in FY26, reaching over 80 countries. Domestic production rose 15.6% to ₹1.78 lakh crore, with private firms contributing 45.16% of exports amid a record ₹7.85 lakh crore defence budget.",
+   "link": "https://www.livemint.com/economy/indias-defence-exports-jump-63-to-record-38-424-crore-in-fy2026-80-countries-covered-what-drove-the-surge-11798885671101.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-3"
    ],
    "score": 3,
    "important": false
@@ -384,6 +665,178 @@
    "section": "Explained",
    "topics": [
     "Science & Technology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODgzMzgzLmVjZQ",
+   "date": "2027-01-02",
+   "title": "Karnataka Chief Minister seeks Governor’s assent to two Bills on State’s identity and symbols",
+   "summary": "The two Bills were passed unanimously by both Houses during a special session held in Bengaluru on December 22, 2026.",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-seeks-governors-assent-to-two-bills-on-states-identity-and-symbols/article71883383.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4MzQ0MS5lY2U",
+   "date": "2027-01-02",
+   "title": "Congress sets up seven-member task force on delimitation, Ajay Maken to head panel",
+   "summary": "The move comes amid growing Opposition criticism of the Centre’s decision to constitute a Delimitation Commission under the Delimitation Act, 2026",
+   "link": "https://www.thehindu.com/news/national/congress-sets-up-seven-member-task-force-on-delimitation-ajay-maken-to-head-panel/article71883441.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODgzNDYzLmVjZQ",
+   "date": "2027-01-02",
+   "title": "Expedite drought relief tenders before the Model Code of Conduct kicks in: Minister Sharan Prakash Patil",
+   "summary": "Zilla and taluk panchayat elections are expected to be announced in March",
+   "link": "https://www.thehindu.com/news/national/karnataka/expedite-drought-relief-tenders-before-the-model-code-of-conduct-kicks-in-minister-sharan-prakash-patil/article71883463.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODgzMjc0LmVjZQ",
+   "date": "2027-01-02",
+   "title": "Keralam Forest Minister urges ban on pilgrim movement on traditional Sathram forest path ahead of Makaravilakku day",
+   "summary": "The recommendation follows the killing of a pilgrim in a wild elephant attack and an increase in the presence of wild animals along the path in search of water",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-forest-minister-urges-ban-on-pilgrim-movement-on-traditional-sathram-forest-path-ahead-of-makaravilakku-day/article71883274.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4MzE0MC5lY2U",
+   "date": "2027-01-02",
+   "title": "Tamil Nadu Archaeology Dept. seeks ASI nod for excavations at Keeladi, seven other sites this year",
+   "summary": "It is also planning another phase of underwater archaeological exploration off the coast of Poompuhar in Mayiladuthurai district",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-archaeology-dept-seeks-asi-nod-for-excavations-at-keeladi-seven-other-sites-this-year/article71883140.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4MjkxNS5lY2U",
+   "date": "2027-01-02",
+   "title": "Why did Trump restart bombing Iran?",
+   "summary": "With unmet original objectives and a looming lame-duck shift, Donald Trump restarts strikes on Iran",
+   "link": "https://www.thehindu.com/news/international/why-did-trump-restart-bombing-iran/article71882915.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE3ODQyNzguZWNl",
+   "date": "2027-01-02",
+   "title": "Ladakh’s snow leopard safaris: Can wildlife tourism protect the ghost of the mountains?",
+   "summary": "Ladakh’s new high-altitude wildlife safari initiative promises to bring visitors closer to the elusive snow leopard. But with tourism growing, the question is whether conservation and community livelihoods can keep pace",
+   "link": "https://www.thehindu.com/life-and-style/ladakhs-snow-leopard-safaris-can-wildlife-tourism-protect-the-ghost-of-the-mountains/article71784278.ece",
+   "source": "The Hindu",
+   "section": "Environment",
+   "topics": [
+    "Environment & Ecology"
+   ],
+   "gs": [
+    "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "owUWt4U0xXSTFaMms_b2M9NQ",
+   "date": "2027-01-02",
+   "title": "Hardliner Jalili killed, explosions heard across Iran: What we know about the war",
+   "summary": "Hardliner Jalili killed, explosions heard across Iran: What we know about the war The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY1dnTFQxclNrWTdKQWpnamZ3NzRGczRuRlpqMzZiRnZaZEtaMWFMeW1RTThyX3lBWWUwTi1uNWI3MXFEWjY3OGNDLXBJY1BXRENxUmZCb0ZjaHJYX0pKYzRCQUNxMy0zZnhSZEY5cGM4RXRka3dteUdUeENVc3RVVWFaMkRpLWhYbV9lMlZySWdYXzZUZnMxZVo2SGZ2MDlULS1yME40QVBjSTl3T2NwblpuTGxXb3ZWdEtEbVN3Q0NIMmViU3prOUVn0gHQAUFVX3lxTE1SMjlPbDRYc2t2eHkxd0FRM3puX0dNbHBlX1RUeUJabmtfNGNwOTNSamY2LU9yLUxqZ0NjaG9Na2RubDVSdnR3VnlMaWo5NTBwdnNaTGhNVVozSE1aeFlHZi1JOVFGWTlxbjJEMVVrbS03N0VwZm5KVW5hUHNfMUdDN1lzWmNUZHJfZlpDc3NPaXRFSEhUbVJfc2dxMS1nN2Q5Rmt5SVNzbU4tXzFwekdQVC15dkpoY08yYUxPaE1NeEFoZ25uRjZ0QkxSLWI1Z2k?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "scE0zTlFOams1VDBFP29jPTU",
+   "date": "2027-01-02",
+   "title": "What is the ‘Mother of all bombs’ which the US dropped on Iran",
+   "summary": "What is the ‘Mother of all bombs’ which the US dropped on Iran The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOTFnLUdabnBtWG1JcVdOazJnNlAycnBCbV93TGMwczBrWmNzQWduUHFxN3NrSnV6aUYxSmhlZzJxTlFJMS1IWGJKMUFZd2U3ZUVSS0xwTEt1NGRTb3NVamtYLXpjNmxrTmJCSDFaN21TOTJhS0tmanlNVDNyOVU4ZzZWTDFTX0FyT1hEckFUcURpNUJJeE1McEVpaVFnb2JwQTBIZmszd3dpTG1sZVhyeVZ3d3B2NU1uZWdGV2JXT1dzV1otb3FhOGktONIB0gFBVV95cUxNdDRqNEM3dW5JbUhvcExEVmIyOG1HX0ZXMW1QVTd0Y09YdktVS25UOEFCXzk3enRBdkZiZUE4SUV1WWctWldEdWZybXVfelA1VC1MRFFMRUp2bWRDOU14Qk9VMkRCLWlxenNNdEJpVHgtaGhiWmRlLUxKMFotLVpiQ0VZNFJwaVdWOFRBWDZQbGgwQUxsMWpuekVoTjRaV21QTkwwanUwYjY0QVBfVUtRaGxxYVR1SlNGYkNfajVaMDlSV0lnckhNRnlpM3NQNjk5T0E?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "MTc5ODg5NTA0ODE4Ni5odG1s",
+   "date": "2027-01-02",
+   "title": "Government cuts windfall tax on diesel exports to nil from ₹0.5 per litre; petrol, ATF duties unchanged",
+   "summary": "With the January 1 revision, all three petroleum products exported from India are now exempt from windfall gains tax.",
+   "link": "https://www.livemint.com/economy/government-cuts-windfall-tax-on-diesel-exports-to-nil-from-rs-0-5-per-litre-petrol-atf-duties-unchanged-11798895048186.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy"
    ],
    "gs": [
     "GS-3"
