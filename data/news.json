@@ -1,6 +1,25 @@
 {
- "updated": "2027-01-02T13:39:55.484Z",
+ "updated": "2027-01-02T19:25:24.555Z",
  "items": [
+  {
+   "id": "J0aWNsZTcxODgzOTc0LmVjZQ",
+   "date": "2027-01-03",
+   "title": "Karnataka: Congress seeks review of disaster relief release to States since 2014-15",
+   "summary": "In a letter to addressed to the Centre, he sought a comprehensive review of NDRF and SDRF funding and releases from 2014-15 onwards, and the release of assistance to Karnataka’s farmers.",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-congress-seeks-review-of-disaster-relief-release-to-states-since-2014-15/article71883974.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Geography & Disasters",
+    "Economy"
+   ],
+   "gs": [
+    "GS-1",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
   {
    "id": "ydGljbGU3MTg4MjgyOS5lY2U",
    "date": "2027-01-02",
@@ -22,6 +41,26 @@
    "important": true
   },
   {
+   "id": "MTc5ODkwNjQwMTM4Mi5odG1s",
+   "date": "2027-01-02",
+   "title": "US-Iran war escalates: How rising crude prices could hit petrol, weaken the rupee and fuel inflation",
+   "summary": "Renewed US-Israeli strikes on Iran have reignited oil shock fears, with Brent crude threatening to cross $100 a barrel. Higher oil prices could raise India's import bill, delay petrol and diesel price cuts, weaken the rupee and fuel inflation, complicating the RBI's policy outlook.",
+   "link": "https://www.livemint.com/economy/usiran-war-escalates-how-rising-crude-prices-could-hit-petrol-weaken-the-rupee-and-fuel-inflation-11798906401382.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "Polity & Governance",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
+   ],
+   "score": 7,
+   "important": true
+  },
+  {
    "id": "cnRpY2xlNzEyNTYxODkuZWNl",
    "date": "2027-01-02",
    "title": "Will Trump’s bunker buster bombs punch through Iran’s Pickaxe Mountain?",
@@ -38,6 +77,45 @@
     "GS-2",
     "GS-1",
     "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "ydGljbGU3MTg4NDYyMy5lY2U",
+   "date": "2027-01-02",
+   "title": "China condemns U.S.-Israeli attacks on Iran, calls for immediate halt to military action",
+   "summary": "The Chinese Foreign Ministry said dialogue and negotiation were “the only right way forward”, as its embassies in Iran and Israel issued security alerts to Chinese nationals",
+   "link": "https://www.thehindu.com/news/international/china-condemns-us-israeli-attacks-on-iran-calls-for-immediate-halt-to-military-action/article71884623.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 6,
+   "important": true
+  },
+  {
+   "id": "MTc5ODkxMjYwMjQ2Ni5odG1s",
+   "date": "2027-01-02",
+   "title": "Oil prices, inflation and aviation on edge: How Trump’s fresh Iran attack could deliver an economic shock to India",
+   "summary": "Trump’s fresh Iran strikes have raised fears of an oil supply shock, putting India’s crude imports, rupee and inflation outlook under pressure. A prolonged conflict could also reverse recent ATF price cuts, increase airline costs and make air travel more expensive.",
+   "link": "https://www.livemint.com/economy/oil-prices-inflation-and-aviation-on-edge-how-trump-s-fresh-iran-attack-could-deliver-an-economic-shock-to-india-11798912602466.html",
+   "source": "Mint",
+   "section": "Economy",
+   "topics": [
+    "Economy",
+    "International Relations"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-2"
    ],
    "score": 6,
    "important": true
@@ -76,6 +154,26 @@
    "gs": [
     "GS-2",
     "GS-1"
+   ],
+   "score": 5,
+   "important": true
+  },
+  {
+   "id": "J0aWNsZTcxODg0MTMxLmVjZQ",
+   "date": "2027-01-02",
+   "title": "Israel’s campaign against Iran 'limited' in scope but could evolve: PM Eisenkot",
+   "summary": "Gadi Eisenkot said U.S. and Israeli military chiefs \"have been working on this plan for a long time\", indicating the operation — dubbed ‘True Alliance’ — had been approved by his Cabinet on New Year's Eve",
+   "link": "https://www.thehindu.com/news/international/israels-campaign-against-iran-limited-in-scope-but-could-evolve-pm-eisenkot/article71884131.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Polity & Governance",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
    ],
    "score": 5,
    "important": true
@@ -252,6 +350,44 @@
    "gs": [
     "GS-2",
     "GS-3"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4NDIxNy5lY2U",
+   "date": "2027-01-02",
+   "title": "M.P. to implement UCC from January 15, polygamy to be banned: CM Yadav",
+   "summary": "The Madhya Pradesh Uniform Civil Code Bill, 2026 was passed by the Assembly during the Monsoon Session in July",
+   "link": "https://www.thehindu.com/news/national/madhya-pradesh/mp-to-implement-ucc-from-january-15-polygamy-to-be-banned-cm-yadav/article71884217.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 4,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4MzUyMC5lY2U",
+   "date": "2027-01-02",
+   "title": "Problems with Trump’s chemical weapons excuse to renew Iran attacks",
+   "summary": "A week after Israel’s PM said Iranian chemical weapons posed no direct threat, the White House issued a heavily redacted intelligence assessment that did not prove an operational Iranian chemical weapons arsenal or explain how conclusions were reached",
+   "link": "https://www.thehindu.com/sci-tech/science/problems-with-trumps-chemical-weapons-excuse-to-renew-iran-attacks/article71883520.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Reports & Indices"
+   ],
+   "gs": [
+    "GS-2",
+    "Prelims"
    ],
    "score": 4,
    "important": false
@@ -506,6 +642,98 @@
     "Internal Security & Defence"
    ],
    "gs": [
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODM1OTUuZWNl",
+   "date": "2027-01-02",
+   "title": "Lawyers’ body opposes Justice Sharma heading Delimitation Commission, seeks cooling-off period for judges",
+   "summary": "A representation by the Lawyers’ Association for Constitution says Justice Sharma’s acceptance of the post a month after he demitted office has dented public confidence in the judiciary",
+   "link": "https://www.thehindu.com/news/national/lawyers-body-opposes-justice-sharma-heading-delimitation-commission-seeks-cooling-off-period-for-judges/article71883595.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODQyMTQuZWNl",
+   "date": "2027-01-02",
+   "title": "Opposition parties urge government to stand with Iran, ensure safety of Indians in West Asia",
+   "summary": "CPI’s D. Raja condemns the ‘fresh, unprovoked U.S.-Israeli military strikes’ on Iran and says it is yet another flagrant assault on the sovereignty of an independent nation",
+   "link": "https://www.thehindu.com/news/national/opposition-parties-urge-government-to-stand-with-iran-ensure-safety-of-indians-in-west-asia/article71884214.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODM5MDIuZWNl",
+   "date": "2027-01-02",
+   "title": "Government school teachers’ association urges deployment of private school teachers for Census work and uniform EL policy",
+   "summary": "Teachers staged a protest pressing for their demands, in front of Deputy Commissioners’ offices across the State on Saturday",
+   "link": "https://www.thehindu.com/news/national/karnataka/government-school-teachers-association-urges-deployment-of-private-school-teachers-for-census-work-and-uniform-el-policy/article71883902.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4Mzk2Ni5lY2U",
+   "date": "2027-01-02",
+   "title": "U.K. PM Andy Burnham pressed Trump for alternatives to Iran military action",
+   "summary": "Mr. Burnham stressed the need for restraint on all sides in a phone call to discuss the situation in West Asia with the American President; he went on to highlight how the conflict in the region continued to impact people around the world",
+   "link": "https://www.thehindu.com/news/international/uk-pm-andy-burnham-pressed-trump-for-alternatives-to-iran-military-action/article71883966.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations",
+    "Internal Security & Defence"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-3"
+   ],
+   "score": 3,
+   "important": false
+  },
+  {
+   "id": "RGxhTldkNk1ERlRRUT9vYz01",
+   "date": "2027-01-02",
+   "title": "Fordow, Natanz, Isfahan under attack again: What remains of Iran’s nuclear programme, and what are the risks?",
+   "summary": "Fordow, Natanz, Isfahan under attack again: What remains of Iran’s nuclear programme, and what are the risks? The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM0tTUTU4NTFGSzI2ZENoVHg3OGFWV3lXeE9LamIwSENxcVhnRklaQkVWZFN0YUNZc1I2UDVVYVgxV2Nzb1F0UFp6SkUtZ09tZWNvM1VXTndkMWE2QVBpb1gxYlg4c1N5UnRFbmI3VE1PMTdQbEUtcFNmOE5kdlZHTXl1TEJ5cFJjYmx5b0hMMDlrWndwY2ZTTDNwMHcwY3FnSUE3R3hOamphQ0ROQl9LRWxRZmh3NXlsMndkSERjSW5VN1BKbTFQUDdabkNHZ9IB1AFBVV95cUxPYW92N1BJRFlqeFRyaTJmcEdiT0pXcHBzWUg4dHF4VlVJYzhCN2JxTHZXYUg4bEhiMXVyenFzZXZrZVlrckp2U1RpNW40RFVYbjU3V1dsQUR5dzZfa0VPc0tBbVlDSVk4OW5YRjhOSlNra1RNc3VVQkhFWHl2X201TUtMaXc0eUg2endUazRTZ1NFXzhSZ2pkMV9IZl8tRUthMUVjYkk3RXBEaU1qOWxWUS16d0tVWUZScEJDOUc5cWRNbU9nMnVKSGlMZDlaNWd6MDFTQQ?oc=5",
+   "source": "Indian Express",
+   "section": "Explained",
+   "topics": [
+    "International Relations",
+    "Science & Technology"
+   ],
+   "gs": [
+    "GS-2",
     "GS-3"
    ],
    "score": 3,
@@ -840,6 +1068,183 @@
    ],
    "gs": [
     "GS-3"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODM4MDUuZWNl",
+   "date": "2027-01-02",
+   "title": "Centre frames quality and safety standard for school shoes",
+   "summary": "“School shoes are worn for several hours every day, making their durability, comfort and safety important considerations for children’s well-being and consumer protection,” the Ministry said.",
+   "link": "https://www.thehindu.com/news/national/centre-frames-quality-and-safety-standard-for-school-shoes/article71883805.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODgzOTU3LmVjZQ",
+   "date": "2027-01-02",
+   "title": "Bihar CM Samrat Choudhary makes U-turn, orders 35% reservation for women in government jobs to be left unchanged",
+   "summary": "Earlier, the Bihar Chief Minister had approved a proposal to fill vacant posts reserved for women with male candidates",
+   "link": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-makes-u-turn-orders-35-reservation-for-women-in-government-jobs-to-be-left-unchanged/article71883957.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4NDUwNy5lY2U",
+   "date": "2027-01-02",
+   "title": "New Karnataka High Court building on 12 acres of BTC land; club to shift to Kunigal by November 2027: CM",
+   "summary": "D.K. Shivakumar says a 20-lakh-sq. ft. building will come up to house the High Court on the land, while the Attara Kacheri, where the court is currently housed, will be developed into a heritage building.",
+   "link": "https://www.thehindu.com/news/national/karnataka/high-court-building-on-12-acres-of-btc-land-club-to-shift-to-kunigal-by-november-2027-karnataka-cm/article71884507.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "History, Art & Culture"
+   ],
+   "gs": [
+    "GS-2",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODQ0OTIuZWNl",
+   "date": "2027-01-02",
+   "title": "Praja Balam reviews from January 4: CM tells Collectors",
+   "summary": "Collectors should remain among people and regularly visit government hospitals, schools, welfare hostels and Anganwadi centres to assess their functioning: CM",
+   "link": "https://www.thehindu.com/news/national/telangana/praja-balam-reviews-from-january-4-cm-tells-collectors/article71884492.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODg0MDQ1LmVjZQ",
+   "date": "2027-01-02",
+   "title": "Supreme Court bar body seeks evacuation, consular assistance for advocates stranded in UAE",
+   "summary": "SCAORA writes to Foreign Secretary Pavan Kapoor, urging the MEA to coordinate with Indian missions in Abu Dhabi and Dubai and facilitate the safe return of advocates and their families amid regional tensions and flight disruptions",
+   "link": "https://www.thehindu.com/news/national/supreme-court-bar-body-seeks-evacuation-consular-assistance-for-advocates-stranded-in-uae/article71884045.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Polity & Governance",
+    "Health & Social Issues"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "J0aWNsZTcxODgzNjYyLmVjZQ",
+   "date": "2027-01-02",
+   "title": "Centre accused of misleading farmers on drought relief to Karnataka",
+   "summary": "",
+   "link": "https://www.thehindu.com/news/national/karnataka/centre-accused-of-misleading-farmers-on-drought-relief-to-karnataka/article71883662.ece",
+   "source": "The Hindu",
+   "section": "National",
+   "topics": [
+    "Economy",
+    "Geography & Disasters"
+   ],
+   "gs": [
+    "GS-3",
+    "GS-1"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODQ2MjEuZWNl",
+   "date": "2027-01-02",
+   "title": "Hezbollah condemns ‘Israeli-American aggression’ against Iran",
+   "summary": "The Lebanese group said it “stood alongside” Tehran, while Israel warned it would retaliate “forcefully” in the event of any new Hezbollah attack",
+   "link": "https://www.thehindu.com/news/international/hezbollah-condemns-israeli-american-aggression-against-iran/article71884621.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4NDUwMC5lY2U",
+   "date": "2027-01-02",
+   "title": "Awami League alleges Pakistan-ISI role in Bangladesh violence; seeks international intervention",
+   "summary": "ladAt a virtual press conference, senior Awami League leaders alleged that Pakistan was involved in the continuing unrest and claimed to possess evidence to substantiate the charge",
+   "link": "https://www.thehindu.com/news/international/awami-league-alleges-pakistan-isi-role-in-bangladesh-violence-seeks-international-intervention/article71884500.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "cnRpY2xlNzE4ODQ1MzEuZWNl",
+   "date": "2027-01-02",
+   "title": "Cyprus intercepts aerial threats amid Iran conflict, orders evacuation near U.K. air base",
+   "summary": "Cyprus is the European Union’s easternmost State and the closest to West Asia, ‌lying about 160 km (100 miles) west of the shores of Lebanon and Syria",
+   "link": "https://www.thehindu.com/news/international/cyprus-intercepts-aerial-threats-amid-iran-conflict-orders-evacuation-near-uk-air-base/article71884531.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
+   ],
+   "score": 2,
+   "important": false
+  },
+  {
+   "id": "ydGljbGU3MTg4MzU4Ni5lY2U",
+   "date": "2027-01-02",
+   "title": "Italy's ​​Giorgia Meloni calls for emergency EU summit on Iran, Cuba",
+   "summary": "Prime Minister ​​Giorgia Meloni expressed deep concern over the ⁠renewed hostilities, warning they threatened regional stability ‌and global energy security",
+   "link": "https://www.thehindu.com/news/international/italys-giorgia-meloni-calls-for-emergency-eu-summit-on-iran-cuba/article71883586.ece",
+   "source": "The Hindu",
+   "section": "International",
+   "topics": [
+    "International Relations"
+   ],
+   "gs": [
+    "GS-2"
    ],
    "score": 2,
    "important": false
